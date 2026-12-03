@@ -1,0 +1,36 @@
+name: Daily feed
+
+on:
+  schedule:
+    - cron: '15 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-feed-${{ github.ref }}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Update README snapshot
+        env:
+          MAIN_FALLBACK_ORIGIN: ${{ secrets.MAIN_FALLBACK_ORIGIN }}
+        run: node scripts/update-readme.mjs
+      - name: Commit and push changes
+        run: |
+          if git diff --quiet -- README.md; then
+            exit 0
+          fi
+          bot='github-actions[bot]'
+          bot_address="41898282+${bot}@users.noreply.github.com"
+          git add -- README.md
+          git -c user.name="$bot" -c user.email="$bot_address" commit -m "Update daily feed"
+          git push

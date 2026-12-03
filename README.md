@@ -10,6 +10,7 @@
 > - **Global Breakout Radar**: https://www.qyqr.site ([English](https://www.qyqr.site/en))
 > - **Free Interactive Micro-Tools**: https://www.qyqr.site/tools
 > - **Bilingual Trend & SEO Research Hub**: https://seo.qyqr.site ([English](https://seo.qyqr.site/en/))
+> - **Daily Video Briefings (YouTube)**: https://www.youtube.com/@eezzp
 
 ---
 
@@ -36,6 +37,49 @@ Built directly from emerging search demand—no account required, runs directly 
   - [Trending Keyword RDAP Domain Research Playbook](https://seo.qyqr.site/en/guides/trending-keyword-domain-sniping-playbook) ([中文版](https://seo.qyqr.site/guides/trending-keyword-domain-sniping-playbook))
   - [GEO & AI Search Optimization Guide](https://seo.qyqr.site/en/guides/geo-seo-optimization-for-ai-search) ([中文版](https://seo.qyqr.site/guides/geo-seo-optimization-for-ai-search))
   - [16-Region Search Trends Arbitrage](https://seo.qyqr.site/en/guides/global-16-regions-search-trends-arbitrage) ([中文版](https://seo.qyqr.site/guides/global-16-regions-search-trends-arbitrage))
+
+---
+
+<!-- DAILY_SNAPSHOT_START -->
+
+## Daily Snapshot — 2026-12-03
+
+### Global Breakout Trends
+
+| Search term | Markets | Growth band |
+| --- | --- | --- |
+| [warren buffett](https://www.qyqr.site/trend/warren%20buffett) | 15 | 1000%+ |
+| [michael caine](https://www.qyqr.site/trend/michael%20caine) | 14 | 1000%+ |
+| [spotify wrapped](https://www.qyqr.site/trend/spotify%20wrapped) | 6 | 1000%+ |
+| [chi mcbride](https://www.qyqr.site/trend/chi%20mcbride) | 8 | 1000%+ |
+| [kyle kennedy injury](https://www.qyqr.site/trend/kyle%20kennedy%20injury) | 1 | 1000%+ |
+| [burger king snoopy meal](https://www.qyqr.site/trend/burger%20king%20snoopy%20meal) | 1 | 1000%+ |
+| [mike love](https://www.qyqr.site/trend/mike%20love) | 7 | 1000%+ |
+| [워렌버핏](https://www.qyqr.site/trend/%EC%9B%8C%EB%A0%8C%EB%B2%84%ED%95%8F) | 1 | 1000%+ |
+| [spotify wrapped 2026](https://www.qyqr.site/trend/spotify%20wrapped%202026) | 7 | 1000%+ |
+| [grande fratello vip andreas muller](https://www.qyqr.site/trend/grande%20fratello%20vip%20andreas%20muller) | 1 | 1000%+ |
+
+### Free Interactive Tools
+
+| Tool |
+| --- |
+| [AI 与加密：威胁、应对与隐私工具全景](https://www.qyqr.site/tools/ai-encryption) |
+| [AI 大模型 API Token 与月度成本测算器](https://www.qyqr.site/tools/ai-api-token-cost-calculator) |
+| [趋势词建站与域名机会评分器](https://www.qyqr.site/tools/seo-domain-opportunity-scorer) |
+| [独立开发 SaaS 订阅回本与 MRR 预测器](https://www.qyqr.site/tools/saas-mrr-breakeven-planner) |
+| [新站上线 SEO 与 GEO 自检清单器](https://www.qyqr.site/tools/technical-seo-launch-checker) |
+
+### Latest Bilingual Research Guides
+
+| English guide | 中文标题 |
+| --- | --- |
+| [Amazon Ergo Is Suddenly Everywhere: What the 1.1T-Parameter AI Agent Actually Is](https://seo.qyqr.site/en/guides/amazon-ergo-aws-ai-agent-2d1e2d43a5b0) | 亚马逊 Ergo 突然爆火：1.1 万亿参数 AI 代理到底什么来头 |
+| [NHS Cardiac CT + AI Searches Spike 1000% in the UK: What's Driving It](https://seo.qyqr.site/en/guides/nhs-cardiac-ct-ai-spike-573610bafb4d) | NHS心脏CT遇上AI：搜索量暴增10倍，英国人在找什么？ |
+| [Google News Is Trending Again—and It's Not Even a New Product](https://seo.qyqr.site/en/guides/google-news-trend-explained-b43a1b56d69b) | Google News 突然被全球热搜：不是新产品，是老功能的二次翻红 |
+| [Caixa's New App Is Trending Because Brazilians Want Their Forgotten Cash](https://seo.qyqr.site/en/guides/novo-app-caixa-dinheiro-esquecido-5a7aae1dc3a4) | Caixa新App上线：你的“被遗忘的钱”可能就在手机里 |
+| [Anthropic's AI and Quantum-Proof Encryption: Did It Actually Break Anything?](https://seo.qyqr.site/en/guides/anthropic-quantum-encryption-explained-218b1a58d0b3) | Anthropic 真「攻破」抗量子加密了吗？刷屏背后该慌什么 |
+
+<!-- DAILY_SNAPSHOT_END -->
 
 ---
 
