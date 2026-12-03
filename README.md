@@ -69,16 +69,6 @@ Built directly from emerging search demand—no account required, runs directly 
 | [独立开发 SaaS 订阅回本与 MRR 预测器](https://www.qyqr.site/tools/saas-mrr-breakeven-planner) |
 | [新站上线 SEO 与 GEO 自检清单器](https://www.qyqr.site/tools/technical-seo-launch-checker) |
 
-### Latest Bilingual Research Guides
-
-| English guide | 中文标题 |
-| --- | --- |
-| [Amazon Ergo Is Suddenly Everywhere: What the 1.1T-Parameter AI Agent Actually Is](https://seo.qyqr.site/en/guides/amazon-ergo-aws-ai-agent-2d1e2d43a5b0) | 亚马逊 Ergo 突然爆火：1.1 万亿参数 AI 代理到底什么来头 |
-| [NHS Cardiac CT + AI Searches Spike 1000% in the UK: What's Driving It](https://seo.qyqr.site/en/guides/nhs-cardiac-ct-ai-spike-573610bafb4d) | NHS心脏CT遇上AI：搜索量暴增10倍，英国人在找什么？ |
-| [Google News Is Trending Again—and It's Not Even a New Product](https://seo.qyqr.site/en/guides/google-news-trend-explained-b43a1b56d69b) | Google News 突然被全球热搜：不是新产品，是老功能的二次翻红 |
-| [Caixa's New App Is Trending Because Brazilians Want Their Forgotten Cash](https://seo.qyqr.site/en/guides/novo-app-caixa-dinheiro-esquecido-5a7aae1dc3a4) | Caixa新App上线：你的“被遗忘的钱”可能就在手机里 |
-| [Anthropic's AI and Quantum-Proof Encryption: Did It Actually Break Anything?](https://seo.qyqr.site/en/guides/anthropic-quantum-encryption-explained-218b1a58d0b3) | Anthropic 真「攻破」抗量子加密了吗？刷屏背后该慌什么 |
-
 <!-- DAILY_SNAPSHOT_END -->
 
 ---
