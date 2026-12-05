@@ -42,7 +42,7 @@ Built directly from emerging search demand—no account required, runs directly 
 
 <!-- DAILY_SNAPSHOT_START -->
 
-## Daily Snapshot — 2026-12-04
+## Daily Snapshot — 2026-12-05
 
 ### Global Breakout Trends
 
@@ -51,13 +51,13 @@ Built directly from emerging search demand—no account required, runs directly 
 | [warren buffett](https://www.qyqr.site/trend/warren%20buffett) | 15 | 1000%+ |
 | [michael caine](https://www.qyqr.site/trend/michael%20caine) | 14 | 1000%+ |
 | [spotify wrapped](https://www.qyqr.site/trend/spotify%20wrapped) | 6 | 1000%+ |
-| [chi mcbride](https://www.qyqr.site/trend/chi%20mcbride) | 8 | 1000%+ |
-| [kyle kennedy injury](https://www.qyqr.site/trend/kyle%20kennedy%20injury) | 1 | 1000%+ |
-| [warren buffet](https://www.qyqr.site/trend/warren%20buffet) | 2 | 1000%+ |
-| [burger king snoopy meal](https://www.qyqr.site/trend/burger%20king%20snoopy%20meal) | 1 | 1000%+ |
+| [vivant 映画 ネタバレ](https://www.qyqr.site/trend/vivant%20%E6%98%A0%E7%94%BB%20%E3%83%8D%E3%82%BF%E3%83%90%E3%83%AC) | 1 | 1000%+ |
 | [david jason](https://www.qyqr.site/trend/david%20jason) | 1 | 1000%+ |
-| [m1 決勝](https://www.qyqr.site/trend/m1%20%E6%B1%BA%E5%8B%9D) | 1 | 1000%+ |
+| [chi mcbride](https://www.qyqr.site/trend/chi%20mcbride) | 8 | 1000%+ |
 | [contingencia ambiental](https://www.qyqr.site/trend/contingencia%20ambiental) | 1 | 1000%+ |
+| [burger king snoopy meal](https://www.qyqr.site/trend/burger%20king%20snoopy%20meal) | 1 | 1000%+ |
+| [russland zwischenfall](https://www.qyqr.site/trend/russland%20zwischenfall) | 1 | 1000%+ |
+| [lil wayne](https://www.qyqr.site/trend/lil%20wayne) | 6 | 1000%+ |
 
 ### Free Interactive Tools
 
