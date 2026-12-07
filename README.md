@@ -42,22 +42,22 @@ Built directly from emerging search demand—no account required, runs directly 
 
 <!-- DAILY_SNAPSHOT_START -->
 
-## Daily Snapshot — 2026-12-06
+## Daily Snapshot — 2026-12-07
 
 ### Global Breakout Trends
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
+| [wetten dass](https://www.qyqr.site/trend/wetten%20dass) | 1 | 1000%+ |
 | [warren buffett](https://www.qyqr.site/trend/warren%20buffett) | 15 | 1000%+ |
 | [michael caine](https://www.qyqr.site/trend/michael%20caine) | 14 | 1000%+ |
-| [wetten dass](https://www.qyqr.site/trend/wetten%20dass) | 1 | 1000%+ |
-| [spotify wrapped](https://www.qyqr.site/trend/spotify%20wrapped) | 5 | 1000%+ |
-| [エフエヌエス 歌謡 祭 第 2 夜](https://www.qyqr.site/trend/%E3%82%A8%E3%83%95%E3%82%A8%E3%83%8C%E3%82%A8%E3%82%B9%20%E6%AD%8C%E8%AC%A1%20%E7%A5%AD%20%E7%AC%AC%202%20%E5%A4%9C) | 1 | 1000%+ |
-| [lil wayne](https://www.qyqr.site/trend/lil%20wayne) | 4 | 1000%+ |
+| [滝川クリステル](https://www.qyqr.site/trend/%E6%BB%9D%E5%B7%9D%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%86%E3%83%AB) | 1 | 1000%+ |
+| [marlyne barrett](https://www.qyqr.site/trend/marlyne%20barrett) | 7 | 1000%+ |
+| [lil wayne](https://www.qyqr.site/trend/lil%20wayne) | 3 | 1000%+ |
 | [vivant 映画 ネタバレ](https://www.qyqr.site/trend/vivant%20%E6%98%A0%E7%94%BB%20%E3%83%8D%E3%82%BF%E3%83%90%E3%83%AC) | 1 | 1000%+ |
 | [chi mcbride](https://www.qyqr.site/trend/chi%20mcbride) | 8 | 1000%+ |
-| [david jason](https://www.qyqr.site/trend/david%20jason) | 1 | 1000%+ |
-| [marlyne barrett](https://www.qyqr.site/trend/marlyne%20barrett) | 8 | 1000%+ |
+| [warren buffet](https://www.qyqr.site/trend/warren%20buffet) | 2 | 1000%+ |
+| [馬喰町駅](https://www.qyqr.site/trend/%E9%A6%AC%E5%96%B0%E7%94%BA%E9%A7%85) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
