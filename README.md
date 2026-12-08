@@ -42,22 +42,22 @@ Built directly from emerging search demand—no account required, runs directly 
 
 <!-- DAILY_SNAPSHOT_START -->
 
-## Daily Snapshot — 2026-12-07
+## Daily Snapshot — 2026-12-08
 
 ### Global Breakout Trends
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
-| [wetten dass](https://www.qyqr.site/trend/wetten%20dass) | 1 | 1000%+ |
 | [warren buffett](https://www.qyqr.site/trend/warren%20buffett) | 15 | 1000%+ |
 | [michael caine](https://www.qyqr.site/trend/michael%20caine) | 14 | 1000%+ |
 | [滝川クリステル](https://www.qyqr.site/trend/%E6%BB%9D%E5%B7%9D%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%86%E3%83%AB) | 1 | 1000%+ |
+| [who won im a celebrity 2026](https://www.qyqr.site/trend/who%20won%20im%20a%20celebrity%202026) | 1 | 1000%+ |
 | [marlyne barrett](https://www.qyqr.site/trend/marlyne%20barrett) | 7 | 1000%+ |
 | [lil wayne](https://www.qyqr.site/trend/lil%20wayne) | 3 | 1000%+ |
-| [vivant 映画 ネタバレ](https://www.qyqr.site/trend/vivant%20%E6%98%A0%E7%94%BB%20%E3%83%8D%E3%82%BF%E3%83%90%E3%83%AC) | 1 | 1000%+ |
-| [chi mcbride](https://www.qyqr.site/trend/chi%20mcbride) | 8 | 1000%+ |
-| [warren buffet](https://www.qyqr.site/trend/warren%20buffet) | 2 | 1000%+ |
-| [馬喰町駅](https://www.qyqr.site/trend/%E9%A6%AC%E5%96%B0%E7%94%BA%E9%A7%85) | 1 | 1000%+ |
+| [contingencia ambiental](https://www.qyqr.site/trend/contingencia%20ambiental) | 1 | 1000%+ |
+| [golden globe nominations 2027](https://www.qyqr.site/trend/golden%20globe%20nominations%202027) | 1 | 1000%+ |
+| [magali ripoll telethon](https://www.qyqr.site/trend/magali%20ripoll%20telethon) | 1 | 1000%+ |
+| [nina chuba](https://www.qyqr.site/trend/nina%20chuba) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
