@@ -42,22 +42,22 @@ Built directly from emerging search demand—no account required, runs directly 
 
 <!-- DAILY_SNAPSHOT_START -->
 
-## Daily Snapshot — 2026-12-08
+## Daily Snapshot — 2026-12-09
 
 ### Global Breakout Trends
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
-| [warren buffett](https://www.qyqr.site/trend/warren%20buffett) | 15 | 1000%+ |
-| [michael caine](https://www.qyqr.site/trend/michael%20caine) | 14 | 1000%+ |
 | [滝川クリステル](https://www.qyqr.site/trend/%E6%BB%9D%E5%B7%9D%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%86%E3%83%AB) | 1 | 1000%+ |
-| [who won im a celebrity 2026](https://www.qyqr.site/trend/who%20won%20im%20a%20celebrity%202026) | 1 | 1000%+ |
-| [marlyne barrett](https://www.qyqr.site/trend/marlyne%20barrett) | 7 | 1000%+ |
-| [lil wayne](https://www.qyqr.site/trend/lil%20wayne) | 3 | 1000%+ |
 | [contingencia ambiental](https://www.qyqr.site/trend/contingencia%20ambiental) | 1 | 1000%+ |
-| [golden globe nominations 2027](https://www.qyqr.site/trend/golden%20globe%20nominations%202027) | 1 | 1000%+ |
-| [magali ripoll telethon](https://www.qyqr.site/trend/magali%20ripoll%20telethon) | 1 | 1000%+ |
-| [nina chuba](https://www.qyqr.site/trend/nina%20chuba) | 1 | 1000%+ |
+| [alan jackson](https://www.qyqr.site/trend/alan%20jackson) | 2 | 1000%+ |
+| [livret d'épargne populaire](https://www.qyqr.site/trend/livret%20d%27%C3%A9pargne%20populaire) | 1 | 1000%+ |
+| [frank miller](https://www.qyqr.site/trend/frank%20miller) | 9 | 1000%+ |
+| [cornelia froboess](https://www.qyqr.site/trend/cornelia%20froboess) | 1 | 1000%+ |
+| [niat puasa rajab](https://www.qyqr.site/trend/niat%20puasa%20rajab) | 1 | 1000%+ |
+| [muse](https://www.qyqr.site/trend/muse) | 1 | 1000%+ |
+| [aumento pensioni 2027](https://www.qyqr.site/trend/aumento%20pensioni%202027) | 1 | 1000%+ |
+| [fns歌謡祭 2夜 タイムテーブル](https://www.qyqr.site/trend/fns%E6%AD%8C%E8%AC%A1%E7%A5%AD%202%E5%A4%9C%20%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
