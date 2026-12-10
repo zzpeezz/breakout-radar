@@ -42,22 +42,22 @@ Built directly from emerging search demand—no account required, runs directly 
 
 <!-- DAILY_SNAPSHOT_START -->
 
-## Daily Snapshot — 2026-12-09
+## Daily Snapshot — 2026-12-10
 
 ### Global Breakout Trends
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
-| [滝川クリステル](https://www.qyqr.site/trend/%E6%BB%9D%E5%B7%9D%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%86%E3%83%AB) | 1 | 1000%+ |
-| [contingencia ambiental](https://www.qyqr.site/trend/contingencia%20ambiental) | 1 | 1000%+ |
-| [alan jackson](https://www.qyqr.site/trend/alan%20jackson) | 2 | 1000%+ |
-| [livret d'épargne populaire](https://www.qyqr.site/trend/livret%20d%27%C3%A9pargne%20populaire) | 1 | 1000%+ |
-| [frank miller](https://www.qyqr.site/trend/frank%20miller) | 9 | 1000%+ |
-| [cornelia froboess](https://www.qyqr.site/trend/cornelia%20froboess) | 1 | 1000%+ |
 | [niat puasa rajab](https://www.qyqr.site/trend/niat%20puasa%20rajab) | 1 | 1000%+ |
-| [muse](https://www.qyqr.site/trend/muse) | 1 | 1000%+ |
-| [aumento pensioni 2027](https://www.qyqr.site/trend/aumento%20pensioni%202027) | 1 | 1000%+ |
-| [fns歌謡祭 2夜 タイムテーブル](https://www.qyqr.site/trend/fns%E6%AD%8C%E8%AC%A1%E7%A5%AD%202%E5%A4%9C%20%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB) | 1 | 1000%+ |
+| [滝川クリステル](https://www.qyqr.site/trend/%E6%BB%9D%E5%B7%9D%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%86%E3%83%AB) | 1 | 1000%+ |
+| [alan jackson](https://www.qyqr.site/trend/alan%20jackson) | 2 | 1000%+ |
+| [gold silver prices december 10](https://www.qyqr.site/trend/gold%20silver%20prices%20december%2010) | 1 | 1000%+ |
+| [virement bancaire](https://www.qyqr.site/trend/virement%20bancaire) | 1 | 1000%+ |
+| [北村総一朗](https://www.qyqr.site/trend/%E5%8C%97%E6%9D%91%E7%B7%8F%E4%B8%80%E6%9C%97) | 1 | 1000%+ |
+| [frank miller](https://www.qyqr.site/trend/frank%20miller) | 8 | 1000%+ |
+| [cornelia froboess](https://www.qyqr.site/trend/cornelia%20froboess) | 1 | 1000%+ |
+| [luciana feres coca cola](https://www.qyqr.site/trend/luciana%20feres%20coca%20cola) | 1 | 1000%+ |
+| [vicky leandros](https://www.qyqr.site/trend/vicky%20leandros) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
