@@ -42,22 +42,22 @@ Built directly from emerging search demand—no account required, runs directly 
 
 <!-- DAILY_SNAPSHOT_START -->
 
-## Daily Snapshot — 2026-12-10
+## Daily Snapshot — 2026-12-12
 
 ### Global Breakout Trends
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
+| [eamonn holmes](https://www.qyqr.site/trend/eamonn%20holmes) | 2 | 1000%+ |
 | [niat puasa rajab](https://www.qyqr.site/trend/niat%20puasa%20rajab) | 1 | 1000%+ |
 | [滝川クリステル](https://www.qyqr.site/trend/%E6%BB%9D%E5%B7%9D%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%86%E3%83%AB) | 1 | 1000%+ |
-| [alan jackson](https://www.qyqr.site/trend/alan%20jackson) | 2 | 1000%+ |
-| [gold silver prices december 10](https://www.qyqr.site/trend/gold%20silver%20prices%20december%2010) | 1 | 1000%+ |
-| [virement bancaire](https://www.qyqr.site/trend/virement%20bancaire) | 1 | 1000%+ |
-| [北村総一朗](https://www.qyqr.site/trend/%E5%8C%97%E6%9D%91%E7%B7%8F%E4%B8%80%E6%9C%97) | 1 | 1000%+ |
-| [frank miller](https://www.qyqr.site/trend/frank%20miller) | 8 | 1000%+ |
-| [cornelia froboess](https://www.qyqr.site/trend/cornelia%20froboess) | 1 | 1000%+ |
-| [luciana feres coca cola](https://www.qyqr.site/trend/luciana%20feres%20coca%20cola) | 1 | 1000%+ |
-| [vicky leandros](https://www.qyqr.site/trend/vicky%20leandros) | 1 | 1000%+ |
+| [punch the monkey](https://www.qyqr.site/trend/punch%20the%20monkey) | 4 | 1000%+ |
+| [パンチくん](https://www.qyqr.site/trend/%E3%83%91%E3%83%B3%E3%83%81%E3%81%8F%E3%82%93) | 1 | 1000%+ |
+| [don mclean](https://www.qyqr.site/trend/don%20mclean) | 7 | 1000%+ |
+| [hoy no circula 11 de diciembre 2026](https://www.qyqr.site/trend/hoy%20no%20circula%2011%20de%20diciembre%202026) | 1 | 1000%+ |
+| [nasa probe solar system edge](https://www.qyqr.site/trend/nasa%20probe%20solar%20system%20edge) | 1 | 1000%+ |
+| [pix](https://www.qyqr.site/trend/pix) | 1 | 1000%+ |
+| [kelsey grammer](https://www.qyqr.site/trend/kelsey%20grammer) | 4 | 1000%+ |
 
 ### Free Interactive Tools
 
