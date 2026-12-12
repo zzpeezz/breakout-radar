@@ -42,22 +42,22 @@ Built directly from emerging search demand—no account required, runs directly 
 
 <!-- DAILY_SNAPSHOT_START -->
 
-## Daily Snapshot — 2026-12-12
+## Daily Snapshot — 2026-12-13
 
 ### Global Breakout Trends
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
+| [punch the monkey](https://www.qyqr.site/trend/punch%20the%20monkey) | 4 | 1000%+ |
 | [eamonn holmes](https://www.qyqr.site/trend/eamonn%20holmes) | 2 | 1000%+ |
 | [niat puasa rajab](https://www.qyqr.site/trend/niat%20puasa%20rajab) | 1 | 1000%+ |
 | [滝川クリステル](https://www.qyqr.site/trend/%E6%BB%9D%E5%B7%9D%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%86%E3%83%AB) | 1 | 1000%+ |
-| [punch the monkey](https://www.qyqr.site/trend/punch%20the%20monkey) | 4 | 1000%+ |
 | [パンチくん](https://www.qyqr.site/trend/%E3%83%91%E3%83%B3%E3%83%81%E3%81%8F%E3%82%93) | 1 | 1000%+ |
 | [don mclean](https://www.qyqr.site/trend/don%20mclean) | 7 | 1000%+ |
-| [hoy no circula 11 de diciembre 2026](https://www.qyqr.site/trend/hoy%20no%20circula%2011%20de%20diciembre%202026) | 1 | 1000%+ |
-| [nasa probe solar system edge](https://www.qyqr.site/trend/nasa%20probe%20solar%20system%20edge) | 1 | 1000%+ |
+| [sanremo 2027](https://www.qyqr.site/trend/sanremo%202027) | 1 | 1000%+ |
+| [cyberattack](https://www.qyqr.site/trend/cyberattack) | 1 | 1000%+ |
+| [劇場版 薬屋のひとりごと 亡妃の秘宝](https://www.qyqr.site/trend/%E5%8A%87%E5%A0%B4%E7%89%88%20%E8%96%AC%E5%B1%8B%E3%81%AE%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%94%E3%81%A8%20%E4%BA%A1%E5%A6%83%E3%81%AE%E7%A7%98%E5%AE%9D) | 1 | 1000%+ |
 | [pix](https://www.qyqr.site/trend/pix) | 1 | 1000%+ |
-| [kelsey grammer](https://www.qyqr.site/trend/kelsey%20grammer) | 4 | 1000%+ |
 
 ### Free Interactive Tools
 
