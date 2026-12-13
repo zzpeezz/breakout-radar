@@ -135,3 +135,15 @@ test('fills the Top 10 across pages and orders the five newest bilingual guides'
     ['guide-5', 'guide-4', 'guide-3', 'guide-2', 'guide-1']);
   assert.ok(!section.includes('tool trends'));
 });
+
+test('SEO 403 falls back to the bounded briefing feed without leaking the transport host', async () => {
+  const data = await loadSnapshot({mainOrigin:'https://data.invalid',fetchImpl: async url => {
+    if (url.pathname === '/api/guides') return new Response(null,{status:403});
+    if (url.pathname === '/api/briefing') return Response.json({guides:snapshot.guides});
+    if (url.pathname === '/api/board') return Response.json(snapshot.board);
+    return Response.json({items:snapshot.tools});
+  }});
+  const output=renderSnapshotSection(data);
+  assert.match(output,/Latest Bilingual Research Guides/);
+  assert.doesNotMatch(output,/data\.invalid/);
+});

@@ -152,6 +152,8 @@ export async function loadSnapshot({
     fetchJson(fetchImpl, seoOrigin, '/api/guides'),
   ]);
 
+  const research = guides?.guides?.length ? guides :
+    await fetchMain('/api/briefing', data => Array.isArray(data?.guides), 'research guides').catch(() => null);
   const items = [...board.items];
   for (let page = 2; page <= board.pages && selectTrends(items).length < TREND_LIMIT; page++) {
     const next = await fetchMain(`${BOARD_PATH}&page=${page}`,
@@ -162,7 +164,7 @@ export async function loadSnapshot({
   return {
     board: { ...board, items },
     tools: tools.items,
-    guides: Array.isArray(guides?.guides) ? guides.guides : [],
+    guides: Array.isArray(research?.guides) ? research.guides : [],
   };
 }
 
