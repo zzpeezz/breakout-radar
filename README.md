@@ -48,16 +48,16 @@ Built directly from emerging search demand—no account required, runs directly 
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
+| [miss france 2027](https://www.qyqr.site/trend/miss%20france%202027) | 1 | 1000%+ |
+| [army navy game](https://www.qyqr.site/trend/army%20navy%20game) | 1 | 1000%+ |
 | [punch the monkey](https://www.qyqr.site/trend/punch%20the%20monkey) | 4 | 1000%+ |
+| [パンチくん](https://www.qyqr.site/trend/%E3%83%91%E3%83%B3%E3%83%81%E3%81%8F%E3%82%93) | 1 | 1000%+ |
 | [eamonn holmes](https://www.qyqr.site/trend/eamonn%20holmes) | 2 | 1000%+ |
 | [niat puasa rajab](https://www.qyqr.site/trend/niat%20puasa%20rajab) | 1 | 1000%+ |
-| [滝川クリステル](https://www.qyqr.site/trend/%E6%BB%9D%E5%B7%9D%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%86%E3%83%AB) | 1 | 1000%+ |
-| [パンチくん](https://www.qyqr.site/trend/%E3%83%91%E3%83%B3%E3%83%81%E3%81%8F%E3%82%93) | 1 | 1000%+ |
-| [don mclean](https://www.qyqr.site/trend/don%20mclean) | 7 | 1000%+ |
-| [sanremo 2027](https://www.qyqr.site/trend/sanremo%202027) | 1 | 1000%+ |
-| [cyberattack](https://www.qyqr.site/trend/cyberattack) | 1 | 1000%+ |
-| [劇場版 薬屋のひとりごと 亡妃の秘宝](https://www.qyqr.site/trend/%E5%8A%87%E5%A0%B4%E7%89%88%20%E8%96%AC%E5%B1%8B%E3%81%AE%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%94%E3%81%A8%20%E4%BA%A1%E5%A6%83%E3%81%AE%E7%A7%98%E5%AE%9D) | 1 | 1000%+ |
-| [pix](https://www.qyqr.site/trend/pix) | 1 | 1000%+ |
+| [don mclean](https://www.qyqr.site/trend/don%20mclean) | 6 | 1000%+ |
+| [jonbenet ramsey](https://www.qyqr.site/trend/jonbenet%20ramsey) | 2 | 1000%+ |
+| [pioggia](https://www.qyqr.site/trend/pioggia) | 1 | 1000%+ |
+| [rivalutazione](https://www.qyqr.site/trend/rivalutazione) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
@@ -68,6 +68,16 @@ Built directly from emerging search demand—no account required, runs directly 
 | [趋势词建站与域名机会评分器](https://www.qyqr.site/tools/seo-domain-opportunity-scorer) |
 | [独立开发 SaaS 订阅回本与 MRR 预测器](https://www.qyqr.site/tools/saas-mrr-breakeven-planner) |
 | [新站上线 SEO 与 GEO 自检清单器](https://www.qyqr.site/tools/technical-seo-launch-checker) |
+
+### Latest Bilingual Research Guides
+
+| English guide | 中文标题 |
+| --- | --- |
+| [Neuralese Searches Spike 1000% as AI Invents a Language We Can't Read](https://seo.qyqr.site/en/guides/neuralese-ai-language-explained-bacefeb52851) | 「神经语」搜索暴涨1000%：AI正在发明人类看不懂的语言 |
+| [Why Italy Is Searching for Pope Leo XIV’s Words to Priests](https://seo.qyqr.site/en/guides/pope-leo-xiv-priests-search-26e01b4ce528) | “教宗利奥十四世致司铎”：意大利热搜第一背后的真实故事 |
+| [Army-Navy Game Searches Spike 1000%: Why Everyone Is Looking It Up](https://seo.qyqr.site/en/guides/army-navy-game-search-spike-ba05ffbbe10e) | 陆军-海军橄榄球赛搜索量暴涨：一场比赛为何引爆全网 |
+| [CommBank's Outage Is Fixed—So Why Is Everyone Searching It Now?](https://seo.qyqr.site/en/guides/commbank-outage-search-spike-6a61b8666c69) | CommBank 大宕机后搜索飙到 1000%，澳洲人到底在慌什么 |
+| [Bangladesh Is Searching for 'ChatGPT 6.3 Astra' — a Version OpenAI Never Shipped](https://seo.qyqr.site/en/guides/chatgpt-6-3-astra-explained-06241b56aaa9) | “ChatGPT 6.3 Astra”搜索量在孟加拉突然暴涨，但官方根本没发过这个版本 |
 
 <!-- DAILY_SNAPSHOT_END -->
 
