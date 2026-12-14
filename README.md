@@ -42,22 +42,22 @@ Built directly from emerging search demand—no account required, runs directly 
 
 <!-- DAILY_SNAPSHOT_START -->
 
-## Daily Snapshot — 2026-12-13
+## Daily Snapshot — 2026-12-15
 
 ### Global Breakout Trends
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
 | [miss france 2027](https://www.qyqr.site/trend/miss%20france%202027) | 1 | 1000%+ |
-| [army navy game](https://www.qyqr.site/trend/army%20navy%20game) | 1 | 1000%+ |
+| [coles changes amid woolworths crisis](https://www.qyqr.site/trend/coles%20changes%20amid%20woolworths%20crisis) | 1 | 1000%+ |
 | [punch the monkey](https://www.qyqr.site/trend/punch%20the%20monkey) | 4 | 1000%+ |
 | [パンチくん](https://www.qyqr.site/trend/%E3%83%91%E3%83%B3%E3%83%81%E3%81%8F%E3%82%93) | 1 | 1000%+ |
 | [eamonn holmes](https://www.qyqr.site/trend/eamonn%20holmes) | 2 | 1000%+ |
 | [niat puasa rajab](https://www.qyqr.site/trend/niat%20puasa%20rajab) | 1 | 1000%+ |
-| [don mclean](https://www.qyqr.site/trend/don%20mclean) | 6 | 1000%+ |
-| [jonbenet ramsey](https://www.qyqr.site/trend/jonbenet%20ramsey) | 2 | 1000%+ |
-| [pioggia](https://www.qyqr.site/trend/pioggia) | 1 | 1000%+ |
-| [rivalutazione](https://www.qyqr.site/trend/rivalutazione) | 1 | 1000%+ |
+| [stefano de martino](https://www.qyqr.site/trend/stefano%20de%20martino) | 1 | 1000%+ |
+| [whatsapp down](https://www.qyqr.site/trend/whatsapp%20down) | 3 | 1000%+ |
+| [lee majors](https://www.qyqr.site/trend/lee%20majors) | 9 | 1000%+ |
+| [cheers actor tim cunningham passes](https://www.qyqr.site/trend/cheers%20actor%20tim%20cunningham%20passes) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
@@ -73,11 +73,11 @@ Built directly from emerging search demand—no account required, runs directly 
 
 | English guide | 中文标题 |
 | --- | --- |
-| [Neuralese Searches Spike 1000% as AI Invents a Language We Can't Read](https://seo.qyqr.site/en/guides/neuralese-ai-language-explained-bacefeb52851) | 「神经语」搜索暴涨1000%：AI正在发明人类看不懂的语言 |
-| [Why Italy Is Searching for Pope Leo XIV’s Words to Priests](https://seo.qyqr.site/en/guides/pope-leo-xiv-priests-search-26e01b4ce528) | “教宗利奥十四世致司铎”：意大利热搜第一背后的真实故事 |
-| [Army-Navy Game Searches Spike 1000%: Why Everyone Is Looking It Up](https://seo.qyqr.site/en/guides/army-navy-game-search-spike-ba05ffbbe10e) | 陆军-海军橄榄球赛搜索量暴涨：一场比赛为何引爆全网 |
-| [CommBank's Outage Is Fixed—So Why Is Everyone Searching It Now?](https://seo.qyqr.site/en/guides/commbank-outage-search-spike-6a61b8666c69) | CommBank 大宕机后搜索飙到 1000%，澳洲人到底在慌什么 |
-| [Bangladesh Is Searching for 'ChatGPT 6.3 Astra' — a Version OpenAI Never Shipped](https://seo.qyqr.site/en/guides/chatgpt-6-3-astra-explained-06241b56aaa9) | “ChatGPT 6.3 Astra”搜索量在孟加拉突然暴涨，但官方根本没发过这个版本 |
+| [WhatsApp Down? India, Indonesia and Pakistan Are Googling It en Masse](https://seo.qyqr.site/en/guides/whatsapp-down-india-indonesia-pakistan-82b1196704a7) | WhatsApp又崩了？印度、印尼、巴基斯坦用户集体刷屏「whatsapp down」 |
+| [Instagram Down? Why the Whole Internet Googled It at Once](https://seo.qyqr.site/en/guides/is-instagram-down-551fafcd4392) | Instagram又崩了？全球热搜「is instagram down」为何一夜暴涨 |
+| [Payco Search Volume Jumps 1000% in Korea: What's Really Driving the Spike](https://seo.qyqr.site/en/guides/trend-0dd758825220) | 페이코搜索量暴增1000%：韩国支付巨头为何突然被围观 |
+| [Dario Amodei Search Spikes 1000%: Why the Anthropic CEO Is Everywhere](https://seo.qyqr.site/en/guides/dario-amodei-f7d99349b343) | Dario Amodei 搜索暴涨1000%：Anthropic CEO 为何突然被全网围观 |
+| [Why 'Technology News' Searches Spiked 1000% in the US—and It's Not About Gadgets](https://seo.qyqr.site/en/guides/technology-news-0d91aa47e493) | “科技新闻”突然飙升1000%：美国人在搜什么，又在慌什么 |
 
 <!-- DAILY_SNAPSHOT_END -->
 
