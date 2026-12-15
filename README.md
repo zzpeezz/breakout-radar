@@ -42,27 +42,29 @@ Built directly from emerging search demand—no account required, runs directly 
 
 <!-- DAILY_SNAPSHOT_START -->
 
-## Daily Snapshot — 2026-12-15
+## Daily Snapshot — 2026-12-16
 
 ### Global Breakout Trends
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
-| [miss france 2027](https://www.qyqr.site/trend/miss%20france%202027) | 1 | 1000%+ |
-| [coles changes amid woolworths crisis](https://www.qyqr.site/trend/coles%20changes%20amid%20woolworths%20crisis) | 1 | 1000%+ |
+| [shana mendes](https://www.qyqr.site/trend/shana%20mendes) | 1 | 1000%+ |
+| [lee majors](https://www.qyqr.site/trend/lee%20majors) | 9 | 1000%+ |
+| [nik yang anda masukkan belum ditetapkan sebagai calon penerima bsu tahun 2026](https://www.qyqr.site/trend/nik%20yang%20anda%20masukkan%20belum%20ditetapkan%20sebagai%20calon%20penerima%20bsu%20tahun%202026) | 1 | 1000%+ |
 | [punch the monkey](https://www.qyqr.site/trend/punch%20the%20monkey) | 4 | 1000%+ |
 | [パンチくん](https://www.qyqr.site/trend/%E3%83%91%E3%83%B3%E3%83%81%E3%81%8F%E3%82%93) | 1 | 1000%+ |
 | [eamonn holmes](https://www.qyqr.site/trend/eamonn%20holmes) | 2 | 1000%+ |
-| [niat puasa rajab](https://www.qyqr.site/trend/niat%20puasa%20rajab) | 1 | 1000%+ |
-| [stefano de martino](https://www.qyqr.site/trend/stefano%20de%20martino) | 1 | 1000%+ |
-| [whatsapp down](https://www.qyqr.site/trend/whatsapp%20down) | 3 | 1000%+ |
-| [lee majors](https://www.qyqr.site/trend/lee%20majors) | 9 | 1000%+ |
-| [cheers actor tim cunningham passes](https://www.qyqr.site/trend/cheers%20actor%20tim%20cunningham%20passes) | 1 | 1000%+ |
+| [jonbenet ramsey](https://www.qyqr.site/trend/jonbenet%20ramsey) | 4 | 1000%+ |
+| [justin timberlake documentary](https://www.qyqr.site/trend/justin%20timberlake%20documentary) | 1 | 1000%+ |
+| [meteo natale](https://www.qyqr.site/trend/meteo%20natale) | 1 | 1000%+ |
+| [fg youth grant payment banks](https://www.qyqr.site/trend/fg%20youth%20grant%20payment%20banks) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
 | Tool |
 | --- |
+| [活动追踪器怎么选：无屏款、智能手表与 APP 对照](https://www.qyqr.site/tools/activity-tracker) |
+| [加拿大养老金计划（CPP）12月发放查询：日期、金额与到账核对](https://www.qyqr.site/tools/canada-pension-plan-december-payout) |
 | [AI 与加密：威胁、应对与隐私工具全景](https://www.qyqr.site/tools/ai-encryption) |
 | [AI 大模型 API Token 与月度成本测算器](https://www.qyqr.site/tools/ai-api-token-cost-calculator) |
 | [趋势词建站与域名机会评分器](https://www.qyqr.site/tools/seo-domain-opportunity-scorer) |
@@ -73,11 +75,11 @@ Built directly from emerging search demand—no account required, runs directly 
 
 | English guide | 中文标题 |
 | --- | --- |
+| [Korea's Free AI Agent 'Everyone's AI' Spikes 1000%—But Can You Trust It?](https://seo.qyqr.site/en/guides/korea-everyones-ai-agent-review-8bd22ec96be4) | 韩国「모두의 AI」搜索暴涨1000%：免费AI代理是神器还是噱头？ |
+| [ChatGPT Skydive Searches Jump 1000% in the UK: One Prompt From Your Bedroom](https://seo.qyqr.site/en/guides/chatgpt-skydive-prompt-guide-5145fb70a310) | ChatGPT 跳伞搜索暴涨 1000%：一个提示词如何让卧室变成万米高空 |
 | [WhatsApp Down? India, Indonesia and Pakistan Are Googling It en Masse](https://seo.qyqr.site/en/guides/whatsapp-down-india-indonesia-pakistan-82b1196704a7) | WhatsApp又崩了？印度、印尼、巴基斯坦用户集体刷屏「whatsapp down」 |
 | [Instagram Down? Why the Whole Internet Googled It at Once](https://seo.qyqr.site/en/guides/is-instagram-down-551fafcd4392) | Instagram又崩了？全球热搜「is instagram down」为何一夜暴涨 |
 | [Payco Search Volume Jumps 1000% in Korea: What's Really Driving the Spike](https://seo.qyqr.site/en/guides/trend-0dd758825220) | 페이코搜索量暴增1000%：韩国支付巨头为何突然被围观 |
-| [Dario Amodei Search Spikes 1000%: Why the Anthropic CEO Is Everywhere](https://seo.qyqr.site/en/guides/dario-amodei-f7d99349b343) | Dario Amodei 搜索暴涨1000%：Anthropic CEO 为何突然被全网围观 |
-| [Why 'Technology News' Searches Spiked 1000% in the US—and It's Not About Gadgets](https://seo.qyqr.site/en/guides/technology-news-0d91aa47e493) | “科技新闻”突然飙升1000%：美国人在搜什么，又在慌什么 |
 
 <!-- DAILY_SNAPSHOT_END -->
 
