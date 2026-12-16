@@ -7,6 +7,7 @@ const BOARD_PATH = '/api/board?hideNews=1&growth=1000&sort=volume&dir=desc';
 const START = '<!-- DAILY_SNAPSHOT_START -->';
 const END = '<!-- DAILY_SNAPSHOT_END -->';
 const TREND_LIMIT = 10;
+const TOOL_LIMIT = 12;
 const GUIDE_LIMIT = 5;
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 const ADDRESS_PATTERN = /(?:[a-z][a-z\d+.-]*:\/\/|\/\/)[^\s<>()\[\]|]+|[^\s<>()\[\]|@]+@[\p{L}\d.-]+|(?:[\p{L}\d](?:[\p{L}\d-]*[\p{L}\d])?[.。．｡])+[\p{L}]{2,}(?![\p{L}\d-])|(?:\b\d{1,3}\.){3}\d{1,3}\b/giu;
@@ -73,11 +74,18 @@ export function renderSnapshotSection({ board, tools, guides = [] }) {
     `${growth}%+`,
   ]);
 
-  const toolRows = tools.flatMap(tool => {
+  const publishedTools = tools.flatMap(tool => {
     const slug = publicSegment(tool?.slug);
     if (!slug || !hasText(tool.title) || (tool.status && tool.status !== 'published')) return [];
-    return [[publicLink(tool.title, MAIN_PUBLIC_ORIGIN, '/tools/', slug)]];
+    const ts = Date.parse(tool.publishedAt || tool.updatedAt || '') || 0;
+    return [{ slug, title: tool.title, ts }];
   });
+  const orderedTools = publishedTools.some(t => t.ts > 0)
+    ? [...publishedTools].sort((a, b) => b.ts - a.ts)
+    : publishedTools;
+  const toolRows = orderedTools.slice(0, TOOL_LIMIT).map(tool => [
+    publicLink(tool.title, MAIN_PUBLIC_ORIGIN, '/tools/', tool.slug),
+  ]);
 
   const guideRows = guides
     .filter(guide => publicSegment(guide?.slug) && hasText(guide.en?.title) && hasText(guide.zh?.title))
@@ -88,18 +96,28 @@ export function renderSnapshotSection({ board, tools, guides = [] }) {
       escapeCell(guide.zh.title),
     ]);
 
+  const toolSection = toolRows.length
+    ? renderTable(['Tool'], toolRows) + (orderedTools.length > TOOL_LIMIT
+      ? `\n\n[Browse all ${orderedTools.length} live tools →](${MAIN_PUBLIC_ORIGIN}/tools)`
+      : '')
+    : `[Browse free tools](${MAIN_PUBLIC_ORIGIN}/tools)`;
+
   const sections = [
     `## Daily Snapshot — ${escapeCell(board.day)}`,
     '### Global Breakout Trends',
     trendRows.length ? renderTable(['Search term', 'Markets', 'Growth band'], trendRows)
       : 'No active breakout terms are available for this snapshot.',
     '### Free Interactive Tools',
-    toolRows.length ? renderTable(['Tool'], toolRows) : `[Browse free tools](${MAIN_PUBLIC_ORIGIN}/tools)`,
+    toolSection,
   ];
   if (guideRows.length) {
     sections.push('### Latest Bilingual Research Guides',
       renderTable(['English guide', '中文标题'], guideRows));
   }
+  const safeDay = DATE_PATTERN.test(board.day) ? board.day : '';
+  sections.push(
+    `Explore: ${safeDay ? `[Daily Digest (${safeDay})](${SEO_PUBLIC_ORIGIN}/en/digest/${safeDay}) · [中文日报](${SEO_PUBLIC_ORIGIN}/digest/${safeDay}) · ` : ''}[All Tools](${MAIN_PUBLIC_ORIGIN}/tools) · [Trend Studio](${MAIN_PUBLIC_ORIGIN}/studio)`
+  );
   return sections.join('\n\n');
 }
 
@@ -116,15 +134,20 @@ export function updateReadmeContent(readme, section) {
 }
 
 async function fetchJson(fetchImpl, origin, path) {
-  try {
-    const response = await fetchImpl(new URL(path, origin), {
-      headers: { Accept: 'application/json' },
-      signal: AbortSignal.timeout(15_000),
-    });
-    return response.ok ? await response.json() : null;
-  } catch {
-    return null;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const response = await fetchImpl(new URL(path, origin), {
+        headers: { Accept: 'application/json' },
+        signal: AbortSignal.timeout(35_000),
+      });
+      if (response.ok) return await response.json();
+      if (response.status < 500 && response.status !== 429) return null;
+    } catch {
+      // Retry once on transient network/cold-start timeout.
+    }
+    if (attempt === 0) await new Promise(resolve => setTimeout(resolve, 600));
   }
+  return null;
 }
 
 export async function loadSnapshot({
@@ -156,7 +179,7 @@ export async function loadSnapshot({
     await fetchMain('/api/briefing', data => Array.isArray(data?.guides), 'research guides').catch(() => null);
   const items = [...board.items];
   for (let page = 2; page <= board.pages && selectTrends(items).length < TREND_LIMIT; page++) {
-    const next = await fetchMain(`${BOARD_PATH}&page=${page}`,
+    const next = await fetchMain(`${BOARD_PATH}&date=${encodeURIComponent(board.day)}&page=${page}`,
       data => validBoard(data) && data.day === board.day && data.page === page, 'breakout trends');
     items.push(...next.items);
   }
@@ -190,8 +213,9 @@ async function main() {
 if (import.meta.main) {
   try {
     await main();
-  } catch {
-    console.error('Could not update the README snapshot. Check the snapshot markers and feed availability.');
+  } catch (error) {
+    const detail = redactAddresses(String(error?.message || 'unknown error'));
+    console.error(`Could not update the README snapshot (${detail}). Check the snapshot markers and feed availability.`);
     process.exitCode = 1;
   }
 }

@@ -3,6 +3,7 @@ name: Daily feed
 on:
   schedule:
     - cron: '15 2 * * *'
+    - cron: '15 14 * * *'
   workflow_dispatch:
 
 permissions:
