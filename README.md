@@ -42,21 +42,21 @@ Built directly from emerging search demand—no account required, runs directly 
 
 <!-- DAILY_SNAPSHOT_START -->
 
-## Daily Snapshot — 2026-12-16
+## Daily Snapshot — 2026-12-17
 
 ### Global Breakout Trends
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
-| [shana mendes](https://www.qyqr.site/trend/shana%20mendes) | 1 | 1000%+ |
 | [eamonn holmes](https://www.qyqr.site/trend/eamonn%20holmes) | 4 | 1000%+ |
 | [lee majors](https://www.qyqr.site/trend/lee%20majors) | 9 | 1000%+ |
 | [nik yang anda masukkan belum ditetapkan sebagai calon penerima bsu tahun 2026](https://www.qyqr.site/trend/nik%20yang%20anda%20masukkan%20belum%20ditetapkan%20sebagai%20calon%20penerima%20bsu%20tahun%202026) | 1 | 1000%+ |
 | [punch the monkey](https://www.qyqr.site/trend/punch%20the%20monkey) | 4 | 1000%+ |
 | [パンチくん](https://www.qyqr.site/trend/%E3%83%91%E3%83%B3%E3%83%81%E3%81%8F%E3%82%93) | 1 | 1000%+ |
-| [jonbenet ramsey](https://www.qyqr.site/trend/jonbenet%20ramsey) | 4 | 1000%+ |
+| [jonbenet ramsey](https://www.qyqr.site/trend/jonbenet%20ramsey) | 2 | 1000%+ |
 | [hackers access bunnings customer data](https://www.qyqr.site/trend/hackers%20access%20bunnings%20customer%20data) | 1 | 1000%+ |
 | [justin timberlake documentary](https://www.qyqr.site/trend/justin%20timberlake%20documentary) | 1 | 1000%+ |
+| [adrian sutil](https://www.qyqr.site/trend/adrian%20sutil) | 1 | 1000%+ |
 | [arisa](https://www.qyqr.site/trend/arisa) | 1 | 1000%+ |
 
 ### Free Interactive Tools
@@ -83,7 +83,7 @@ Built directly from emerging search demand—no account required, runs directly 
 | [ChatGPT Skydive Searches Jump 1000% in the UK: One Prompt From Your Bedroom](https://seo.qyqr.site/en/guides/chatgpt-skydive-prompt-guide-5145fb70a310) | ChatGPT 跳伞搜索暴涨 1000%：一个提示词如何让卧室变成万米高空 |
 | [WhatsApp Down? India, Indonesia and Pakistan Are Googling It en Masse](https://seo.qyqr.site/en/guides/whatsapp-down-india-indonesia-pakistan-82b1196704a7) | WhatsApp又崩了？印度、印尼、巴基斯坦用户集体刷屏「whatsapp down」 |
 
-Explore: [Daily Digest (2026-12-16)](https://seo.qyqr.site/en/digest/2026-12-16) · [中文日报](https://seo.qyqr.site/digest/2026-12-16) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
+Explore: [Daily Digest (2026-12-17)](https://seo.qyqr.site/en/digest/2026-12-17) · [中文日报](https://seo.qyqr.site/digest/2026-12-17) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
 
 <!-- DAILY_SNAPSHOT_END -->
 
