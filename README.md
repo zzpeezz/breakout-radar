@@ -49,20 +49,22 @@ Built directly from emerging search demand—no account required, runs directly 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
 | [shana mendes](https://www.qyqr.site/trend/shana%20mendes) | 1 | 1000%+ |
+| [eamonn holmes](https://www.qyqr.site/trend/eamonn%20holmes) | 4 | 1000%+ |
 | [lee majors](https://www.qyqr.site/trend/lee%20majors) | 9 | 1000%+ |
 | [nik yang anda masukkan belum ditetapkan sebagai calon penerima bsu tahun 2026](https://www.qyqr.site/trend/nik%20yang%20anda%20masukkan%20belum%20ditetapkan%20sebagai%20calon%20penerima%20bsu%20tahun%202026) | 1 | 1000%+ |
 | [punch the monkey](https://www.qyqr.site/trend/punch%20the%20monkey) | 4 | 1000%+ |
 | [パンチくん](https://www.qyqr.site/trend/%E3%83%91%E3%83%B3%E3%83%81%E3%81%8F%E3%82%93) | 1 | 1000%+ |
-| [eamonn holmes](https://www.qyqr.site/trend/eamonn%20holmes) | 2 | 1000%+ |
 | [jonbenet ramsey](https://www.qyqr.site/trend/jonbenet%20ramsey) | 4 | 1000%+ |
+| [hackers access bunnings customer data](https://www.qyqr.site/trend/hackers%20access%20bunnings%20customer%20data) | 1 | 1000%+ |
 | [justin timberlake documentary](https://www.qyqr.site/trend/justin%20timberlake%20documentary) | 1 | 1000%+ |
-| [meteo natale](https://www.qyqr.site/trend/meteo%20natale) | 1 | 1000%+ |
-| [fg youth grant payment banks](https://www.qyqr.site/trend/fg%20youth%20grant%20payment%20banks) | 1 | 1000%+ |
+| [arisa](https://www.qyqr.site/trend/arisa) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
 | Tool |
 | --- |
+| [Gemini Decision 2 选型指南：分类、路由与打分怎么选](https://www.qyqr.site/tools/gemini-decision-2-model) |
+| [AI 对数字安全的威胁：澳洲中文对照自查指南](https://www.qyqr.site/tools/ai-threats-to-digital-security) |
 | [活动追踪器怎么选：无屏款、智能手表与 APP 对照](https://www.qyqr.site/tools/activity-tracker) |
 | [加拿大养老金计划（CPP）12月发放查询：日期、金额与到账核对](https://www.qyqr.site/tools/canada-pension-plan-december-payout) |
 | [AI 与加密：威胁、应对与隐私工具全景](https://www.qyqr.site/tools/ai-encryption) |
@@ -75,11 +77,13 @@ Built directly from emerging search demand—no account required, runs directly 
 
 | English guide | 中文标题 |
 | --- | --- |
+| [Australia's Workplace AI Shift: The Real Story Behind the Search Surge](https://seo.qyqr.site/en/guides/australian-workplaces-ai-shift-976cef015392) | 澳洲职场AI大迁徙：一场正在悄悄发生的重构 |
+| [ChatGPT Skydive Goes Viral: Say It, and Your Computer Does It — AGI or Hype?](https://seo.qyqr.site/en/guides/chatgpt-skydive-viral-guide-5382cf5bf1d4) | ChatGPT「Skydive」刷屏：说句话就能控制电脑，它到底是AGI还是新麻烦？ |
 | [Korea's Free AI Agent 'Everyone's AI' Spikes 1000%—But Can You Trust It?](https://seo.qyqr.site/en/guides/korea-everyones-ai-agent-review-8bd22ec96be4) | 韩国「모두의 AI」搜索暴涨1000%：免费AI代理是神器还是噱头？ |
 | [ChatGPT Skydive Searches Jump 1000% in the UK: One Prompt From Your Bedroom](https://seo.qyqr.site/en/guides/chatgpt-skydive-prompt-guide-5145fb70a310) | ChatGPT 跳伞搜索暴涨 1000%：一个提示词如何让卧室变成万米高空 |
 | [WhatsApp Down? India, Indonesia and Pakistan Are Googling It en Masse](https://seo.qyqr.site/en/guides/whatsapp-down-india-indonesia-pakistan-82b1196704a7) | WhatsApp又崩了？印度、印尼、巴基斯坦用户集体刷屏「whatsapp down」 |
-| [Instagram Down? Why the Whole Internet Googled It at Once](https://seo.qyqr.site/en/guides/is-instagram-down-551fafcd4392) | Instagram又崩了？全球热搜「is instagram down」为何一夜暴涨 |
-| [Payco Search Volume Jumps 1000% in Korea: What's Really Driving the Spike](https://seo.qyqr.site/en/guides/trend-0dd758825220) | 페이코搜索量暴增1000%：韩国支付巨头为何突然被围观 |
+
+Explore: [Daily Digest (2026-12-16)](https://seo.qyqr.site/en/digest/2026-12-16) · [中文日报](https://seo.qyqr.site/digest/2026-12-16) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
 
 <!-- DAILY_SNAPSHOT_END -->
 
