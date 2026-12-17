@@ -53,16 +53,21 @@ Built directly from emerging search demand—no account required, runs directly 
 | [nik yang anda masukkan belum ditetapkan sebagai calon penerima bsu tahun 2026](https://www.qyqr.site/trend/nik%20yang%20anda%20masukkan%20belum%20ditetapkan%20sebagai%20calon%20penerima%20bsu%20tahun%202026) | 1 | 1000%+ |
 | [punch the monkey](https://www.qyqr.site/trend/punch%20the%20monkey) | 4 | 1000%+ |
 | [パンチくん](https://www.qyqr.site/trend/%E3%83%91%E3%83%B3%E3%83%81%E3%81%8F%E3%82%93) | 1 | 1000%+ |
-| [jonbenet ramsey](https://www.qyqr.site/trend/jonbenet%20ramsey) | 2 | 1000%+ |
-| [hackers access bunnings customer data](https://www.qyqr.site/trend/hackers%20access%20bunnings%20customer%20data) | 1 | 1000%+ |
+| [jonbenet ramsey](https://www.qyqr.site/trend/jonbenet%20ramsey) | 3 | 1000%+ |
+| [河合郁人](https://www.qyqr.site/trend/%E6%B2%B3%E5%90%88%E9%83%81%E4%BA%BA) | 1 | 1000%+ |
 | [justin timberlake documentary](https://www.qyqr.site/trend/justin%20timberlake%20documentary) | 1 | 1000%+ |
 | [adrian sutil](https://www.qyqr.site/trend/adrian%20sutil) | 1 | 1000%+ |
-| [arisa](https://www.qyqr.site/trend/arisa) | 1 | 1000%+ |
+| [reform uk licence fee dispute](https://www.qyqr.site/trend/reform%20uk%20licence%20fee%20dispute) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
 | Tool |
 | --- |
+| [모두의 AI（모두아이）中文上手指南：免费吗、从哪进、能办什么](https://www.qyqr.site/tools/ai-f1a9485f) |
+| [美国房贷月供与利率情景计算器](https://www.qyqr.site/tools/us-housing-market-mortgage-rates) |
+| [防AI诈骗自查：先补最容易被利用的缺口](https://www.qyqr.site/tools/how-to-protect-against-ai-hacks) |
+| [苹果 Siri AI 和解索赔自查（2026 年 12 月 21 日截止）](https://www.qyqr.site/tools/smartphone-ai-settlement) |
+| [澳大利亚职场 AI 变化：岗位、心理与准备清单](https://www.qyqr.site/tools/australian-workplaces-ai-shift) |
 | [Gemini Decision 2 选型指南：分类、路由与打分怎么选](https://www.qyqr.site/tools/gemini-decision-2-model) |
 | [AI 对数字安全的威胁：澳洲中文对照自查指南](https://www.qyqr.site/tools/ai-threats-to-digital-security) |
 | [活动追踪器怎么选：无屏款、智能手表与 APP 对照](https://www.qyqr.site/tools/activity-tracker) |
@@ -70,18 +75,18 @@ Built directly from emerging search demand—no account required, runs directly 
 | [AI 与加密：威胁、应对与隐私工具全景](https://www.qyqr.site/tools/ai-encryption) |
 | [AI 大模型 API Token 与月度成本测算器](https://www.qyqr.site/tools/ai-api-token-cost-calculator) |
 | [趋势词建站与域名机会评分器](https://www.qyqr.site/tools/seo-domain-opportunity-scorer) |
-| [独立开发 SaaS 订阅回本与 MRR 预测器](https://www.qyqr.site/tools/saas-mrr-breakeven-planner) |
-| [新站上线 SEO 与 GEO 自检清单器](https://www.qyqr.site/tools/technical-seo-launch-checker) |
+
+[Browse all 14 live tools →](https://www.qyqr.site/tools)
 
 ### Latest Bilingual Research Guides
 
 | English guide | 中文标题 |
 | --- | --- |
+| [US Mortgage Rates Above 7%: A Buyer's Payment Reality Check](https://seo.qyqr.site/en/guides/us-housing-mortgage-rate-scenarios-84ca64009c76) | 美国房贷利率破7%：买房人月供算账指南 |
+| [AI hacks are automating the con: a 10-minute self-check to close the gaps](https://seo.qyqr.site/en/guides/protect-against-ai-hacks-guide-682fa4802d71) | AI黑客已盯上你的账户：三步自查，别再被「智能」骗局掏空 |
+| [Apple Siri AI Settlement: Check These 3 Things Before the Dec 21 Deadline](https://seo.qyqr.site/en/guides/apple-siri-ai-settlement-deadline-check-bd36bbc8b33f) | 苹果 Siri AI 和解金能领吗？12 月 21 日截止，先查这三件事 |
+| [Korea's '폴스타' Search Spike: Polestar the EV or Pollstar the Tour Chart?](https://seo.qyqr.site/en/guides/polestar-pollstar-korea-search-spike-b7725da2e862) | 「폴스타」搜索暴涨1000%：韩网热议的Polestar到底是车还是演出榜？ |
 | [Australia's Workplace AI Shift: The Real Story Behind the Search Surge](https://seo.qyqr.site/en/guides/australian-workplaces-ai-shift-976cef015392) | 澳洲职场AI大迁徙：一场正在悄悄发生的重构 |
-| [ChatGPT Skydive Goes Viral: Say It, and Your Computer Does It — AGI or Hype?](https://seo.qyqr.site/en/guides/chatgpt-skydive-viral-guide-5382cf5bf1d4) | ChatGPT「Skydive」刷屏：说句话就能控制电脑，它到底是AGI还是新麻烦？ |
-| [Korea's Free AI Agent 'Everyone's AI' Spikes 1000%—But Can You Trust It?](https://seo.qyqr.site/en/guides/korea-everyones-ai-agent-review-8bd22ec96be4) | 韩国「모두의 AI」搜索暴涨1000%：免费AI代理是神器还是噱头？ |
-| [ChatGPT Skydive Searches Jump 1000% in the UK: One Prompt From Your Bedroom](https://seo.qyqr.site/en/guides/chatgpt-skydive-prompt-guide-5145fb70a310) | ChatGPT 跳伞搜索暴涨 1000%：一个提示词如何让卧室变成万米高空 |
-| [WhatsApp Down? India, Indonesia and Pakistan Are Googling It en Masse](https://seo.qyqr.site/en/guides/whatsapp-down-india-indonesia-pakistan-82b1196704a7) | WhatsApp又崩了？印度、印尼、巴基斯坦用户集体刷屏「whatsapp down」 |
 
 Explore: [Daily Digest (2026-12-17)](https://seo.qyqr.site/en/digest/2026-12-17) · [中文日报](https://seo.qyqr.site/digest/2026-12-17) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
 
