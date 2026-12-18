@@ -42,7 +42,7 @@ Built directly from emerging search demand—no account required, runs directly 
 
 <!-- DAILY_SNAPSHOT_START -->
 
-## Daily Snapshot — 2026-12-18
+## Daily Snapshot — 2026-12-19
 
 ### Global Breakout Trends
 
@@ -50,14 +50,14 @@ Built directly from emerging search demand—no account required, runs directly 
 | --- | --- | --- |
 | [河合郁人](https://www.qyqr.site/trend/%E6%B2%B3%E5%90%88%E9%83%81%E4%BA%BA) | 1 | 1000%+ |
 | [lee majors](https://www.qyqr.site/trend/lee%20majors) | 9 | 1000%+ |
-| [punch the monkey](https://www.qyqr.site/trend/punch%20the%20monkey) | 4 | 1000%+ |
-| [パンチくん](https://www.qyqr.site/trend/%E3%83%91%E3%83%B3%E3%83%81%E3%81%8F%E3%82%93) | 1 | 1000%+ |
-| [bmkg](https://www.qyqr.site/trend/bmkg) | 1 | 1000%+ |
+| [avengers secret wars](https://www.qyqr.site/trend/avengers%20secret%20wars) | 2 | 1000%+ |
+| [100 pound energy payment eligibility](https://www.qyqr.site/trend/100%20pound%20energy%20payment%20eligibility) | 1 | 1000%+ |
 | [credor](https://www.qyqr.site/trend/credor) | 1 | 1000%+ |
-| [roman kolinka](https://www.qyqr.site/trend/roman%20kolinka) | 1 | 1000%+ |
+| [william sheller](https://www.qyqr.site/trend/william%20sheller) | 1 | 1000%+ |
 | [19.61 driveway charge](https://www.qyqr.site/trend/19.61%20driveway%20charge) | 1 | 1000%+ |
 | [eamonn holmes](https://www.qyqr.site/trend/eamonn%20holmes) | 3 | 1000%+ |
-| [山田 航 平](https://www.qyqr.site/trend/%E5%B1%B1%E7%94%B0%20%E8%88%AA%20%E5%B9%B3) | 1 | 1000%+ |
+| [isolde barth](https://www.qyqr.site/trend/isolde%20barth) | 1 | 1000%+ |
+| [doomsday review](https://www.qyqr.site/trend/doomsday%20review) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
@@ -82,13 +82,13 @@ Built directly from emerging search demand—no account required, runs directly 
 
 | English guide | 中文标题 |
 | --- | --- |
+| [A Manga Artist Told Fans He Used AI and Apologized First](https://seo.qyqr.site/en/guides/manga-artist-ai-apology-backlash-59f164819921) | 日本漫画家用AI被抓包：田辺剛为何被推上风口浪尖 |
 | [ARTEX AI: 1,465 Servers Exposed, 1000% Search Spike in UK](https://seo.qyqr.site/en/guides/artex-ai-hacking-framework-53b0a76fa729) | ARTEX AI 突增千倍？开源黑客框架曝光，1465 台服务器裸奔 |
 | [‘Doomsday Review’ Searches Spike 1000%: How to Find the Right Avengers Score](https://seo.qyqr.site/en/guides/doomsday-review-search-guide-a9c0bd79c3a2) | 「Doomsday Review」搜索暴涨10倍：复仇者联盟新片未映先火，评分去哪看？ |
 | [Why an Anthropic cofounder and 2027 predictions suddenly went viral](https://seo.qyqr.site/en/guides/anthropic-cofounder-2027-predictions-0ff2ad795b3a) | Anthropic联合创始人2027预测为何突然刷屏：AI会不会跑赢人类？ |
 | [Why 'eng vs sa' Searches Jumped 1000% Across South Asia](https://seo.qyqr.site/en/guides/eng-vs-sa-search-surge-d572836da4e5) | 「eng vs sa」搜索量暴涨1000%，板球迷在找什么？ |
-| [Google Gemini 2 Decision Searches Spike in Bangladesh: What's Behind It](https://seo.qyqr.site/en/guides/google-gemini-2-decision-tools-bangladesh-114c761db593) | Google Gemini 2 决策热：孟加拉国用户为何突然搜爆？ |
 
-Explore: [Daily Digest (2026-12-18)](https://seo.qyqr.site/en/digest/2026-12-18) · [中文日报](https://seo.qyqr.site/digest/2026-12-18) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
+Explore: [Daily Digest (2026-12-19)](https://seo.qyqr.site/en/digest/2026-12-19) · [中文日报](https://seo.qyqr.site/digest/2026-12-19) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
 
 <!-- DAILY_SNAPSHOT_END -->
 
