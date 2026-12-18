@@ -48,45 +48,45 @@ Built directly from emerging search demand—no account required, runs directly 
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
+| [河合郁人](https://www.qyqr.site/trend/%E6%B2%B3%E5%90%88%E9%83%81%E4%BA%BA) | 1 | 1000%+ |
 | [lee majors](https://www.qyqr.site/trend/lee%20majors) | 9 | 1000%+ |
 | [punch the monkey](https://www.qyqr.site/trend/punch%20the%20monkey) | 4 | 1000%+ |
 | [パンチくん](https://www.qyqr.site/trend/%E3%83%91%E3%83%B3%E3%83%81%E3%81%8F%E3%82%93) | 1 | 1000%+ |
-| [河合郁人](https://www.qyqr.site/trend/%E6%B2%B3%E5%90%88%E9%83%81%E4%BA%BA) | 1 | 1000%+ |
+| [bmkg](https://www.qyqr.site/trend/bmkg) | 1 | 1000%+ |
 | [credor](https://www.qyqr.site/trend/credor) | 1 | 1000%+ |
-| [justin timberlake documentary](https://www.qyqr.site/trend/justin%20timberlake%20documentary) | 1 | 1000%+ |
-| [isolde barth](https://www.qyqr.site/trend/isolde%20barth) | 1 | 1000%+ |
 | [roman kolinka](https://www.qyqr.site/trend/roman%20kolinka) | 1 | 1000%+ |
-| [bonifico](https://www.qyqr.site/trend/bonifico) | 1 | 1000%+ |
-| [bbc household fee burnham announcement](https://www.qyqr.site/trend/bbc%20household%20fee%20burnham%20announcement) | 1 | 1000%+ |
+| [19.61 driveway charge](https://www.qyqr.site/trend/19.61%20driveway%20charge) | 1 | 1000%+ |
+| [eamonn holmes](https://www.qyqr.site/trend/eamonn%20holmes) | 3 | 1000%+ |
+| [山田 航 平](https://www.qyqr.site/trend/%E5%B1%B1%E7%94%B0%20%E8%88%AA%20%E5%B9%B3) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
 | Tool |
 | --- |
+| [尼日利亚油库降价与各地油价对照](https://www.qyqr.site/tools/fuel-price-cuts-nigerian-depots) |
+| [加拿大数字中断清单：断网、停电与银行故障的家庭准备指南](https://www.qyqr.site/tools/digital-disruption-checklist-canada) |
+| [ChatGPT Skydive 能用吗？Mac、订阅与 Gemini Computer Use 对照](https://www.qyqr.site/tools/chatgpt-skydiver) |
+| [GPT-6.3 Astra 一页速览：版本、能力、价格与争议](https://www.qyqr.site/tools/gpt-6-3-astra-c21dcada) |
+| [AI 데이터센터 首尔观察站](https://www.qyqr.site/tools/ai-c288accf) |
+| [Bamboo 自愿托管：澳洲用户下一步该做什么](https://www.qyqr.site/tools/bamboo-app-voluntary-administration) |
 | [巴基斯坦汽柴油调价速查与油费测算](https://www.qyqr.site/tools/petrol-and-diesel-price-revision) |
 | [모두의 AI（모두아이）中文上手指南：免费吗、从哪进、能办什么](https://www.qyqr.site/tools/ai-f1a9485f) |
 | [美国房贷月供与利率情景计算器](https://www.qyqr.site/tools/us-housing-market-mortgage-rates) |
 | [防AI诈骗自查：先补最容易被利用的缺口](https://www.qyqr.site/tools/how-to-protect-against-ai-hacks) |
 | [苹果 Siri AI 和解索赔自查（2026 年 12 月 21 日截止）](https://www.qyqr.site/tools/smartphone-ai-settlement) |
 | [澳大利亚职场 AI 变化：岗位、心理与准备清单](https://www.qyqr.site/tools/australian-workplaces-ai-shift) |
-| [Gemini Decision 2 选型指南：分类、路由与打分怎么选](https://www.qyqr.site/tools/gemini-decision-2-model) |
-| [AI 对数字安全的威胁：澳洲中文对照自查指南](https://www.qyqr.site/tools/ai-threats-to-digital-security) |
-| [活动追踪器怎么选：无屏款、智能手表与 APP 对照](https://www.qyqr.site/tools/activity-tracker) |
-| [加拿大养老金计划（CPP）12月发放查询：日期、金额与到账核对](https://www.qyqr.site/tools/canada-pension-plan-december-payout) |
-| [AI 与加密：威胁、应对与隐私工具全景](https://www.qyqr.site/tools/ai-encryption) |
-| [AI 大模型 API Token 与月度成本测算器](https://www.qyqr.site/tools/ai-api-token-cost-calculator) |
 
-[Browse all 15 live tools →](https://www.qyqr.site/tools)
+[Browse all 21 live tools →](https://www.qyqr.site/tools)
 
 ### Latest Bilingual Research Guides
 
 | English guide | 中文标题 |
 | --- | --- |
-| [Bamboo App Enters Voluntary Administration: What Australian Users Need to Know](https://seo.qyqr.site/en/guides/bamboo-app-voluntary-administration-1e9a82cfa235) | 澳洲 Bamboo App 进入自愿托管：用户的钱和账号怎么办？ |
-| [Google's Gemini Titanium Is a Security AI You Can't Just Sign Up For](https://seo.qyqr.site/en/guides/gemini-titanium-cybersecurity-model-aba8ed5dc7b9) | 谷歌突袭网络安全圈：Gemini Titanium 只给「白名单」伙伴用 |
-| [Pakistan Petrol and Diesel Price Revision: Check and Calculate Your Fuel Bill](https://seo.qyqr.site/en/guides/pakistan-petrol-diesel-price-tool-67efe2d424fb) | 巴基斯坦汽柴油调价怎么查？这款工具帮你算清油费 |
-| [US Mortgage Rates Above 7%: A Buyer's Payment Reality Check](https://seo.qyqr.site/en/guides/us-housing-mortgage-rate-scenarios-84ca64009c76) | 美国房贷利率破7%：买房人月供算账指南 |
-| [AI hacks are automating the con: a 10-minute self-check to close the gaps](https://seo.qyqr.site/en/guides/protect-against-ai-hacks-guide-682fa4802d71) | AI黑客已盯上你的账户：三步自查，别再被「智能」骗局掏空 |
+| [ARTEX AI: 1,465 Servers Exposed, 1000% Search Spike in UK](https://seo.qyqr.site/en/guides/artex-ai-hacking-framework-53b0a76fa729) | ARTEX AI 突增千倍？开源黑客框架曝光，1465 台服务器裸奔 |
+| [‘Doomsday Review’ Searches Spike 1000%: How to Find the Right Avengers Score](https://seo.qyqr.site/en/guides/doomsday-review-search-guide-a9c0bd79c3a2) | 「Doomsday Review」搜索暴涨10倍：复仇者联盟新片未映先火，评分去哪看？ |
+| [Why an Anthropic cofounder and 2027 predictions suddenly went viral](https://seo.qyqr.site/en/guides/anthropic-cofounder-2027-predictions-0ff2ad795b3a) | Anthropic联合创始人2027预测为何突然刷屏：AI会不会跑赢人类？ |
+| [Why 'eng vs sa' Searches Jumped 1000% Across South Asia](https://seo.qyqr.site/en/guides/eng-vs-sa-search-surge-d572836da4e5) | 「eng vs sa」搜索量暴涨1000%，板球迷在找什么？ |
+| [Google Gemini 2 Decision Searches Spike in Bangladesh: What's Behind It](https://seo.qyqr.site/en/guides/google-gemini-2-decision-tools-bangladesh-114c761db593) | Google Gemini 2 决策热：孟加拉国用户为何突然搜爆？ |
 
 Explore: [Daily Digest (2026-12-18)](https://seo.qyqr.site/en/digest/2026-12-18) · [中文日报](https://seo.qyqr.site/digest/2026-12-18) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
 
