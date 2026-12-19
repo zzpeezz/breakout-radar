@@ -49,20 +49,25 @@ Built directly from emerging search demand—no account required, runs directly 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
 | [河合郁人](https://www.qyqr.site/trend/%E6%B2%B3%E5%90%88%E9%83%81%E4%BA%BA) | 1 | 1000%+ |
-| [lee majors](https://www.qyqr.site/trend/lee%20majors) | 9 | 1000%+ |
 | [avengers secret wars](https://www.qyqr.site/trend/avengers%20secret%20wars) | 2 | 1000%+ |
 | [100 pound energy payment eligibility](https://www.qyqr.site/trend/100%20pound%20energy%20payment%20eligibility) | 1 | 1000%+ |
 | [credor](https://www.qyqr.site/trend/credor) | 1 | 1000%+ |
+| [pospay bsu 2026](https://www.qyqr.site/trend/pospay%20bsu%202026) | 1 | 1000%+ |
 | [william sheller](https://www.qyqr.site/trend/william%20sheller) | 1 | 1000%+ |
 | [19.61 driveway charge](https://www.qyqr.site/trend/19.61%20driveway%20charge) | 1 | 1000%+ |
-| [eamonn holmes](https://www.qyqr.site/trend/eamonn%20holmes) | 3 | 1000%+ |
 | [isolde barth](https://www.qyqr.site/trend/isolde%20barth) | 1 | 1000%+ |
 | [doomsday review](https://www.qyqr.site/trend/doomsday%20review) | 1 | 1000%+ |
+| [mark labbett](https://www.qyqr.site/trend/mark%20labbett) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
 | Tool |
 | --- |
+| [麦克勒姆支付中断提醒：家庭应急现金与备用支付清单](https://www.qyqr.site/tools/tiff-macklem-digital-payment-disruptions) |
+| [Gemini Helium 速览：定价、速度与 Hydrogen 差异](https://www.qyqr.site/tools/gemini-helium) |
+| [巴基斯坦每托拉金价跌幅与克价换算](https://www.qyqr.site/tools/per-tola-gold-price-decline) |
+| [mercor ai 事实简报与事件对照](https://www.qyqr.site/tools/mercor-ai) |
+| [丹格特降价后的尼日利亚油价：出厂价、油库价与零售价对照](https://www.qyqr.site/tools/dangote-refinery-lowers-fuel-cost) |
 | [尼日利亚油库降价与各地油价对照](https://www.qyqr.site/tools/fuel-price-cuts-nigerian-depots) |
 | [加拿大数字中断清单：断网、停电与银行故障的家庭准备指南](https://www.qyqr.site/tools/digital-disruption-checklist-canada) |
 | [ChatGPT Skydive 能用吗？Mac、订阅与 Gemini Computer Use 对照](https://www.qyqr.site/tools/chatgpt-skydiver) |
@@ -70,23 +75,18 @@ Built directly from emerging search demand—no account required, runs directly 
 | [AI 데이터센터 首尔观察站](https://www.qyqr.site/tools/ai-c288accf) |
 | [Bamboo 自愿托管：澳洲用户下一步该做什么](https://www.qyqr.site/tools/bamboo-app-voluntary-administration) |
 | [巴基斯坦汽柴油调价速查与油费测算](https://www.qyqr.site/tools/petrol-and-diesel-price-revision) |
-| [모두의 AI（모두아이）中文上手指南：免费吗、从哪进、能办什么](https://www.qyqr.site/tools/ai-f1a9485f) |
-| [美国房贷月供与利率情景计算器](https://www.qyqr.site/tools/us-housing-market-mortgage-rates) |
-| [防AI诈骗自查：先补最容易被利用的缺口](https://www.qyqr.site/tools/how-to-protect-against-ai-hacks) |
-| [苹果 Siri AI 和解索赔自查（2026 年 12 月 21 日截止）](https://www.qyqr.site/tools/smartphone-ai-settlement) |
-| [澳大利亚职场 AI 变化：岗位、心理与准备清单](https://www.qyqr.site/tools/australian-workplaces-ai-shift) |
 
-[Browse all 21 live tools →](https://www.qyqr.site/tools)
+[Browse all 26 live tools →](https://www.qyqr.site/tools)
 
 ### Latest Bilingual Research Guides
 
 | English guide | 中文标题 |
 | --- | --- |
+| [Mercor AI explained: expert data for models, two 2026 breaches, and unpaid-task complaints](https://seo.qyqr.site/en/guides/mercor-ai-breach-payout-guide-f23aee107bb5) | Mercor AI 到底是谁？从「卖专家给模型公司」到两起泄露风波 |
+| [Dangote cuts fuel prices twice in three days: what Nigeria's pump price really hides](https://seo.qyqr.site/en/guides/dangote-refinery-fuel-price-cut-b8656f4fe79c) | 丹格特炼厂三天两降油价：尼日利亚油桶到底谁在赚钱？ |
 | [A Manga Artist Told Fans He Used AI and Apologized First](https://seo.qyqr.site/en/guides/manga-artist-ai-apology-backlash-59f164819921) | 日本漫画家用AI被抓包：田辺剛为何被推上风口浪尖 |
 | [ARTEX AI: 1,465 Servers Exposed, 1000% Search Spike in UK](https://seo.qyqr.site/en/guides/artex-ai-hacking-framework-53b0a76fa729) | ARTEX AI 突增千倍？开源黑客框架曝光，1465 台服务器裸奔 |
 | [‘Doomsday Review’ Searches Spike 1000%: How to Find the Right Avengers Score](https://seo.qyqr.site/en/guides/doomsday-review-search-guide-a9c0bd79c3a2) | 「Doomsday Review」搜索暴涨10倍：复仇者联盟新片未映先火，评分去哪看？ |
-| [Why an Anthropic cofounder and 2027 predictions suddenly went viral](https://seo.qyqr.site/en/guides/anthropic-cofounder-2027-predictions-0ff2ad795b3a) | Anthropic联合创始人2027预测为何突然刷屏：AI会不会跑赢人类？ |
-| [Why 'eng vs sa' Searches Jumped 1000% Across South Asia](https://seo.qyqr.site/en/guides/eng-vs-sa-search-surge-d572836da4e5) | 「eng vs sa」搜索量暴涨1000%，板球迷在找什么？ |
 
 Explore: [Daily Digest (2026-12-19)](https://seo.qyqr.site/en/digest/2026-12-19) · [中文日报](https://seo.qyqr.site/digest/2026-12-19) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
 
