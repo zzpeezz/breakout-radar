@@ -42,27 +42,28 @@ Built directly from emerging search demand—no account required, runs directly 
 
 <!-- DAILY_SNAPSHOT_START -->
 
-## Daily Snapshot — 2026-12-20
+## Daily Snapshot — 2026-12-21
 
 ### Global Breakout Trends
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
+| [doomsday reviews](https://www.qyqr.site/trend/doomsday%20reviews) | 1 | 1000%+ |
+| [bigg boss 20 winner](https://www.qyqr.site/trend/bigg%20boss%2020%20winner) | 3 | 1000%+ |
+| [豪快キャプテン](https://www.qyqr.site/trend/%E8%B1%AA%E5%BF%AB%E3%82%AD%E3%83%A3%E3%83%97%E3%83%86%E3%83%B3) | 1 | 1000%+ |
 | [河合郁人](https://www.qyqr.site/trend/%E6%B2%B3%E5%90%88%E9%83%81%E4%BA%BA) | 1 | 1000%+ |
-| [tabby stoecker](https://www.qyqr.site/trend/tabby%20stoecker) | 1 | 1000%+ |
+| [who won strictly 2026](https://www.qyqr.site/trend/who%20won%20strictly%202026) | 1 | 1000%+ |
+| [eng vs sa](https://www.qyqr.site/trend/eng%20vs%20sa) | 1 | 1000%+ |
 | [100 pound energy payment eligibility](https://www.qyqr.site/trend/100%20pound%20energy%20payment%20eligibility) | 1 | 1000%+ |
-| [cuanto dura avengers doomsday](https://www.qyqr.site/trend/cuanto%20dura%20avengers%20doomsday) | 1 | 1000%+ |
 | [credor](https://www.qyqr.site/trend/credor) | 1 | 1000%+ |
-| [fabi oliveira](https://www.qyqr.site/trend/fabi%20oliveira) | 1 | 1000%+ |
-| [cedolino pensione gennaio 2027](https://www.qyqr.site/trend/cedolino%20pensione%20gennaio%202027) | 1 | 1000%+ |
-| [england driveway rule change](https://www.qyqr.site/trend/england%20driveway%20rule%20change) | 1 | 1000%+ |
-| [william sheller](https://www.qyqr.site/trend/william%20sheller) | 1 | 1000%+ |
-| [anthropic cofounder 2027 predictions](https://www.qyqr.site/trend/anthropic%20cofounder%202027%20predictions) | 1 | 1000%+ |
+| [guerre](https://www.qyqr.site/trend/guerre) | 1 | 1000%+ |
+| [chi ha vinto ballando con le stelle](https://www.qyqr.site/trend/chi%20ha%20vinto%20ballando%20con%20le%20stelle) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
 | Tool |
 | --- |
+| [英国电动车 driveway 充电费：没有独立新收费，算清你的家庭电费](https://www.qyqr.site/tools/electric-vehicle-driveway-charging-fee) |
 | [澳储行18年高位利率：房贷月供与加息压力测算](https://www.qyqr.site/tools/rba-interest-rates-18-year-high) |
 | [Shelly Cloud 安全事件处置指南](https://www.qyqr.site/tools/shelly-cloud-sicherheitsvorfall) |
 | [Gemini Decision 2：给固定选项打分的多模态决策模型](https://www.qyqr.site/tools/gemini-decisions) |
@@ -74,21 +75,20 @@ Built directly from emerging search demand—no account required, runs directly 
 | [巴基斯坦每托拉金价跌幅与克价换算](https://www.qyqr.site/tools/per-tola-gold-price-decline) |
 | [mercor ai 事实简报与事件对照](https://www.qyqr.site/tools/mercor-ai) |
 | [丹格特降价后的尼日利亚油价：出厂价、油库价与零售价对照](https://www.qyqr.site/tools/dangote-refinery-lowers-fuel-cost) |
-| [尼日利亚油库降价与各地油价对照](https://www.qyqr.site/tools/fuel-price-cuts-nigerian-depots) |
 
-[Browse all 32 live tools →](https://www.qyqr.site/tools)
+[Browse all 33 live tools →](https://www.qyqr.site/tools)
 
 ### Latest Bilingual Research Guides
 
 | English guide | 中文标题 |
 | --- | --- |
+| [UK EV Driveway Charging Fee: No New Charge, Just Your Home Electricity Bill](https://seo.qyqr.site/en/guides/uk-ev-driveway-charging-fee-bf3711eea1b1) | 英国电动车车道充电费：没有独立新收费，算清你的家庭电费 |
 | [Shelly Cloud Unauthorized Access: Change Your Password, Then Check These](https://seo.qyqr.site/en/guides/shelly-cloud-security-checklist-bb30160b31cb) | Shelly Cloud 被曝未授权访问：先改密码，再查这几处 |
 | [“iOS 27.3” Search Spike: What iPhone Users Are Actually Looking For](https://seo.qyqr.site/en/guides/ios-27-3-update-guide-9ca47f62ea9c) | 「iOS 27.3」搜索暴涨，真机党在等什么？ |
 | [Trade Republic's Retirement Account Is Blowing Up: Free Standard, 0.3% Fee](https://seo.qyqr.site/en/guides/trade-republic-retirement-account-fees-fc3f22f09cb8) | Trade Republic 退休储蓄账户火了：免管理费+0.3%费率，值不值得开？ |
 | [Data Breaches Search Spikes 1000% in the UK: Is Your Account Safe?](https://seo.qyqr.site/en/guides/uk-data-breaches-search-spike-5987a9cc7e8d) | 数据泄露搜索量暴增1000%：英国成重灾区，你的账户还安全吗？ |
-| [Korea's «Gemini Helium» search spike: real launch or spelling rumor?](https://seo.qyqr.site/en/guides/gemini-helium-korea-search-spike-9b9a69c58580) | 韩网热搜「제미 나이 헬륨」突然爆了：是新品泄露还是拼写梗？ |
 
-Explore: [Daily Digest (2026-12-20)](https://seo.qyqr.site/en/digest/2026-12-20) · [中文日报](https://seo.qyqr.site/digest/2026-12-20) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
+Explore: [Daily Digest (2026-12-21)](https://seo.qyqr.site/en/digest/2026-12-21) · [中文日报](https://seo.qyqr.site/digest/2026-12-21) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
 
 <!-- DAILY_SNAPSHOT_END -->
 
