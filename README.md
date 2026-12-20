@@ -49,20 +49,25 @@ Built directly from emerging search demand—no account required, runs directly 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
 | [河合郁人](https://www.qyqr.site/trend/%E6%B2%B3%E5%90%88%E9%83%81%E4%BA%BA) | 1 | 1000%+ |
-| [lee majors](https://www.qyqr.site/trend/lee%20majors) | 9 | 1000%+ |
+| [tabby stoecker](https://www.qyqr.site/trend/tabby%20stoecker) | 1 | 1000%+ |
 | [100 pound energy payment eligibility](https://www.qyqr.site/trend/100%20pound%20energy%20payment%20eligibility) | 1 | 1000%+ |
+| [cuanto dura avengers doomsday](https://www.qyqr.site/trend/cuanto%20dura%20avengers%20doomsday) | 1 | 1000%+ |
 | [credor](https://www.qyqr.site/trend/credor) | 1 | 1000%+ |
-| [leclerc données personnelles](https://www.qyqr.site/trend/leclerc%20donn%C3%A9es%20personnelles) | 1 | 1000%+ |
+| [fabi oliveira](https://www.qyqr.site/trend/fabi%20oliveira) | 1 | 1000%+ |
+| [cedolino pensione gennaio 2027](https://www.qyqr.site/trend/cedolino%20pensione%20gennaio%202027) | 1 | 1000%+ |
 | [england driveway rule change](https://www.qyqr.site/trend/england%20driveway%20rule%20change) | 1 | 1000%+ |
-| [lacey turner dance show exit](https://www.qyqr.site/trend/lacey%20turner%20dance%20show%20exit) | 1 | 1000%+ |
 | [william sheller](https://www.qyqr.site/trend/william%20sheller) | 1 | 1000%+ |
 | [anthropic cofounder 2027 predictions](https://www.qyqr.site/trend/anthropic%20cofounder%202027%20predictions) | 1 | 1000%+ |
-| [eng vs sa](https://www.qyqr.site/trend/eng%20vs%20sa) | 3 | 1000%+ |
 
 ### Free Interactive Tools
 
 | Tool |
 | --- |
+| [澳储行18年高位利率：房贷月供与加息压力测算](https://www.qyqr.site/tools/rba-interest-rates-18-year-high) |
+| [Shelly Cloud 安全事件处置指南](https://www.qyqr.site/tools/shelly-cloud-sicherheitsvorfall) |
+| [Gemini Decision 2：给固定选项打分的多模态决策模型](https://www.qyqr.site/tools/gemini-decisions) |
+| [Gemini Decision 2 速览与接入判断](https://www.qyqr.site/tools/google-gemini-decision-2) |
+| [Trade Republic Altersvorsorgedepot 中文费用与保障对比站](https://www.qyqr.site/tools/trade-republic-altersvorsorgedepot) |
 | [微软“紧急加密警告”速读：AI 威胁、升级期限与行动清单](https://www.qyqr.site/tools/microsoft-urgent-encryption-warning) |
 | [麦克勒姆支付中断提醒：家庭应急现金与备用支付清单](https://www.qyqr.site/tools/tiff-macklem-digital-payment-disruptions) |
 | [Gemini Helium 速览：定价、速度与 Hydrogen 差异](https://www.qyqr.site/tools/gemini-helium) |
@@ -70,23 +75,18 @@ Built directly from emerging search demand—no account required, runs directly 
 | [mercor ai 事实简报与事件对照](https://www.qyqr.site/tools/mercor-ai) |
 | [丹格特降价后的尼日利亚油价：出厂价、油库价与零售价对照](https://www.qyqr.site/tools/dangote-refinery-lowers-fuel-cost) |
 | [尼日利亚油库降价与各地油价对照](https://www.qyqr.site/tools/fuel-price-cuts-nigerian-depots) |
-| [加拿大数字中断清单：断网、停电与银行故障的家庭准备指南](https://www.qyqr.site/tools/digital-disruption-checklist-canada) |
-| [ChatGPT Skydive 能用吗？Mac、订阅与 Gemini Computer Use 对照](https://www.qyqr.site/tools/chatgpt-skydiver) |
-| [GPT-6.3 Astra 一页速览：版本、能力、价格与争议](https://www.qyqr.site/tools/gpt-6-3-astra-c21dcada) |
-| [AI 데이터센터 首尔观察站](https://www.qyqr.site/tools/ai-c288accf) |
-| [Bamboo 自愿托管：澳洲用户下一步该做什么](https://www.qyqr.site/tools/bamboo-app-voluntary-administration) |
 
-[Browse all 27 live tools →](https://www.qyqr.site/tools)
+[Browse all 32 live tools →](https://www.qyqr.site/tools)
 
 ### Latest Bilingual Research Guides
 
 | English guide | 中文标题 |
 | --- | --- |
-| [Neel Nanda exits Google DeepMind with a blunt call to slow AI down](https://seo.qyqr.site/en/guides/neel-nanda-cd153a4216e4) | Neel Nanda 从 Google DeepMind 辞职，AI 安全圈又炸了 |
-| [Gemini Helium Is Everywhere: Is Google's 'Fast AI' Ready for High-Volume Work?](https://seo.qyqr.site/en/guides/gemini-helium-high-volume-ai-d8f3491a5a1e) | Gemini Helium 一夜爆红：谷歌的「快 AI」要接管高负载场景？ |
-| [Tiff Macklem's Digital Payment Warning: What If Your Wallet Goes Dark?](https://seo.qyqr.site/en/guides/tiff-macklem-payment-disruption-cash-checklist-733f778095dd) | 央行行长麦克勒姆提前打预防针：数字支付中断时，你的钱怎么办？ |
-| [Gold Price Dip? How to Decode Per-Tola Declines and Convert to Grams](https://seo.qyqr.site/en/guides/per-tola-gold-price-decline-c529239e7a59) | 金价跌了？每托拉跌幅换算器上线，一文看懂克价与托拉 |
-| [Mercor AI explained: expert data for models, two 2026 breaches, and unpaid-task complaints](https://seo.qyqr.site/en/guides/mercor-ai-breach-payout-guide-f23aee107bb5) | Mercor AI 到底是谁？从「卖专家给模型公司」到两起泄露风波 |
+| [Shelly Cloud Unauthorized Access: Change Your Password, Then Check These](https://seo.qyqr.site/en/guides/shelly-cloud-security-checklist-bb30160b31cb) | Shelly Cloud 被曝未授权访问：先改密码，再查这几处 |
+| [“iOS 27.3” Search Spike: What iPhone Users Are Actually Looking For](https://seo.qyqr.site/en/guides/ios-27-3-update-guide-9ca47f62ea9c) | 「iOS 27.3」搜索暴涨，真机党在等什么？ |
+| [Trade Republic's Retirement Account Is Blowing Up: Free Standard, 0.3% Fee](https://seo.qyqr.site/en/guides/trade-republic-retirement-account-fees-fc3f22f09cb8) | Trade Republic 退休储蓄账户火了：免管理费+0.3%费率，值不值得开？ |
+| [Data Breaches Search Spikes 1000% in the UK: Is Your Account Safe?](https://seo.qyqr.site/en/guides/uk-data-breaches-search-spike-5987a9cc7e8d) | 数据泄露搜索量暴增1000%：英国成重灾区，你的账户还安全吗？ |
+| [Korea's «Gemini Helium» search spike: real launch or spelling rumor?](https://seo.qyqr.site/en/guides/gemini-helium-korea-search-spike-9b9a69c58580) | 韩网热搜「제미 나이 헬륨」突然爆了：是新品泄露还是拼写梗？ |
 
 Explore: [Daily Digest (2026-12-20)](https://seo.qyqr.site/en/digest/2026-12-20) · [中文日报](https://seo.qyqr.site/digest/2026-12-20) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
 
