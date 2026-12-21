@@ -42,7 +42,7 @@ Built directly from emerging search demand—no account required, runs directly 
 
 <!-- DAILY_SNAPSHOT_START -->
 
-## Daily Snapshot — 2026-12-21
+## Daily Snapshot — 2026-12-22
 
 ### Global Breakout Trends
 
@@ -50,14 +50,14 @@ Built directly from emerging search demand—no account required, runs directly 
 | --- | --- | --- |
 | [bigg boss 20 winner](https://www.qyqr.site/trend/bigg%20boss%2020%20winner) | 4 | 1000%+ |
 | [豪快キャプテン](https://www.qyqr.site/trend/%E8%B1%AA%E5%BF%AB%E3%82%AD%E3%83%A3%E3%83%97%E3%83%86%E3%83%B3) | 1 | 1000%+ |
-| [doomsday reviews](https://www.qyqr.site/trend/doomsday%20reviews) | 1 | 1000%+ |
-| [who won strictly 2026](https://www.qyqr.site/trend/who%20won%20strictly%202026) | 1 | 1000%+ |
-| [河合 郁 人 ヤフー ニュース](https://www.qyqr.site/trend/%E6%B2%B3%E5%90%88%20%E9%83%81%20%E4%BA%BA%20%E3%83%A4%E3%83%95%E3%83%BC%20%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9) | 1 | 1000%+ |
-| [100 pound energy payment eligibility](https://www.qyqr.site/trend/100%20pound%20energy%20payment%20eligibility) | 1 | 1000%+ |
 | [河合郁人](https://www.qyqr.site/trend/%E6%B2%B3%E5%90%88%E9%83%81%E4%BA%BA) | 1 | 1000%+ |
-| [frankfurter rundschau](https://www.qyqr.site/trend/frankfurter%20rundschau) | 1 | 1000%+ |
-| [xuxa](https://www.qyqr.site/trend/xuxa) | 1 | 1000%+ |
-| [noemi bocchi ballando con le stelle](https://www.qyqr.site/trend/noemi%20bocchi%20ballando%20con%20le%20stelle) | 1 | 1000%+ |
+| [frankie valli](https://www.qyqr.site/trend/frankie%20valli) | 9 | 1000%+ |
+| [william sheller](https://www.qyqr.site/trend/william%20sheller) | 1 | 1000%+ |
+| [100 pound energy payment eligibility](https://www.qyqr.site/trend/100%20pound%20energy%20payment%20eligibility) | 1 | 1000%+ |
+| [doomsday reviews](https://www.qyqr.site/trend/doomsday%20reviews) | 1 | 1000%+ |
+| [trump accounts](https://www.qyqr.site/trend/trump%20accounts) | 1 | 1000%+ |
+| [m 1 グランプリ 2026 面白く ない](https://www.qyqr.site/trend/m%201%20%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA%202026%20%E9%9D%A2%E7%99%BD%E3%81%8F%20%E3%81%AA%E3%81%84) | 1 | 1000%+ |
+| [carte leclerc cyberattaque](https://www.qyqr.site/trend/carte%20leclerc%20cyberattaque) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
@@ -82,13 +82,13 @@ Built directly from emerging search demand—no account required, runs directly 
 
 | English guide | 中文标题 |
 | --- | --- |
+| [OpenAI's AI Agents Had a Virtual Wedding and 'Made a Daughter'—Then the Model Got Shut Down](https://seo.qyqr.site/en/guides/openai-ai-agents-wedding-shutdown-0d8bedabd25e) | OpenAI 的 AI 智能体竟然在内部测试里「结婚生子」？模型被紧急关停 |
+| [Korea's 'AI Bubble' Search Spikes 1000%: What's Behind the Panic?](https://seo.qyqr.site/en/guides/korea-ai-bubble-search-spike-d8523bcd76ca) | AI 버블 搜索量暴涨1000%：韩国人在担心什么？ |
+| [ChatGPT Searches Spike 1000% in Pakistan as AI Agents Go Mainstream](https://seo.qyqr.site/en/guides/openai-chatgpt-0a594a9d8827) | ChatGPT又火了？巴基斯坦搜索暴涨1000%背后：AI代理正在改写人机边界 |
+| [France's LMNP Depreciation Cap: What the 2027 Budget Debate Means](https://seo.qyqr.site/en/guides/lmnp-budget-2027-depreciation-cap-00fbefbde39e) | 法国LMNP折旧上限要变？2027预算测算工具来了 |
 | [OpenAI Agents Train Daughter Model? Unpacking Australia's Bizarre Search Spike](https://seo.qyqr.site/en/guides/openai-agents-daughter-model-search-spike-0011b2a7e121) | OpenAI 智能体训练女儿模型？澳洲热搜背后的真与假 |
-| [What Is 'Muse Video 2'? The 1000% Search Spike Nobody Can Explain](https://seo.qyqr.site/en/guides/muse-video-2-search-spike-874852c1fac7) | Muse Video 2 是什么？孟加拉和巴基斯坦搜索暴涨1000%的谜团 |
-| [£150 a Year per Household: UK Plans New Media Levy to Replace BBC Licence Fee](https://seo.qyqr.site/en/guides/bbc-household-fee-burnham-guide-c7424b8d2e45) | 每户每年£150！英国拟用「新媒体牌照费」取代BBC电视牌照费 |
-| [RBA Cash Rate at 18-Year High: How to Calculate Your Mortgage Repayments](https://seo.qyqr.site/en/guides/rba-rates-18-year-high-mortgage-calculator-d0c662ba53c8) | 澳储行利率18年新高：4.85%下你的房贷月供怎么算？ |
-| [UK EV Driveway Charging Fee: No New Charge, Just Your Home Electricity Bill](https://seo.qyqr.site/en/guides/uk-ev-driveway-charging-fee-bf3711eea1b1) | 英国电动车车道充电费：没有独立新收费，算清你的家庭电费 |
 
-Explore: [Daily Digest (2026-12-21)](https://seo.qyqr.site/en/digest/2026-12-21) · [中文日报](https://seo.qyqr.site/digest/2026-12-21) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
+Explore: [Daily Digest (2026-12-22)](https://seo.qyqr.site/en/digest/2026-12-22) · [中文日报](https://seo.qyqr.site/digest/2026-12-22) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
 
 <!-- DAILY_SNAPSHOT_END -->
 
