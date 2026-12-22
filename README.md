@@ -51,42 +51,42 @@ Built directly from emerging search demand—no account required, runs directly 
 | [bigg boss 20 winner](https://www.qyqr.site/trend/bigg%20boss%2020%20winner) | 4 | 1000%+ |
 | [豪快キャプテン](https://www.qyqr.site/trend/%E8%B1%AA%E5%BF%AB%E3%82%AD%E3%83%A3%E3%83%97%E3%83%86%E3%83%B3) | 1 | 1000%+ |
 | [河合郁人](https://www.qyqr.site/trend/%E6%B2%B3%E5%90%88%E9%83%81%E4%BA%BA) | 1 | 1000%+ |
-| [frankie valli](https://www.qyqr.site/trend/frankie%20valli) | 9 | 1000%+ |
-| [william sheller](https://www.qyqr.site/trend/william%20sheller) | 1 | 1000%+ |
-| [100 pound energy payment eligibility](https://www.qyqr.site/trend/100%20pound%20energy%20payment%20eligibility) | 1 | 1000%+ |
-| [doomsday reviews](https://www.qyqr.site/trend/doomsday%20reviews) | 1 | 1000%+ |
 | [trump accounts](https://www.qyqr.site/trend/trump%20accounts) | 1 | 1000%+ |
-| [m 1 グランプリ 2026 面白く ない](https://www.qyqr.site/trend/m%201%20%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA%202026%20%E9%9D%A2%E7%99%BD%E3%81%8F%20%E3%81%AA%E3%81%84) | 1 | 1000%+ |
-| [carte leclerc cyberattaque](https://www.qyqr.site/trend/carte%20leclerc%20cyberattaque) | 1 | 1000%+ |
+| [frankie valli](https://www.qyqr.site/trend/frankie%20valli) | 9 | 1000%+ |
+| [who won strictly 2026](https://www.qyqr.site/trend/who%20won%20strictly%202026) | 1 | 1000%+ |
+| [100 pound energy payment eligibility](https://www.qyqr.site/trend/100%20pound%20energy%20payment%20eligibility) | 1 | 1000%+ |
+| [canada banks cyber attacks](https://www.qyqr.site/trend/canada%20banks%20cyber%20attacks) | 1 | 1000%+ |
+| [markus reisner](https://www.qyqr.site/trend/markus%20reisner) | 1 | 1000%+ |
+| [lance henriksen](https://www.qyqr.site/trend/lance%20henriksen) | 6 | 1000%+ |
 
 ### Free Interactive Tools
 
 | Tool |
 | --- |
+| [《复仇者联盟：毁灭日》口碑汇总](https://www.qyqr.site/tools/doomsday-review) |
+| [A220 软件缺陷专题](https://www.qyqr.site/tools/airbus-a220-software-flaw) |
+| [Costco 关税退款与降价追踪](https://www.qyqr.site/tools/costco-tariff-refunds-lower-prices) |
+| [Claude Opus 5.6 发布对照台](https://www.qyqr.site/tools/claude-opus-5-6-e5f0cea1) |
+| [2027退休人员税收减免上限：1000欧方案影响测算](https://www.qyqr.site/tools/budget-abattement-fiscal-retrait-s-febe564e) |
+| [澳洲生活成本测算器：房租、买菜、交通与圣诞开销](https://www.qyqr.site/tools/cost-of-living) |
 | [LMNP 预算 2027：折旧上限与税负变化估算](https://www.qyqr.site/tools/lmnp-budget-2027) |
 | [Muse Video 2 中文速览：功能、时长、价格与使用渠道](https://www.qyqr.site/tools/muse-video-2) |
 | [Artex AI 是什么？风险与防护速览](https://www.qyqr.site/tools/artex-ai) |
 | [BBC 家庭新媒体牌照费 £150：政策解读与家庭缴费影响自查](https://www.qyqr.site/tools/bbc-household-fee-burnham-announcement) |
 | [ATO 语音身份安全：风险、核验与账户保护](https://www.qyqr.site/tools/ato-voice-id-security) |
 | [Nubank 接入 Claude：资格、开通与 Pix 审批指南](https://www.qyqr.site/tools/nubank-libera-claude) |
-| [英国电动车 driveway 充电费：没有独立新收费，算清你的家庭电费](https://www.qyqr.site/tools/electric-vehicle-driveway-charging-fee) |
-| [澳储行18年高位利率：房贷月供与加息压力测算](https://www.qyqr.site/tools/rba-interest-rates-18-year-high) |
-| [Shelly Cloud 安全事件处置指南](https://www.qyqr.site/tools/shelly-cloud-sicherheitsvorfall) |
-| [Gemini Decision 2：给固定选项打分的多模态决策模型](https://www.qyqr.site/tools/gemini-decisions) |
-| [Gemini Decision 2 速览与接入判断](https://www.qyqr.site/tools/google-gemini-decision-2) |
-| [Trade Republic Altersvorsorgedepot 中文费用与保障对比站](https://www.qyqr.site/tools/trade-republic-altersvorsorgedepot) |
 
-[Browse all 39 live tools →](https://www.qyqr.site/tools)
+[Browse all 45 live tools →](https://www.qyqr.site/tools)
 
 ### Latest Bilingual Research Guides
 
 | English guide | 中文标题 |
 | --- | --- |
+| [Claude Opus 5.6 vs Sonnet 5.6: Which One Do You Actually Need?](https://seo.qyqr.site/en/guides/claude-opus-5-6-guide-9cd31747f5ce) | Claude Opus 5.6 和 Sonnet 5.6 同日炸场：推理编码选谁？ |
+| [Aussie Cost of Living Crunch: Use This DIY Calculator Before Christmas](https://seo.qyqr.site/en/guides/aussie-cost-of-living-calculator-39f166f759a8) | 澳洲生活成本圣诞季爆表？手把手教你用测算器管好每一分钱 |
+| [‘OpenAI Wedding’ Searches Spike 1000% in Australia—Here’s What’s Really Going On](https://seo.qyqr.site/en/guides/openai-wedding-search-spike-guide-cd3ef2b25491) | 「OpenAI婚礼」搜索暴涨1000%：AI真要帮你办婚礼了？ |
 | [OpenAI's AI Agents Had a Virtual Wedding and 'Made a Daughter'—Then the Model Got Shut Down](https://seo.qyqr.site/en/guides/openai-ai-agents-wedding-shutdown-0d8bedabd25e) | OpenAI 的 AI 智能体竟然在内部测试里「结婚生子」？模型被紧急关停 |
 | [Korea's 'AI Bubble' Search Spikes 1000%: What's Behind the Panic?](https://seo.qyqr.site/en/guides/korea-ai-bubble-search-spike-d8523bcd76ca) | AI 버블 搜索量暴涨1000%：韩国人在担心什么？ |
-| [ChatGPT Searches Spike 1000% in Pakistan as AI Agents Go Mainstream](https://seo.qyqr.site/en/guides/openai-chatgpt-0a594a9d8827) | ChatGPT又火了？巴基斯坦搜索暴涨1000%背后：AI代理正在改写人机边界 |
-| [France's LMNP Depreciation Cap: What the 2027 Budget Debate Means](https://seo.qyqr.site/en/guides/lmnp-budget-2027-depreciation-cap-00fbefbde39e) | 法国LMNP折旧上限要变？2027预算测算工具来了 |
-| [OpenAI Agents Train Daughter Model? Unpacking Australia's Bizarre Search Spike](https://seo.qyqr.site/en/guides/openai-agents-daughter-model-search-spike-0011b2a7e121) | OpenAI 智能体训练女儿模型？澳洲热搜背后的真与假 |
 
 Explore: [Daily Digest (2026-12-22)](https://seo.qyqr.site/en/digest/2026-12-22) · [中文日报](https://seo.qyqr.site/digest/2026-12-22) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
 
