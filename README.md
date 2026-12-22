@@ -42,22 +42,22 @@ Built directly from emerging search demand—no account required, runs directly 
 
 <!-- DAILY_SNAPSHOT_START -->
 
-## Daily Snapshot — 2026-12-22
+## Daily Snapshot — 2026-12-23
 
 ### Global Breakout Trends
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
-| [bigg boss 20 winner](https://www.qyqr.site/trend/bigg%20boss%2020%20winner) | 4 | 1000%+ |
 | [豪快キャプテン](https://www.qyqr.site/trend/%E8%B1%AA%E5%BF%AB%E3%82%AD%E3%83%A3%E3%83%97%E3%83%86%E3%83%B3) | 1 | 1000%+ |
 | [河合郁人](https://www.qyqr.site/trend/%E6%B2%B3%E5%90%88%E9%83%81%E4%BA%BA) | 1 | 1000%+ |
 | [trump accounts](https://www.qyqr.site/trend/trump%20accounts) | 1 | 1000%+ |
-| [frankie valli](https://www.qyqr.site/trend/frankie%20valli) | 9 | 1000%+ |
-| [who won strictly 2026](https://www.qyqr.site/trend/who%20won%20strictly%202026) | 1 | 1000%+ |
+| [frankie valli](https://www.qyqr.site/trend/frankie%20valli) | 8 | 1000%+ |
+| [bigg boss 20 winner](https://www.qyqr.site/trend/bigg%20boss%2020%20winner) | 4 | 1000%+ |
+| [nick cannon](https://www.qyqr.site/trend/nick%20cannon) | 1 | 1000%+ |
 | [100 pound energy payment eligibility](https://www.qyqr.site/trend/100%20pound%20energy%20payment%20eligibility) | 1 | 1000%+ |
+| [richard portnow](https://www.qyqr.site/trend/richard%20portnow) | 4 | 1000%+ |
 | [canada banks cyber attacks](https://www.qyqr.site/trend/canada%20banks%20cyber%20attacks) | 1 | 1000%+ |
-| [markus reisner](https://www.qyqr.site/trend/markus%20reisner) | 1 | 1000%+ |
-| [lance henriksen](https://www.qyqr.site/trend/lance%20henriksen) | 6 | 1000%+ |
+| [에일리](https://www.qyqr.site/trend/%EC%97%90%EC%9D%BC%EB%A6%AC) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
@@ -82,13 +82,13 @@ Built directly from emerging search demand—no account required, runs directly 
 
 | English guide | 中文标题 |
 | --- | --- |
+| [Korea's 'Fake AI' Search Spike: 1000% Surge in 가짜AI Queries](https://seo.qyqr.site/en/guides/korea-fake-ai-search-spike-fca9fdba6e32) | 韩语「가짜AI」搜索暴增1000%：全民都在扒「假AI」 |
+| [France's 2027 Budget May Slash Retiree Tax Break Cap from €4,439 to €1,000](https://seo.qyqr.site/en/guides/france-retiree-tax-cap-cut-503b4191fe38) | 法国退休族注意：10%税收减免上限或从4439欧砍到1000欧 |
 | [Claude Opus 5.6 vs Sonnet 5.6: Which One Do You Actually Need?](https://seo.qyqr.site/en/guides/claude-opus-5-6-guide-9cd31747f5ce) | Claude Opus 5.6 和 Sonnet 5.6 同日炸场：推理编码选谁？ |
 | [Aussie Cost of Living Crunch: Use This DIY Calculator Before Christmas](https://seo.qyqr.site/en/guides/aussie-cost-of-living-calculator-39f166f759a8) | 澳洲生活成本圣诞季爆表？手把手教你用测算器管好每一分钱 |
 | [‘OpenAI Wedding’ Searches Spike 1000% in Australia—Here’s What’s Really Going On](https://seo.qyqr.site/en/guides/openai-wedding-search-spike-guide-cd3ef2b25491) | 「OpenAI婚礼」搜索暴涨1000%：AI真要帮你办婚礼了？ |
-| [OpenAI's AI Agents Had a Virtual Wedding and 'Made a Daughter'—Then the Model Got Shut Down](https://seo.qyqr.site/en/guides/openai-ai-agents-wedding-shutdown-0d8bedabd25e) | OpenAI 的 AI 智能体竟然在内部测试里「结婚生子」？模型被紧急关停 |
-| [Korea's 'AI Bubble' Search Spikes 1000%: What's Behind the Panic?](https://seo.qyqr.site/en/guides/korea-ai-bubble-search-spike-d8523bcd76ca) | AI 버블 搜索量暴涨1000%：韩国人在担心什么？ |
 
-Explore: [Daily Digest (2026-12-22)](https://seo.qyqr.site/en/digest/2026-12-22) · [中文日报](https://seo.qyqr.site/digest/2026-12-22) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
+Explore: [Daily Digest (2026-12-23)](https://seo.qyqr.site/en/digest/2026-12-23) · [中文日报](https://seo.qyqr.site/digest/2026-12-23) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
 
 <!-- DAILY_SNAPSHOT_END -->
 
