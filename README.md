@@ -42,22 +42,22 @@ Built directly from emerging search demand—no account required, runs directly 
 
 <!-- DAILY_SNAPSHOT_START -->
 
-## Daily Snapshot — 2026-12-23
+## Daily Snapshot — 2026-12-24
 
 ### Global Breakout Trends
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
-| [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 16 | 1000%+ |
-| [christmas 2026](https://www.qyqr.site/trend/christmas%202026) | 11 | 1000%+ |
+| [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 14 | 1000%+ |
 | [patriots vs chiefs](https://www.qyqr.site/trend/patriots%20vs%20chiefs) | 3 | 1000%+ |
 | [trump accounts](https://www.qyqr.site/trend/trump%20accounts) | 1 | 1000%+ |
-| [豪快キャプテン](https://www.qyqr.site/trend/%E8%B1%AA%E5%BF%AB%E3%82%AD%E3%83%A3%E3%83%97%E3%83%86%E3%83%B3) | 1 | 1000%+ |
-| [河合郁人](https://www.qyqr.site/trend/%E6%B2%B3%E5%90%88%E9%83%81%E4%BA%BA) | 1 | 1000%+ |
+| [noël](https://www.qyqr.site/trend/no%C3%ABl) | 2 | 1000%+ |
+| [natal](https://www.qyqr.site/trend/natal) | 1 | 1000%+ |
+| [weihnachten](https://www.qyqr.site/trend/weihnachten) | 1 | 1000%+ |
 | [frankie valli](https://www.qyqr.site/trend/frankie%20valli) | 8 | 1000%+ |
 | [nick cannon](https://www.qyqr.site/trend/nick%20cannon) | 2 | 1000%+ |
-| [100 pound energy payment eligibility](https://www.qyqr.site/trend/100%20pound%20energy%20payment%20eligibility) | 1 | 1000%+ |
-| [cold front eastern australia weather](https://www.qyqr.site/trend/cold%20front%20eastern%20australia%20weather) | 1 | 1000%+ |
+| [navidad](https://www.qyqr.site/trend/navidad) | 2 | 1000%+ |
+| [京成押上線 脱線事故](https://www.qyqr.site/trend/%E4%BA%AC%E6%88%90%E6%8A%BC%E4%B8%8A%E7%B7%9A%20%E8%84%B1%E7%B7%9A%E4%BA%8B%E6%95%85) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
@@ -82,13 +82,13 @@ Built directly from emerging search demand—no account required, runs directly 
 
 | English guide | 中文标题 |
 | --- | --- |
+| [iPhone security warning going viral? Check your iOS version first](https://seo.qyqr.site/en/guides/iphone-security-warning-self-check-8811668dabc2) | iPhone 安全警告刷屏？先别慌，这份自查指南能帮你 |
 | [Indonesia’s BI Rate Hits 6.25%: What It Means for Your Mortgage](https://seo.qyqr.site/en/guides/bi-rate-mortgage-calculator-bddff99cf008) | 印尼央行又加息：BI Rate 升至 6.25%，你的房贷月供会涨多少？ |
 | [How Much Does a Comfortable Retirement Really Cost? The $80K Question](https://seo.qyqr.site/en/guides/comfortable-retirement-cost-estimator-c455248d0e72) | 存多少钱才能「舒服退休」？八万澳元一年到底够不够？ |
 | [Patriots vs Chiefs Search Spikes 1000%: What's Behind the Surge](https://seo.qyqr.site/en/guides/patriots-chiefs-search-surge-explained-d57a7a7ac9af) | 爱国者vs酋长突然爆火：1000%增长背后藏着什么？ |
 | [OpenAI AI Agents Searches Spike 1000% in Germany: What's Behind the Surge](https://seo.qyqr.site/en/guides/openai-ki-agenten-germany-surge-db2c9eee32b0) | OpenAI 智能体搜索量暴涨1000%，德国用户在找什么？ |
-| [Korea's 'Fake AI' Search Spike: 1000% Surge in 가짜AI Queries](https://seo.qyqr.site/en/guides/korea-fake-ai-search-spike-fca9fdba6e32) | 韩语「가짜AI」搜索暴增1000%：全民都在扒「假AI」 |
 
-Explore: [Daily Digest (2026-12-23)](https://seo.qyqr.site/en/digest/2026-12-23) · [中文日报](https://seo.qyqr.site/digest/2026-12-23) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
+Explore: [Daily Digest (2026-12-24)](https://seo.qyqr.site/en/digest/2026-12-24) · [中文日报](https://seo.qyqr.site/digest/2026-12-24) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
 
 <!-- DAILY_SNAPSHOT_END -->
 
