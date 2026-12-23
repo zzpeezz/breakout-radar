@@ -48,45 +48,45 @@ Built directly from emerging search demand—no account required, runs directly 
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
+| [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 16 | 1000%+ |
+| [christmas 2026](https://www.qyqr.site/trend/christmas%202026) | 11 | 1000%+ |
+| [patriots vs chiefs](https://www.qyqr.site/trend/patriots%20vs%20chiefs) | 3 | 1000%+ |
+| [trump accounts](https://www.qyqr.site/trend/trump%20accounts) | 1 | 1000%+ |
 | [豪快キャプテン](https://www.qyqr.site/trend/%E8%B1%AA%E5%BF%AB%E3%82%AD%E3%83%A3%E3%83%97%E3%83%86%E3%83%B3) | 1 | 1000%+ |
 | [河合郁人](https://www.qyqr.site/trend/%E6%B2%B3%E5%90%88%E9%83%81%E4%BA%BA) | 1 | 1000%+ |
-| [trump accounts](https://www.qyqr.site/trend/trump%20accounts) | 1 | 1000%+ |
 | [frankie valli](https://www.qyqr.site/trend/frankie%20valli) | 8 | 1000%+ |
-| [bigg boss 20 winner](https://www.qyqr.site/trend/bigg%20boss%2020%20winner) | 4 | 1000%+ |
-| [nick cannon](https://www.qyqr.site/trend/nick%20cannon) | 1 | 1000%+ |
+| [nick cannon](https://www.qyqr.site/trend/nick%20cannon) | 2 | 1000%+ |
 | [100 pound energy payment eligibility](https://www.qyqr.site/trend/100%20pound%20energy%20payment%20eligibility) | 1 | 1000%+ |
-| [richard portnow](https://www.qyqr.site/trend/richard%20portnow) | 4 | 1000%+ |
-| [canada banks cyber attacks](https://www.qyqr.site/trend/canada%20banks%20cyber%20attacks) | 1 | 1000%+ |
-| [에일리](https://www.qyqr.site/trend/%EC%97%90%EC%9D%BC%EB%A6%AC) | 1 | 1000%+ |
+| [cold front eastern australia weather](https://www.qyqr.site/trend/cold%20front%20eastern%20australia%20weather) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
 | Tool |
 | --- |
+| [가짜AI 辨别与举报指南：假视频、仿冒广告与虚假内容](https://www.qyqr.site/tools/ai-ef5a22f3) |
+| [WhatsApp 安卓短视频自动循环：开启与关闭指引](https://www.qyqr.site/tools/whatsapp-short-video-loop-android) |
+| [iPhone 安全警告自查](https://www.qyqr.site/tools/iphone-security-warning-cyberattack) |
+| [BI Rate 房贷月供试算](https://www.qyqr.site/tools/bi-rate) |
+| [澳大利亚网络攻击全球对比](https://www.qyqr.site/tools/australia-cyber-attacks-global-comparison) |
+| [澳洲舒适退休一年要花多少？](https://www.qyqr.site/tools/cost-of-comfortable-retirement) |
 | [《复仇者联盟：毁灭日》口碑汇总](https://www.qyqr.site/tools/doomsday-review) |
 | [A220 软件缺陷专题](https://www.qyqr.site/tools/airbus-a220-software-flaw) |
 | [Costco 关税退款与降价追踪](https://www.qyqr.site/tools/costco-tariff-refunds-lower-prices) |
 | [Claude Opus 5.6 发布对照台](https://www.qyqr.site/tools/claude-opus-5-6-e5f0cea1) |
 | [2027退休人员税收减免上限：1000欧方案影响测算](https://www.qyqr.site/tools/budget-abattement-fiscal-retrait-s-febe564e) |
 | [澳洲生活成本测算器：房租、买菜、交通与圣诞开销](https://www.qyqr.site/tools/cost-of-living) |
-| [LMNP 预算 2027：折旧上限与税负变化估算](https://www.qyqr.site/tools/lmnp-budget-2027) |
-| [Muse Video 2 中文速览：功能、时长、价格与使用渠道](https://www.qyqr.site/tools/muse-video-2) |
-| [Artex AI 是什么？风险与防护速览](https://www.qyqr.site/tools/artex-ai) |
-| [BBC 家庭新媒体牌照费 £150：政策解读与家庭缴费影响自查](https://www.qyqr.site/tools/bbc-household-fee-burnham-announcement) |
-| [ATO 语音身份安全：风险、核验与账户保护](https://www.qyqr.site/tools/ato-voice-id-security) |
-| [Nubank 接入 Claude：资格、开通与 Pix 审批指南](https://www.qyqr.site/tools/nubank-libera-claude) |
 
-[Browse all 45 live tools →](https://www.qyqr.site/tools)
+[Browse all 51 live tools →](https://www.qyqr.site/tools)
 
 ### Latest Bilingual Research Guides
 
 | English guide | 中文标题 |
 | --- | --- |
+| [Indonesia’s BI Rate Hits 6.25%: What It Means for Your Mortgage](https://seo.qyqr.site/en/guides/bi-rate-mortgage-calculator-bddff99cf008) | 印尼央行又加息：BI Rate 升至 6.25%，你的房贷月供会涨多少？ |
+| [How Much Does a Comfortable Retirement Really Cost? The $80K Question](https://seo.qyqr.site/en/guides/comfortable-retirement-cost-estimator-c455248d0e72) | 存多少钱才能「舒服退休」？八万澳元一年到底够不够？ |
+| [Patriots vs Chiefs Search Spikes 1000%: What's Behind the Surge](https://seo.qyqr.site/en/guides/patriots-chiefs-search-surge-explained-d57a7a7ac9af) | 爱国者vs酋长突然爆火：1000%增长背后藏着什么？ |
+| [OpenAI AI Agents Searches Spike 1000% in Germany: What's Behind the Surge](https://seo.qyqr.site/en/guides/openai-ki-agenten-germany-surge-db2c9eee32b0) | OpenAI 智能体搜索量暴涨1000%，德国用户在找什么？ |
 | [Korea's 'Fake AI' Search Spike: 1000% Surge in 가짜AI Queries](https://seo.qyqr.site/en/guides/korea-fake-ai-search-spike-fca9fdba6e32) | 韩语「가짜AI」搜索暴增1000%：全民都在扒「假AI」 |
-| [France's 2027 Budget May Slash Retiree Tax Break Cap from €4,439 to €1,000](https://seo.qyqr.site/en/guides/france-retiree-tax-cap-cut-503b4191fe38) | 法国退休族注意：10%税收减免上限或从4439欧砍到1000欧 |
-| [Claude Opus 5.6 vs Sonnet 5.6: Which One Do You Actually Need?](https://seo.qyqr.site/en/guides/claude-opus-5-6-guide-9cd31747f5ce) | Claude Opus 5.6 和 Sonnet 5.6 同日炸场：推理编码选谁？ |
-| [Aussie Cost of Living Crunch: Use This DIY Calculator Before Christmas](https://seo.qyqr.site/en/guides/aussie-cost-of-living-calculator-39f166f759a8) | 澳洲生活成本圣诞季爆表？手把手教你用测算器管好每一分钱 |
-| [‘OpenAI Wedding’ Searches Spike 1000% in Australia—Here’s What’s Really Going On](https://seo.qyqr.site/en/guides/openai-wedding-search-spike-guide-cd3ef2b25491) | 「OpenAI婚礼」搜索暴涨1000%：AI真要帮你办婚礼了？ |
 
 Explore: [Daily Digest (2026-12-23)](https://seo.qyqr.site/en/digest/2026-12-23) · [中文日报](https://seo.qyqr.site/digest/2026-12-23) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
 
