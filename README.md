@@ -49,20 +49,25 @@ Built directly from emerging search demand—no account required, runs directly 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
 | [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 14 | 1000%+ |
-| [patriots vs chiefs](https://www.qyqr.site/trend/patriots%20vs%20chiefs) | 3 | 1000%+ |
 | [trump accounts](https://www.qyqr.site/trend/trump%20accounts) | 1 | 1000%+ |
+| [豪快キャプテン](https://www.qyqr.site/trend/%E8%B1%AA%E5%BF%AB%E3%82%AD%E3%83%A3%E3%83%97%E3%83%86%E3%83%B3) | 1 | 1000%+ |
 | [noël](https://www.qyqr.site/trend/no%C3%ABl) | 2 | 1000%+ |
-| [natal](https://www.qyqr.site/trend/natal) | 1 | 1000%+ |
+| [natale](https://www.qyqr.site/trend/natale) | 1 | 1000%+ |
 | [weihnachten](https://www.qyqr.site/trend/weihnachten) | 1 | 1000%+ |
-| [frankie valli](https://www.qyqr.site/trend/frankie%20valli) | 8 | 1000%+ |
-| [nick cannon](https://www.qyqr.site/trend/nick%20cannon) | 2 | 1000%+ |
-| [navidad](https://www.qyqr.site/trend/navidad) | 2 | 1000%+ |
-| [京成押上線 脱線事故](https://www.qyqr.site/trend/%E4%BA%AC%E6%88%90%E6%8A%BC%E4%B8%8A%E7%B7%9A%20%E8%84%B1%E7%B7%9A%E4%BA%8B%E6%95%85) | 1 | 1000%+ |
+| [frankie valli](https://www.qyqr.site/trend/frankie%20valli) | 7 | 1000%+ |
+| [spacex](https://www.qyqr.site/trend/spacex) | 1 | 1000%+ |
+| [ard ändert programm](https://www.qyqr.site/trend/ard%20%C3%A4ndert%20programm) | 1 | 1000%+ |
+| [maire](https://www.qyqr.site/trend/maire) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
 | Tool |
 | --- |
+| [莫里森1便士圣诞蔬菜：条件与比价核对](https://www.qyqr.site/tools/morrisons-christmas-veg-price-dispute) |
+| [GPT-Ada 是什么？Voyager 计划与免费游戏 Demo 一页看懂](https://www.qyqr.site/tools/gpt-ada) |
+| [Won Currency：韩元与朝鲜元换算与区分](https://www.qyqr.site/tools/won-currency) |
+| [OpenAI GPT-6.2 Cyber：能力、基准与 Daybreak 访问方式](https://www.qyqr.site/tools/openai-gpt-6-2-cyber-5df6909d) |
+| [防AI语音克隆诈骗：家庭安全词与来电核实工具](https://www.qyqr.site/tools/protect-against-ai-voice-cloning) |
 | [가짜AI 辨别与举报指南：假视频、仿冒广告与虚假内容](https://www.qyqr.site/tools/ai-ef5a22f3) |
 | [WhatsApp 安卓短视频自动循环：开启与关闭指引](https://www.qyqr.site/tools/whatsapp-short-video-loop-android) |
 | [iPhone 安全警告自查](https://www.qyqr.site/tools/iphone-security-warning-cyberattack) |
@@ -70,23 +75,18 @@ Built directly from emerging search demand—no account required, runs directly 
 | [澳大利亚网络攻击全球对比](https://www.qyqr.site/tools/australia-cyber-attacks-global-comparison) |
 | [澳洲舒适退休一年要花多少？](https://www.qyqr.site/tools/cost-of-comfortable-retirement) |
 | [《复仇者联盟：毁灭日》口碑汇总](https://www.qyqr.site/tools/doomsday-review) |
-| [A220 软件缺陷专题](https://www.qyqr.site/tools/airbus-a220-software-flaw) |
-| [Costco 关税退款与降价追踪](https://www.qyqr.site/tools/costco-tariff-refunds-lower-prices) |
-| [Claude Opus 5.6 发布对照台](https://www.qyqr.site/tools/claude-opus-5-6-e5f0cea1) |
-| [2027退休人员税收减免上限：1000欧方案影响测算](https://www.qyqr.site/tools/budget-abattement-fiscal-retrait-s-febe564e) |
-| [澳洲生活成本测算器：房租、买菜、交通与圣诞开销](https://www.qyqr.site/tools/cost-of-living) |
 
-[Browse all 51 live tools →](https://www.qyqr.site/tools)
+[Browse all 56 live tools →](https://www.qyqr.site/tools)
 
 ### Latest Bilingual Research Guides
 
 | English guide | 中文标题 |
 | --- | --- |
-| [iPhone security warning going viral? Check your iOS version first](https://seo.qyqr.site/en/guides/iphone-security-warning-self-check-8811668dabc2) | iPhone 安全警告刷屏？先别慌，这份自查指南能帮你 |
-| [Indonesia’s BI Rate Hits 6.25%: What It Means for Your Mortgage](https://seo.qyqr.site/en/guides/bi-rate-mortgage-calculator-bddff99cf008) | 印尼央行又加息：BI Rate 升至 6.25%，你的房贷月供会涨多少？ |
-| [How Much Does a Comfortable Retirement Really Cost? The $80K Question](https://seo.qyqr.site/en/guides/comfortable-retirement-cost-estimator-c455248d0e72) | 存多少钱才能「舒服退休」？八万澳元一年到底够不够？ |
-| [Patriots vs Chiefs Search Spikes 1000%: What's Behind the Surge](https://seo.qyqr.site/en/guides/patriots-chiefs-search-surge-explained-d57a7a7ac9af) | 爱国者vs酋长突然爆火：1000%增长背后藏着什么？ |
-| [OpenAI AI Agents Searches Spike 1000% in Germany: What's Behind the Surge](https://seo.qyqr.site/en/guides/openai-ki-agenten-germany-surge-db2c9eee32b0) | OpenAI 智能体搜索量暴涨1000%，德国用户在找什么？ |
+| [Searching "won currency"? Here's how to tell KRW from KPW](https://seo.qyqr.site/en/guides/won-currency-krw-vs-kpw-guide-558c5c3d8037) | 「won currency」到底指韩元还是朝鲜元？一文说清KRW与KPW |
+| [AI Voice Cloning Scams Target Families: Hang Up, Call Back, Use a Safe Word](https://seo.qyqr.site/en/guides/protect-against-ai-voice-cloning-98741834f4ef) | AI语音克隆诈骗瞄准家庭：挂断、回拨、安全词三步防骗 |
+| [GPT-6.2 Cyber Search Surge: AI That Finds and Patches Vulnerabilities](https://seo.qyqr.site/en/guides/gpt-6-2-cyber-vulnerability-ai-2e8f0a4b91e0) | GPT-6.2 Cyber 飙升：AI 自主找漏洞并打补丁的时代来了 |
+| [Korea's 'Fake AI' Search Surge: How to Spot AI-Washed Products](https://seo.qyqr.site/en/guides/korea-fake-ai-search-surge-a6e8225ecbff) | 韩网热搜「가짜 AI」暴涨，假AI骗局正在收割韭菜？ |
+| [Opus 5.6 Search Spikes 1000%—What Is It and Should You Care?](https://seo.qyqr.site/en/guides/opus-5-6-search-spike-explained-58957cb12ffb) | Opus 5.6 搜索暴涨 1000%，它到底是什么？ |
 
 Explore: [Daily Digest (2026-12-24)](https://seo.qyqr.site/en/digest/2026-12-24) · [中文日报](https://seo.qyqr.site/digest/2026-12-24) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
 
