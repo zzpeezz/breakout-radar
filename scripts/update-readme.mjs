@@ -66,7 +66,17 @@ function guideDate(guide) {
   return Date.parse(guide.publishedAt) || Date.parse(guide.day) || 0;
 }
 
-export function renderSnapshotSection({ board, tools, guides = [] }) {
+function safePublicAssetUrl(value) {
+  if (typeof value !== 'string') return null;
+  try {
+    const url = new URL(value.trim());
+    if (url.protocol !== 'https:' || url.username || url.password) return null;
+    if (!['www.qyqr.site', 'seo.qyqr.site', 'youtu.be', 'www.youtube.com'].includes(url.hostname)) return null;
+    return url.href;
+  } catch { return null; }
+}
+
+export function renderSnapshotSection({ board, tools, guides = [], opportunities = null }) {
   const trends = selectTrends(board.items);
   const trendRows = trends.map(({ key, term, markets, growth }) => [
     publicLink(term, MAIN_PUBLIC_ORIGIN, '/trend/', key),
@@ -96,6 +106,21 @@ export function renderSnapshotSection({ board, tools, guides = [] }) {
       escapeCell(guide.zh.title),
     ]);
 
+  const oppItems = Array.isArray(opportunities?.distributionKit?.items) ? opportunities.distributionKit.items : [];
+  const oppRows = oppItems.slice(0, 3).flatMap(item => {
+    if (!hasText(item?.term)) return [];
+    const toolUrl = safePublicAssetUrl(item.surfaces?.toolUrl);
+    const guideUrl = safePublicAssetUrl(item.surfaces?.guideUrlEn);
+    const videoUrl = safePublicAssetUrl(item.linkedVideo?.url);
+    const links = [
+      toolUrl ? `[Live Tool / Radar](${toolUrl})` : null,
+      guideUrl ? `[Deep Dive](${guideUrl})` : null,
+      videoUrl ? `[YouTube](${videoUrl})` : null,
+    ].filter(Boolean);
+    if (!links.length) return [];
+    return [[escapeCell(item.term), links.join(' · ')]];
+  });
+
   const toolSection = toolRows.length
     ? renderTable(['Tool'], toolRows) + (orderedTools.length > TOOL_LIMIT
       ? `\n\n[Browse all ${orderedTools.length} live tools →](${MAIN_PUBLIC_ORIGIN}/tools)`
@@ -113,6 +138,10 @@ export function renderSnapshotSection({ board, tools, guides = [] }) {
   if (guideRows.length) {
     sections.push('### Latest Bilingual Research Guides',
       renderTable(['English guide', '中文标题'], guideRows));
+  }
+  if (oppRows.length) {
+    sections.push('### Rising Search Opportunities & Multi-Surface Matrix',
+      renderTable(['Target query', 'Resources'], oppRows));
   }
   const safeDay = DATE_PATTERN.test(board.day) ? board.day : '';
   sections.push(
@@ -175,6 +204,10 @@ export async function loadSnapshot({
     fetchJson(fetchImpl, seoOrigin, '/api/guides'),
   ]);
 
+  const opportunities = guides?.guides?.length
+    ? await fetchJson(fetchImpl, seoOrigin, '/api/seo/opportunities')
+    : null;
+
   const research = guides?.guides?.length ? guides :
     await fetchMain('/api/briefing', data => Array.isArray(data?.guides), 'research guides').catch(() => null);
   const items = [...board.items];
@@ -188,6 +221,7 @@ export async function loadSnapshot({
     board: { ...board, items },
     tools: tools.items,
     guides: Array.isArray(research?.guides) ? research.guides : [],
+    opportunities: opportunities && Array.isArray(opportunities?.distributionKit?.items) ? opportunities : null,
   };
 }
 

@@ -120,6 +120,7 @@ test('fills the Top 10 across pages and orders the five newest bilingual guides'
     fetchImpl: async url => {
       if (url.pathname === '/api/tools') return Response.json({ items: snapshot.tools });
       if (url.pathname === '/api/guides') return Response.json({ guides });
+      if (url.pathname === '/api/seo/opportunities') return new Response(null, { status: 404 });
       const page = Number(url.searchParams.get('page') || 1);
       requestedPages.push(page);
       const pageItems = page === 1
@@ -139,6 +140,7 @@ test('fills the Top 10 across pages and orders the five newest bilingual guides'
 test('SEO 403 falls back to the bounded briefing feed without leaking the transport host', async () => {
   const data = await loadSnapshot({mainOrigin:'https://data.invalid',fetchImpl: async url => {
     if (url.pathname === '/api/guides') return new Response(null,{status:403});
+    if (url.pathname === '/api/seo/opportunities') return new Response(null,{status:404});
     if (url.pathname === '/api/briefing') return Response.json({guides:snapshot.guides});
     if (url.pathname === '/api/board') return Response.json(snapshot.board);
     return Response.json({items:snapshot.tools});
@@ -146,4 +148,29 @@ test('SEO 403 falls back to the bounded briefing feed without leaking the transp
   const output=renderSnapshotSection(data);
   assert.match(output,/Latest Bilingual Research Guides/);
   assert.doesNotMatch(output,/data\.invalid/);
+});
+
+test('renders Rising Search Opportunities matrix and strips untrusted hosts', () => {
+  const output = renderSnapshotSection({
+    ...snapshot,
+    opportunities: {
+      distributionKit: {
+        items: [{
+          term: 'ai api pricing calculator',
+          surfaces: {
+            toolUrl: 'https://www.qyqr.site/tools/ai-api-cost-calculator',
+            guideUrlEn: 'https://seo.qyqr.site/en/guides/ai-api-pricing-a1',
+          },
+          linkedVideo: { url: 'https://youtu.be/dQw4w9WgXcQ' },
+        }, {
+          term: 'blocked host test',
+          surfaces: { toolUrl: 'https://evil.example/phish' },
+        }],
+      },
+    },
+  });
+  assert.match(output, /Rising Search Opportunities & Multi-Surface Matrix/);
+  assert.match(output, /\[Live Tool \/ Radar\]\(https:\/\/www\.qyqr\.site\/tools\/ai-api-cost-calculator\)/);
+  assert.match(output, /\[YouTube\]\(https:\/\/youtu\.be\/dQw4w9WgXcQ\)/);
+  assert.doesNotMatch(output, /evil\.example/);
 });
