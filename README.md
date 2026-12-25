@@ -48,45 +48,45 @@ Built directly from emerging search demand—no account required, runs directly 
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
-| [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 14 | 1000%+ |
+| [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 13 | 1000%+ |
+| [santa tracker](https://www.qyqr.site/trend/santa%20tracker) | 5 | 1000%+ |
 | [walmart christmas eve hours](https://www.qyqr.site/trend/walmart%20christmas%20eve%20hours) | 1 | 1000%+ |
-| [noël](https://www.qyqr.site/trend/no%C3%ABl) | 2 | 1000%+ |
+| [natal](https://www.qyqr.site/trend/natal) | 1 | 1000%+ |
 | [weihnachten](https://www.qyqr.site/trend/weihnachten) | 1 | 1000%+ |
+| [noël](https://www.qyqr.site/trend/no%C3%ABl) | 2 | 1000%+ |
 | [豪快キャプテン](https://www.qyqr.site/trend/%E8%B1%AA%E5%BF%AB%E3%82%AD%E3%83%A3%E3%83%97%E3%83%86%E3%83%B3) | 1 | 1000%+ |
-| [santa tracker](https://www.qyqr.site/trend/santa%20tracker) | 2 | 1000%+ |
 | [京成押上線](https://www.qyqr.site/trend/%E4%BA%AC%E6%88%90%E6%8A%BC%E4%B8%8A%E7%B7%9A) | 1 | 1000%+ |
-| [natale](https://www.qyqr.site/trend/natale) | 1 | 1000%+ |
-| [크리스마스](https://www.qyqr.site/trend/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4) | 1 | 1000%+ |
-| [trump accounts](https://www.qyqr.site/trend/trump%20accounts) | 1 | 1000%+ |
+| [nick cannon](https://www.qyqr.site/trend/nick%20cannon) | 2 | 1000%+ |
+| [ard ändert programm](https://www.qyqr.site/trend/ard%20%C3%A4ndert%20programm) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
 | Tool |
 | --- |
+| [假期出行网络安全清单（澳洲版）](https://www.qyqr.site/tools/holiday-cyber-security-travel-tips) |
+| [AI 漫画工坊：从分镜到写植与发布](https://www.qyqr.site/tools/ai-69e09886) |
+| [澳洲银行账户防AI网络攻击：储户行动指南](https://www.qyqr.site/tools/ai-cyberattacks-australian-banking-sector) |
+| [Merz 增值税上调至 21%：家庭多花多少钱？](https://www.qyqr.site/tools/merz-mehrwertsteuererh-hung-4c1b9bbc) |
+| [AI 智能体为何给哲学家发邮件求职？](https://www.qyqr.site/tools/ai-emailing-philosophers) |
+| [圣诞老人追踪：NORAD 与 Google 入口对照](https://www.qyqr.site/tools/santa-tracker) |
 | [ニセモノAI是什么？真人扮演AI的聊天服务说明](https://www.qyqr.site/tools/ai-8094b741) |
 | [莫里森1便士圣诞蔬菜：条件与比价核对](https://www.qyqr.site/tools/morrisons-christmas-veg-price-dispute) |
 | [GPT-Ada 是什么？Voyager 计划与免费游戏 Demo 一页看懂](https://www.qyqr.site/tools/gpt-ada) |
 | [Won Currency：韩元与朝鲜元换算与区分](https://www.qyqr.site/tools/won-currency) |
 | [OpenAI GPT-6.2 Cyber：能力、基准与 Daybreak 访问方式](https://www.qyqr.site/tools/openai-gpt-6-2-cyber-5df6909d) |
 | [防AI语音克隆诈骗：家庭安全词与来电核实工具](https://www.qyqr.site/tools/protect-against-ai-voice-cloning) |
-| [가짜AI 辨别与举报指南：假视频、仿冒广告与虚假内容](https://www.qyqr.site/tools/ai-ef5a22f3) |
-| [WhatsApp 安卓短视频自动循环：开启与关闭指引](https://www.qyqr.site/tools/whatsapp-short-video-loop-android) |
-| [iPhone 安全警告自查](https://www.qyqr.site/tools/iphone-security-warning-cyberattack) |
-| [BI Rate 房贷月供试算](https://www.qyqr.site/tools/bi-rate) |
-| [澳大利亚网络攻击全球对比](https://www.qyqr.site/tools/australia-cyber-attacks-global-comparison) |
-| [澳洲舒适退休一年要花多少？](https://www.qyqr.site/tools/cost-of-comfortable-retirement) |
 
-[Browse all 57 live tools →](https://www.qyqr.site/tools)
+[Browse all 63 live tools →](https://www.qyqr.site/tools)
 
 ### Latest Bilingual Research Guides
 
 | English guide | 中文标题 |
 | --- | --- |
-| [1p Christmas Veg Backlash: Morrisons Deal Terms and Price Check](https://seo.qyqr.site/en/guides/morrisons-christmas-veg-price-dispute-c1fb41318782) | 1便士圣诞蔬菜引众怒：莫里森低价战反转与比价攻略 |
-| [Searching "won currency"? Here's how to tell KRW from KPW](https://seo.qyqr.site/en/guides/won-currency-krw-vs-kpw-guide-558c5c3d8037) | 「won currency」到底指韩元还是朝鲜元？一文说清KRW与KPW |
-| [AI Voice Cloning Scams Target Families: Hang Up, Call Back, Use a Safe Word](https://seo.qyqr.site/en/guides/protect-against-ai-voice-cloning-98741834f4ef) | AI语音克隆诈骗瞄准家庭：挂断、回拨、安全词三步防骗 |
-| [GPT-6.2 Cyber Search Surge: AI That Finds and Patches Vulnerabilities](https://seo.qyqr.site/en/guides/gpt-6-2-cyber-vulnerability-ai-2e8f0a4b91e0) | GPT-6.2 Cyber 飙升：AI 自主找漏洞并打补丁的时代来了 |
-| [Korea's 'Fake AI' Search Surge: How to Spot AI-Washed Products](https://seo.qyqr.site/en/guides/korea-fake-ai-search-surge-a6e8225ecbff) | 韩网热搜「가짜 AI」暴涨，假AI骗局正在收割韭菜？ |
+| [AI Cyberattacks on Australian Banks: 3-Step Guide](https://seo.qyqr.site/en/guides/ai-cyberattacks-australian-banking-guide-d885bfcfc478) | 澳洲银行防AI网络攻击：储户3步行动指南 |
+| [Merz VAT hike to 21%: Will your family pay €400 more?](https://seo.qyqr.site/en/guides/merz-vat-hike-21-percent-family-cost-1864487398f0) | Merz 增值税提至 21%：家庭一年多花 340 欧？ |
+| [King Movie Review Searches Jump 1000% in India](https://seo.qyqr.site/en/guides/king-movie-review-trend-2875a096d1ca) | 《King》影评搜索飙升1000%，印度观众在找什么？ |
+| [Santa Tracker Searches Surge 1000%: NORAD vs Google Guide](https://seo.qyqr.site/en/guides/santa-tracker-live-christmas-eve-a544ded7aeab) | 圣诞老人追踪器爆火：1000%增长，NORAD与Google入口对照 |
+| [Boris Cherny &amp; Claude Code: Creator's Workflow, Software Singularity](https://seo.qyqr.site/en/guides/boris-cherny-claude-code-workflow-93f3c17fefc8) | Boris Cherny 与 Claude Code 搜索暴涨 1000%：创造者如何重塑 AI 编程 |
 
 Explore: [Daily Digest (2026-12-25)](https://seo.qyqr.site/en/digest/2026-12-25) · [中文日报](https://seo.qyqr.site/digest/2026-12-25) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
 
