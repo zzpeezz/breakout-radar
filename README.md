@@ -42,22 +42,22 @@ Built directly from emerging search demand—no account required, runs directly 
 
 <!-- DAILY_SNAPSHOT_START -->
 
-## Daily Snapshot — 2026-12-25
+## Daily Snapshot — 2026-12-26
 
 ### Global Breakout Trends
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
+| [is walmart open on christmas day](https://www.qyqr.site/trend/is%20walmart%20open%20on%20christmas%20day) | 1 | 1000%+ |
 | [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 13 | 1000%+ |
-| [santa tracker](https://www.qyqr.site/trend/santa%20tracker) | 5 | 1000%+ |
-| [walmart christmas eve hours](https://www.qyqr.site/trend/walmart%20christmas%20eve%20hours) | 1 | 1000%+ |
-| [natal](https://www.qyqr.site/trend/natal) | 1 | 1000%+ |
+| [norad santa tracker](https://www.qyqr.site/trend/norad%20santa%20tracker) | 3 | 1000%+ |
 | [weihnachten](https://www.qyqr.site/trend/weihnachten) | 1 | 1000%+ |
 | [noël](https://www.qyqr.site/trend/no%C3%ABl) | 2 | 1000%+ |
-| [豪快キャプテン](https://www.qyqr.site/trend/%E8%B1%AA%E5%BF%AB%E3%82%AD%E3%83%A3%E3%83%97%E3%83%86%E3%83%B3) | 1 | 1000%+ |
-| [京成押上線](https://www.qyqr.site/trend/%E4%BA%AC%E6%88%90%E6%8A%BC%E4%B8%8A%E7%B7%9A) | 1 | 1000%+ |
-| [nick cannon](https://www.qyqr.site/trend/nick%20cannon) | 2 | 1000%+ |
-| [ard ändert programm](https://www.qyqr.site/trend/ard%20%C3%A4ndert%20programm) | 1 | 1000%+ |
+| [natale](https://www.qyqr.site/trend/natale) | 1 | 1000%+ |
+| [trump accounts](https://www.qyqr.site/trend/trump%20accounts) | 1 | 1000%+ |
+| [タモリ](https://www.qyqr.site/trend/%E3%82%BF%E3%83%A2%E3%83%AA) | 1 | 1000%+ |
+| [harry potter tv series](https://www.qyqr.site/trend/harry%20potter%20tv%20series) | 2 | 1000%+ |
+| [santa tracker](https://www.qyqr.site/trend/santa%20tracker) | 4 | 1000%+ |
 
 ### Free Interactive Tools
 
@@ -82,13 +82,13 @@ Built directly from emerging search demand—no account required, runs directly 
 
 | English guide | 中文标题 |
 | --- | --- |
+| [Holiday Cyber Security Travel Tips: 3-Stage Checklist](https://seo.qyqr.site/en/guides/holiday-cyber-security-travel-tips-0560d012b912) | 假期出行网络安全清单：澳洲版行前途中返程3阶段自查 |
+| [AI Manga in 5 Steps: From Storyboard to Lettering and Release](https://seo.qyqr.site/en/guides/ai-manga-five-step-workflow-11a161496102) | AI 漫画五步法：从分镜到写植发布，工具这样选 |
 | [AI Cyberattacks on Australian Banks: 3-Step Guide](https://seo.qyqr.site/en/guides/ai-cyberattacks-australian-banking-guide-d885bfcfc478) | 澳洲银行防AI网络攻击：储户3步行动指南 |
 | [Merz VAT hike to 21%: Will your family pay €400 more?](https://seo.qyqr.site/en/guides/merz-vat-hike-21-percent-family-cost-1864487398f0) | Merz 增值税提至 21%：家庭一年多花 340 欧？ |
 | [King Movie Review Searches Jump 1000% in India](https://seo.qyqr.site/en/guides/king-movie-review-trend-2875a096d1ca) | 《King》影评搜索飙升1000%，印度观众在找什么？ |
-| [Santa Tracker Searches Surge 1000%: NORAD vs Google Guide](https://seo.qyqr.site/en/guides/santa-tracker-live-christmas-eve-a544ded7aeab) | 圣诞老人追踪器爆火：1000%增长，NORAD与Google入口对照 |
-| [Boris Cherny &amp; Claude Code: Creator's Workflow, Software Singularity](https://seo.qyqr.site/en/guides/boris-cherny-claude-code-workflow-93f3c17fefc8) | Boris Cherny 与 Claude Code 搜索暴涨 1000%：创造者如何重塑 AI 编程 |
 
-Explore: [Daily Digest (2026-12-25)](https://seo.qyqr.site/en/digest/2026-12-25) · [中文日报](https://seo.qyqr.site/digest/2026-12-25) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
+Explore: [Daily Digest (2026-12-26)](https://seo.qyqr.site/en/digest/2026-12-26) · [中文日报](https://seo.qyqr.site/digest/2026-12-26) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
 
 <!-- DAILY_SNAPSHOT_END -->
 
