@@ -48,21 +48,22 @@ Built directly from emerging search demand—no account required, runs directly 
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
-| [fast food open on christmas day](https://www.qyqr.site/trend/fast%20food%20open%20on%20christmas%20day) | 1 | 1000%+ |
-| [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 12 | 1000%+ |
+| [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 11 | 1000%+ |
 | [weihnachten](https://www.qyqr.site/trend/weihnachten) | 1 | 1000%+ |
+| [noël](https://www.qyqr.site/trend/no%C3%ABl) | 2 | 1000%+ |
 | [タモリ](https://www.qyqr.site/trend/%E3%82%BF%E3%83%A2%E3%83%AA) | 1 | 1000%+ |
 | [harry potter tv series](https://www.qyqr.site/trend/harry%20potter%20tv%20series) | 4 | 1000%+ |
-| [noël](https://www.qyqr.site/trend/no%C3%ABl) | 2 | 1000%+ |
 | [natale](https://www.qyqr.site/trend/natale) | 1 | 1000%+ |
-| [restaurants open on christmas day](https://www.qyqr.site/trend/restaurants%20open%20on%20christmas%20day) | 1 | 1000%+ |
-| [京成押上線](https://www.qyqr.site/trend/%E4%BA%AC%E6%88%90%E6%8A%BC%E4%B8%8A%E7%B7%9A) | 1 | 1000%+ |
-| [alexandre portela](https://www.qyqr.site/trend/alexandre%20portela) | 1 | 1000%+ |
+| [크리스마스](https://www.qyqr.site/trend/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4) | 1 | 1000%+ |
+| [clint eastwood scott eastwood](https://www.qyqr.site/trend/clint%20eastwood%20scott%20eastwood) | 1 | 1000%+ |
+| [shops open near me](https://www.qyqr.site/trend/shops%20open%20near%20me) | 1 | 1000%+ |
+| [merry christmas](https://www.qyqr.site/trend/merry%20christmas) | 4 | 1000%+ |
 
 ### Free Interactive Tools
 
 | Tool |
 | --- |
+| [苹果紧急安全更新：iPhone、iPad 与 Mac 自查与修复清单](https://www.qyqr.site/tools/apple-emergency-iphone-security-update) |
 | [Tesla Model 3 法国选购对照板](https://www.qyqr.site/tools/tesla-model-3) |
 | [Nothing Phone (4c) 价格与发布速览](https://www.qyqr.site/tools/nothing-phone-4c-price) |
 | [WhatsApp 抗量子加密：要不要开启、支持哪些平台](https://www.qyqr.site/tools/whatsapp-post-quantum-encryption) |
@@ -74,19 +75,26 @@ Built directly from emerging search demand—no account required, runs directly 
 | [Merz 增值税上调至 21%：家庭多花多少钱？](https://www.qyqr.site/tools/merz-mehrwertsteuererh-hung-4c1b9bbc) |
 | [AI 智能体为何给哲学家发邮件求职？](https://www.qyqr.site/tools/ai-emailing-philosophers) |
 | [圣诞老人追踪：NORAD 与 Google 入口对照](https://www.qyqr.site/tools/santa-tracker) |
-| [ニセモノAI是什么？真人扮演AI的聊天服务说明](https://www.qyqr.site/tools/ai-8094b741) |
 
-[Browse all 68 live tools →](https://www.qyqr.site/tools)
+[Browse all 69 live tools →](https://www.qyqr.site/tools)
 
 ### Latest Bilingual Research Guides
 
 | English guide | 中文标题 |
 | --- | --- |
+| [Tesla Model 3 France: 3-Step Range and Charging Guide](https://seo.qyqr.site/en/guides/tesla-model-3-france-guide-2c25dead1838) | Tesla Model 3法国选购：3步对照续航与充电 |
 | [Dec 24, 2026 Gold Rate: Pakistan Converter Tool](https://seo.qyqr.site/en/guides/dec-24-2026-gold-rate-pakistan-93c5ef24f1cd) | 2026年12月24日金价查询：巴基斯坦换算工具 |
 | [Universal Credit 2027 Payment Increase: What to Expect](https://seo.qyqr.site/en/guides/universal-credit-2027-payment-increase-3c64d52ac65c) | 2027 Universal Credit涨多少？英国4月标准额速查 |
 | [Holiday Cyber Security Travel Tips: 3-Stage Checklist](https://seo.qyqr.site/en/guides/holiday-cyber-security-travel-tips-0560d012b912) | 假期出行网络安全清单：澳洲版行前途中返程3阶段自查 |
 | [AI Manga in 5 Steps: From Storyboard to Lettering and Release](https://seo.qyqr.site/en/guides/ai-manga-five-step-workflow-11a161496102) | AI 漫画五步法：从分镜到写植发布，工具这样选 |
-| [AI Cyberattacks on Australian Banks: 3-Step Guide](https://seo.qyqr.site/en/guides/ai-cyberattacks-australian-banking-guide-d885bfcfc478) | 澳洲银行防AI网络攻击：储户3步行动指南 |
+
+### Rising Search Opportunities & Multi-Surface Matrix
+
+| Target query | Resources |
+| --- | --- |
+| santa tracker | [Live Tool / Radar](https://www.qyqr.site/tools/santa-tracker) · [Deep Dive](https://seo.qyqr.site/en/guides/santa-tracker-live-christmas-eve-a544ded7aeab) |
+| claude opus 5.6 | [Live Tool / Radar](https://www.qyqr.site/tools/claude-opus-5-6-e5f0cea1) · [Deep Dive](https://seo.qyqr.site/en/guides/claude-opus-5-6-guide-9cd31747f5ce) |
+| us housing market mortgage rates | [Live Tool / Radar](https://www.qyqr.site/tools/us-housing-market-mortgage-rates) · [Deep Dive](https://seo.qyqr.site/en/guides/us-housing-mortgage-rate-scenarios-84ca64009c76) |
 
 Explore: [Daily Digest (2026-12-26)](https://seo.qyqr.site/en/digest/2026-12-26) · [中文日报](https://seo.qyqr.site/digest/2026-12-26) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
 
