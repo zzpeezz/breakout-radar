@@ -184,6 +184,7 @@ export async function loadSnapshot({
   mainOrigin = process.env.MAIN_ORIGIN || MAIN_PUBLIC_ORIGIN,
   fallbackOrigin = process.env.MAIN_FALLBACK_ORIGIN,
   seoOrigin = process.env.SEO_ORIGIN || SEO_PUBLIC_ORIGIN,
+  seoFallbackOrigin = process.env.SEO_FALLBACK_ORIGIN,
 } = {}) {
   async function fetchMain(path, valid, label) {
     for (const origin of new Set([mainOrigin, fallbackOrigin].filter(Boolean))) {
@@ -191,6 +192,14 @@ export async function loadSnapshot({
       if (valid(data)) return data;
     }
     throw new Error(`Could not load the ${label} feed.`);
+  }
+
+  async function fetchSeo(path, valid) {
+    for (const origin of new Set([seoOrigin, seoFallbackOrigin].filter(Boolean))) {
+      const data = await fetchJson(fetchImpl, origin, path);
+      if (valid(data)) return data;
+    }
+    return null;
   }
 
   function validBoard(data) {
@@ -201,11 +210,11 @@ export async function loadSnapshot({
   const [board, tools, guides] = await Promise.all([
     fetchMain(BOARD_PATH, validBoard, 'breakout trends'),
     fetchMain('/api/tools', data => Array.isArray(data?.items), 'free tools'),
-    fetchJson(fetchImpl, seoOrigin, '/api/guides'),
+    fetchSeo('/api/guides', data => Array.isArray(data?.guides)),
   ]);
 
   const opportunities = guides?.guides?.length
-    ? await fetchJson(fetchImpl, seoOrigin, '/api/seo/opportunities')
+    ? await fetchSeo('/api/seo/opportunities', data => Array.isArray(data?.distributionKit?.items))
     : null;
 
   const research = guides?.guides?.length ? guides :

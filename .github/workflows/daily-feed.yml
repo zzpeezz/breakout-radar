@@ -24,6 +24,7 @@ jobs:
       - name: Update README snapshot
         env:
           MAIN_FALLBACK_ORIGIN: ${{ secrets.MAIN_FALLBACK_ORIGIN }}
+          SEO_FALLBACK_ORIGIN: ${{ vars.SEO_FALLBACK_ORIGIN || secrets.SEO_FALLBACK_ORIGIN }}
         run: node scripts/update-readme.mjs
       - name: Commit and push changes
         run: |

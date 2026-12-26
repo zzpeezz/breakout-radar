@@ -174,3 +174,30 @@ test('renders Rising Search Opportunities matrix and strips untrusted hosts', ()
   assert.match(output, /\[YouTube\]\(https:\/\/youtu\.be\/dQw4w9WgXcQ\)/);
   assert.doesNotMatch(output, /evil\.example/);
 });
+
+test('loadSnapshot falls back to SEO_FALLBACK_ORIGIN on 403 without leaking workers.dev host', async () => {
+  const data = await loadSnapshot({
+    seoOrigin: 'https://seo.qyqr.site',
+    seoFallbackOrigin: 'https://breakout-seo.demo.workers.dev',
+    fetchImpl: async url => {
+      if (url.hostname === 'seo.qyqr.site') return new Response(null, { status: 403 });
+      if (url.pathname === '/api/guides') return Response.json({ guides: snapshot.guides });
+      if (url.pathname === '/api/seo/opportunities') {
+        return Response.json({
+          distributionKit: {
+            items: [{
+              term: 'ai api pricing calculator',
+              surfaces: { toolUrl: 'https://www.qyqr.site/tools/ai-api-cost-calculator', guideUrlEn: 'https://seo.qyqr.site/en/guides/trend-guide' },
+            }],
+          },
+        });
+      }
+      if (url.pathname === '/api/board') return Response.json(snapshot.board);
+      return Response.json({ items: snapshot.tools });
+    },
+  });
+  const output = renderSnapshotSection(data);
+  assert.match(output, /Latest Bilingual Research Guides/);
+  assert.match(output, /Rising Search Opportunities & Multi-Surface Matrix/);
+  assert.doesNotMatch(output, /workers\.dev/);
+});
