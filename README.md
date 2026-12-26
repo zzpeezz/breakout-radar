@@ -48,21 +48,26 @@ Built directly from emerging search demand—no account required, runs directly 
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
-| [is walmart open on christmas day](https://www.qyqr.site/trend/is%20walmart%20open%20on%20christmas%20day) | 1 | 1000%+ |
-| [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 13 | 1000%+ |
-| [norad santa tracker](https://www.qyqr.site/trend/norad%20santa%20tracker) | 3 | 1000%+ |
+| [fast food open on christmas day](https://www.qyqr.site/trend/fast%20food%20open%20on%20christmas%20day) | 1 | 1000%+ |
+| [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 12 | 1000%+ |
 | [weihnachten](https://www.qyqr.site/trend/weihnachten) | 1 | 1000%+ |
+| [タモリ](https://www.qyqr.site/trend/%E3%82%BF%E3%83%A2%E3%83%AA) | 1 | 1000%+ |
+| [harry potter tv series](https://www.qyqr.site/trend/harry%20potter%20tv%20series) | 4 | 1000%+ |
 | [noël](https://www.qyqr.site/trend/no%C3%ABl) | 2 | 1000%+ |
 | [natale](https://www.qyqr.site/trend/natale) | 1 | 1000%+ |
-| [trump accounts](https://www.qyqr.site/trend/trump%20accounts) | 1 | 1000%+ |
-| [タモリ](https://www.qyqr.site/trend/%E3%82%BF%E3%83%A2%E3%83%AA) | 1 | 1000%+ |
-| [harry potter tv series](https://www.qyqr.site/trend/harry%20potter%20tv%20series) | 2 | 1000%+ |
-| [santa tracker](https://www.qyqr.site/trend/santa%20tracker) | 4 | 1000%+ |
+| [restaurants open on christmas day](https://www.qyqr.site/trend/restaurants%20open%20on%20christmas%20day) | 1 | 1000%+ |
+| [京成押上線](https://www.qyqr.site/trend/%E4%BA%AC%E6%88%90%E6%8A%BC%E4%B8%8A%E7%B7%9A) | 1 | 1000%+ |
+| [alexandre portela](https://www.qyqr.site/trend/alexandre%20portela) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
 | Tool |
 | --- |
+| [Tesla Model 3 法国选购对照板](https://www.qyqr.site/tools/tesla-model-3) |
+| [Nothing Phone (4c) 价格与发布速览](https://www.qyqr.site/tools/nothing-phone-4c-price) |
+| [WhatsApp 抗量子加密：要不要开启、支持哪些平台](https://www.qyqr.site/tools/whatsapp-post-quantum-encryption) |
+| [巴基斯坦 2026年12月24日黄金价格换算](https://www.qyqr.site/tools/24-december-2026-gold-rate) |
+| [Universal Credit 2027年4月标准额涨额速查](https://www.qyqr.site/tools/universal-credit-2027-payment-increases) |
 | [假期出行网络安全清单（澳洲版）](https://www.qyqr.site/tools/holiday-cyber-security-travel-tips) |
 | [AI 漫画工坊：从分镜到写植与发布](https://www.qyqr.site/tools/ai-69e09886) |
 | [澳洲银行账户防AI网络攻击：储户行动指南](https://www.qyqr.site/tools/ai-cyberattacks-australian-banking-sector) |
@@ -70,23 +75,18 @@ Built directly from emerging search demand—no account required, runs directly 
 | [AI 智能体为何给哲学家发邮件求职？](https://www.qyqr.site/tools/ai-emailing-philosophers) |
 | [圣诞老人追踪：NORAD 与 Google 入口对照](https://www.qyqr.site/tools/santa-tracker) |
 | [ニセモノAI是什么？真人扮演AI的聊天服务说明](https://www.qyqr.site/tools/ai-8094b741) |
-| [莫里森1便士圣诞蔬菜：条件与比价核对](https://www.qyqr.site/tools/morrisons-christmas-veg-price-dispute) |
-| [GPT-Ada 是什么？Voyager 计划与免费游戏 Demo 一页看懂](https://www.qyqr.site/tools/gpt-ada) |
-| [Won Currency：韩元与朝鲜元换算与区分](https://www.qyqr.site/tools/won-currency) |
-| [OpenAI GPT-6.2 Cyber：能力、基准与 Daybreak 访问方式](https://www.qyqr.site/tools/openai-gpt-6-2-cyber-5df6909d) |
-| [防AI语音克隆诈骗：家庭安全词与来电核实工具](https://www.qyqr.site/tools/protect-against-ai-voice-cloning) |
 
-[Browse all 63 live tools →](https://www.qyqr.site/tools)
+[Browse all 68 live tools →](https://www.qyqr.site/tools)
 
 ### Latest Bilingual Research Guides
 
 | English guide | 中文标题 |
 | --- | --- |
+| [Dec 24, 2026 Gold Rate: Pakistan Converter Tool](https://seo.qyqr.site/en/guides/dec-24-2026-gold-rate-pakistan-93c5ef24f1cd) | 2026年12月24日金价查询：巴基斯坦换算工具 |
+| [Universal Credit 2027 Payment Increase: What to Expect](https://seo.qyqr.site/en/guides/universal-credit-2027-payment-increase-3c64d52ac65c) | 2027 Universal Credit涨多少？英国4月标准额速查 |
 | [Holiday Cyber Security Travel Tips: 3-Stage Checklist](https://seo.qyqr.site/en/guides/holiday-cyber-security-travel-tips-0560d012b912) | 假期出行网络安全清单：澳洲版行前途中返程3阶段自查 |
 | [AI Manga in 5 Steps: From Storyboard to Lettering and Release](https://seo.qyqr.site/en/guides/ai-manga-five-step-workflow-11a161496102) | AI 漫画五步法：从分镜到写植发布，工具这样选 |
 | [AI Cyberattacks on Australian Banks: 3-Step Guide](https://seo.qyqr.site/en/guides/ai-cyberattacks-australian-banking-guide-d885bfcfc478) | 澳洲银行防AI网络攻击：储户3步行动指南 |
-| [Merz VAT hike to 21%: Will your family pay €400 more?](https://seo.qyqr.site/en/guides/merz-vat-hike-21-percent-family-cost-1864487398f0) | Merz 增值税提至 21%：家庭一年多花 340 欧？ |
-| [King Movie Review Searches Jump 1000% in India](https://seo.qyqr.site/en/guides/king-movie-review-trend-2875a096d1ca) | 《King》影评搜索飙升1000%，印度观众在找什么？ |
 
 Explore: [Daily Digest (2026-12-26)](https://seo.qyqr.site/en/digest/2026-12-26) · [中文日报](https://seo.qyqr.site/digest/2026-12-26) · [All Tools](https://www.qyqr.site/tools) · [Trend Studio](https://www.qyqr.site/studio)
 
