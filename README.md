@@ -96,7 +96,7 @@ Every flagship tool runs inside a `connect-src 'none'` network-isolated browser 
 
 <!-- DAILY_SNAPSHOT_START -->
 
-## Daily Snapshot — 2026-12-29
+## Daily Snapshot — 2026-12-30
 
 ### Global Breakout Trends
 
@@ -104,10 +104,10 @@ Every flagship tool runs inside a `connect-src 'none'` network-isolated browser 
 | --- | --- | --- |
 | [harry potter tv series](https://www.qyqr.site/trend/harry%20potter%20tv%20series) | 4 | 1000%+ |
 | [clint eastwood movies](https://www.qyqr.site/trend/clint%20eastwood%20movies) | 1 | 1000%+ |
-| [タモリ](https://www.qyqr.site/trend/%E3%82%BF%E3%83%A2%E3%83%AA) | 1 | 1000%+ |
 | [king movie collection](https://www.qyqr.site/trend/king%20movie%20collection) | 1 | 1000%+ |
 | [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 11 | 1000%+ |
 | [jarman impey](https://www.qyqr.site/trend/jarman%20impey) | 1 | 1000%+ |
+| [joy valentin](https://www.qyqr.site/trend/joy%20valentin) | 1 | 1000%+ |
 | [irandu vaanam](https://www.qyqr.site/trend/irandu%20vaanam) | 1 | 1000%+ |
 | [judith lefeber](https://www.qyqr.site/trend/judith%20lefeber) | 1 | 1000%+ |
 | [harry potter serie](https://www.qyqr.site/trend/harry%20potter%20serie) | 2 | 1000%+ |
@@ -136,21 +136,21 @@ Every flagship tool runs inside a `connect-src 'none'` network-isolated browser 
 
 | English guide | 中文标题 |
 | --- | --- |
+| [Mistral AI Cyberattack Searches Surge 1000% in France](https://seo.qyqr.site/en/guides/mistral-ai-cyberattack-france-surge-fbb086aeb943) | Mistral AI遭网络攻击？法国搜索量暴涨1000% |
 | [Base64 vs Base64URL &amp; UTF-8 Encoding: Fixing btoa() Errors and JWT Padding](https://seo.qyqr.site/en/guides/base64-base64url-utf8-encoding-guide) | Base64、Base64URL 与 URL 编码实战：解决中文 btoa 报错与 JWT 填充坑 |
 | [Offline Text, JSON &amp; .env Diff Checker Guide: Compare Configs Without Leaks](https://seo.qyqr.site/en/guides/online-text-json-env-diff-guide) | 离线对比 .env 配置、JSON 与文案差异：为什么别把生产配置粘给云端 Diff 站？ |
 | [Unix Timestamp 10-Digit vs 13-Digit Guide: ISO 8601, Timezones &amp; Y2038](https://seo.qyqr.site/en/guides/unix-timestamp-y2038-timezone-guide) | Unix 时间戳 10 位与 13 位换算避坑：ISO 8601、多时区与 2038 年溢出指南 |
 | [RFC 9562 UUID v7 vs UUID v4: Why Database Primary Keys Are Moving to v7](https://seo.qyqr.site/en/guides/uuid-v7-vs-v4-rfc-9562-guide) | RFC 9562 UUID v7 对比 UUID v4：为什么数据库主键正在全面迁移到 v7？ |
-| [Regex Tester Playground: 3 Steps, 10 Minutes, Zero Guesswork](https://seo.qyqr.site/en/guides/regex-tester-playground-guide-e6b64faadd6e) | 正则测试器3大场景：零基础10分钟上手在线工具 |
 
 ### Rising Search Opportunities & Multi-Surface Matrix
 
 | Target query | Resources |
 | --- | --- |
-| santa tracker | [Live Tool / Radar](https://www.qyqr.site/tools/santa-tracker) · [Deep Dive](https://seo.qyqr.site/en/guides/santa-tracker-live-christmas-eve-a544ded7aeab) · [YouTube](https://youtu.be/CWFTVZMYZyA) |
-| claude opus 5.6 | [Live Tool / Radar](https://www.qyqr.site/tools/claude-opus-5-6-e5f0cea1) · [Deep Dive](https://seo.qyqr.site/en/guides/claude-opus-5-6-guide-9cd31747f5ce) · [YouTube](https://youtu.be/-TK0_xJ5jXw) |
-| us housing market mortgage rates | [Live Tool / Radar](https://www.qyqr.site/tools/us-housing-market-mortgage-rates) · [Deep Dive](https://seo.qyqr.site/en/guides/us-housing-mortgage-rate-scenarios-84ca64009c76) · [YouTube](https://youtu.be/5-vlF33g6Ac) |
+| unix timestamp converter y2038 | [Live Tool / Radar](https://www.qyqr.site/tools/unix-timestamp-converter) · [Deep Dive](https://seo.qyqr.site/en/guides/unix-timestamp-y2038-timezone-guide) |
+| base64 vs base64url utf8 encoder | [Live Tool / Radar](https://www.qyqr.site/tools/base64-url-encoder-decoder) · [Deep Dive](https://seo.qyqr.site/en/guides/base64-base64url-utf8-encoding-guide) |
+| rfc 9562 uuid v7 vs v4 generator | [Live Tool / Radar](https://www.qyqr.site/tools/uuid-password-generator) · [Deep Dive](https://seo.qyqr.site/en/guides/uuid-v7-vs-v4-rfc-9562-guide) |
 
-Explore: [Daily Digest (2026-12-29)](https://seo.qyqr.site/en/digest/2026-12-29) · [中文日报](https://seo.qyqr.site/digest/2026-12-29) · [Free API & MCP](https://www.qyqr.site/en/developers) · [All Tools (EN)](https://www.qyqr.site/en/tools) · [Trend Studio](https://www.qyqr.site/en/studio)
+Explore: [Daily Digest (2026-12-30)](https://seo.qyqr.site/en/digest/2026-12-30) · [中文日报](https://seo.qyqr.site/digest/2026-12-30) · [Free API & MCP](https://www.qyqr.site/en/developers) · [All Tools (EN)](https://www.qyqr.site/en/tools) · [Trend Studio](https://www.qyqr.site/en/studio)
 
 <!-- DAILY_SNAPSHOT_END -->
 
