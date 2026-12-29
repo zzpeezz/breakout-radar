@@ -6,6 +6,8 @@
 [![Offline Dev Tools](https://img.shields.io/badge/Offline%20Tools-14%20Flagship%20Apps-10b981?style=flat-square)](https://www.qyqr.site/en/tools)
 [![Glama MCP](https://img.shields.io/badge/Glama-Verified%20MCP-8b5cf6?style=flat-square)](https://glama.ai/mcp/connectors/site.qyqr/breakout-global-trends-mcp)
 [![Research Hub](https://img.shields.io/badge/Research%20Hub-seo.qyqr.site-6366f1?style=flat-square)](https://seo.qyqr.site/en/)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zzpeezz-breakout-radar-092e4a69/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zzpeezz-breakout-radar-092e4a69)
+
 
 **Breakout Radar** is a free, zero-API-key **Google Trends Breakout tracker, public JSON API, and Remote MCP server** monitoring 7-day search surges (+500% / +1,000%) across 16 global markets (`US, GB, CA, AU, DE, FR, IT, JP, KR, IN, ID, BR, MX, PK, BD, NG`), paired with **14 handcrafted, zero-login, network-isolated offline browser developer & finance tools** and a bilingual SEO & AI GEO research hub.
 
