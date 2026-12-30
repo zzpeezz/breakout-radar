@@ -96,22 +96,22 @@ Every flagship tool runs inside a `connect-src 'none'` network-isolated browser 
 
 <!-- DAILY_SNAPSHOT_START -->
 
-## Daily Snapshot — 2026-12-30
+## Daily Snapshot — 2026-12-31
 
 ### Global Breakout Trends
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
+| [goleiro do santos](https://www.qyqr.site/trend/goleiro%20do%20santos) | 1 | 1000%+ |
 | [harry potter tv series](https://www.qyqr.site/trend/harry%20potter%20tv%20series) | 3 | 1000%+ |
-| [king movie collection](https://www.qyqr.site/trend/king%20movie%20collection) | 1 | 1000%+ |
-| [diogenes santos](https://www.qyqr.site/trend/diogenes%20santos) | 1 | 1000%+ |
-| [poutine](https://www.qyqr.site/trend/poutine) | 1 | 1000%+ |
+| [russland](https://www.qyqr.site/trend/russland) | 1 | 1000%+ |
+| [power grid emergency](https://www.qyqr.site/trend/power%20grid%20emergency) | 1 | 1000%+ |
+| [eve brenner](https://www.qyqr.site/trend/eve%20brenner) | 1 | 1000%+ |
+| [レコード大賞](https://www.qyqr.site/trend/%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%A7%E8%B3%9E) | 1 | 1000%+ |
 | [jarman impey](https://www.qyqr.site/trend/jarman%20impey) | 1 | 1000%+ |
+| [leverkusen haus eingestürzt](https://www.qyqr.site/trend/leverkusen%20haus%20eingest%C3%BCrzt) | 1 | 1000%+ |
 | [joy valentin](https://www.qyqr.site/trend/joy%20valentin) | 1 | 1000%+ |
 | [irandu vaanam](https://www.qyqr.site/trend/irandu%20vaanam) | 1 | 1000%+ |
-| [judith lefeber](https://www.qyqr.site/trend/judith%20lefeber) | 1 | 1000%+ |
-| [harry potter serie](https://www.qyqr.site/trend/harry%20potter%20serie) | 2 | 1000%+ |
-| [houston vs oregon](https://www.qyqr.site/trend/houston%20vs%20oregon) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
@@ -136,21 +136,21 @@ Every flagship tool runs inside a `connect-src 'none'` network-isolated browser 
 
 | English guide | 中文标题 |
 | --- | --- |
+| [Alexandr Wang Searches Surge 1000% as Meta's First AI Chief](https://seo.qyqr.site/en/guides/alexandr-wang-meta-ai-chief-surge-7c57cc852b91) | Alexandr Wang 搜索量暴涨1000%，Meta AI 新掌门为何成焦点 |
 | [Mistral AI Cyberattack Searches Surge 1000% in France](https://seo.qyqr.site/en/guides/mistral-ai-cyberattack-france-surge-fbb086aeb943) | Mistral AI遭网络攻击？法国搜索量暴涨1000% |
 | [Base64 vs Base64URL &amp; UTF-8 Encoding: Fixing btoa() Errors and JWT Padding](https://seo.qyqr.site/en/guides/base64-base64url-utf8-encoding-guide) | Base64、Base64URL 与 URL 编码实战：解决中文 btoa 报错与 JWT 填充坑 |
 | [Offline Text, JSON &amp; .env Diff Checker Guide: Compare Configs Without Leaks](https://seo.qyqr.site/en/guides/online-text-json-env-diff-guide) | 离线对比 .env 配置、JSON 与文案差异：为什么别把生产配置粘给云端 Diff 站？ |
 | [Unix Timestamp 10-Digit vs 13-Digit Guide: ISO 8601, Timezones &amp; Y2038](https://seo.qyqr.site/en/guides/unix-timestamp-y2038-timezone-guide) | Unix 时间戳 10 位与 13 位换算避坑：ISO 8601、多时区与 2038 年溢出指南 |
-| [RFC 9562 UUID v7 vs UUID v4: Why Database Primary Keys Are Moving to v7](https://seo.qyqr.site/en/guides/uuid-v7-vs-v4-rfc-9562-guide) | RFC 9562 UUID v7 对比 UUID v4：为什么数据库主键正在全面迁移到 v7？ |
 
 ### Rising Search Opportunities & Multi-Surface Matrix
 
 | Target query | Resources |
 | --- | --- |
-| unix timestamp converter y2038 | [Live Tool / Radar](https://www.qyqr.site/tools/unix-timestamp-converter) · [Deep Dive](https://seo.qyqr.site/en/guides/unix-timestamp-y2038-timezone-guide) |
-| base64 vs base64url utf8 encoder | [Live Tool / Radar](https://www.qyqr.site/tools/base64-url-encoder-decoder) · [Deep Dive](https://seo.qyqr.site/en/guides/base64-base64url-utf8-encoding-guide) |
+| unix timestamp converter y2038 | [Live Tool / Radar](https://www.qyqr.site/tools/unix-timestamp-converter) · [Deep Dive](https://seo.qyqr.site/en/guides/unix-timestamp-y2038-timezone-guide) · [YouTube](https://youtu.be/7wJVZVVLzmE) |
+| base64 vs base64url utf8 encoder | [Live Tool / Radar](https://www.qyqr.site/tools/base64-url-encoder-decoder) · [Deep Dive](https://seo.qyqr.site/en/guides/base64-base64url-utf8-encoding-guide) · [YouTube](https://youtu.be/EzbelmhWSpA) |
 | rfc 9562 uuid v7 vs v4 generator | [Live Tool / Radar](https://www.qyqr.site/tools/uuid-password-generator) · [Deep Dive](https://seo.qyqr.site/en/guides/uuid-v7-vs-v4-rfc-9562-guide) |
 
-Explore: [Daily Digest (2026-12-30)](https://seo.qyqr.site/en/digest/2026-12-30) · [中文日报](https://seo.qyqr.site/digest/2026-12-30) · [Free API & MCP](https://www.qyqr.site/en/developers) · [All Tools (EN)](https://www.qyqr.site/en/tools) · [Trend Studio](https://www.qyqr.site/en/studio)
+Explore: [Daily Digest (2026-12-31)](https://seo.qyqr.site/en/digest/2026-12-31) · [中文日报](https://seo.qyqr.site/digest/2026-12-31) · [Free API & MCP](https://www.qyqr.site/en/developers) · [All Tools (EN)](https://www.qyqr.site/en/tools) · [Trend Studio](https://www.qyqr.site/en/studio)
 
 <!-- DAILY_SNAPSHOT_END -->
 
