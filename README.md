@@ -102,16 +102,16 @@ Every flagship tool runs inside a `connect-src 'none'` network-isolated browser 
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
-| [harry potter tv series](https://www.qyqr.site/trend/harry%20potter%20tv%20series) | 4 | 1000%+ |
-| [clint eastwood movies](https://www.qyqr.site/trend/clint%20eastwood%20movies) | 1 | 1000%+ |
+| [harry potter tv series](https://www.qyqr.site/trend/harry%20potter%20tv%20series) | 3 | 1000%+ |
 | [king movie collection](https://www.qyqr.site/trend/king%20movie%20collection) | 1 | 1000%+ |
-| [clint eastwood](https://www.qyqr.site/trend/clint%20eastwood) | 11 | 1000%+ |
+| [diogenes santos](https://www.qyqr.site/trend/diogenes%20santos) | 1 | 1000%+ |
+| [poutine](https://www.qyqr.site/trend/poutine) | 1 | 1000%+ |
 | [jarman impey](https://www.qyqr.site/trend/jarman%20impey) | 1 | 1000%+ |
 | [joy valentin](https://www.qyqr.site/trend/joy%20valentin) | 1 | 1000%+ |
 | [irandu vaanam](https://www.qyqr.site/trend/irandu%20vaanam) | 1 | 1000%+ |
 | [judith lefeber](https://www.qyqr.site/trend/judith%20lefeber) | 1 | 1000%+ |
 | [harry potter serie](https://www.qyqr.site/trend/harry%20potter%20serie) | 2 | 1000%+ |
-| [cliff booth](https://www.qyqr.site/trend/cliff%20booth) | 1 | 1000%+ |
+| [houston vs oregon](https://www.qyqr.site/trend/houston%20vs%20oregon) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
@@ -121,16 +121,16 @@ Every flagship tool runs inside a `connect-src 'none'` network-isolated browser 
 | [Base64、Base64URL 与 URL 编解码转换器](https://www.qyqr.site/tools/base64-url-encoder-decoder) · [UTF-8 Base64, Base64URL &amp; URL Encoder / Decoder](https://www.qyqr.site/en/tools/base64-url-encoder-decoder) |
 | [UUID v4 / v7 与高强度随机密码批量生成器](https://www.qyqr.site/tools/uuid-password-generator) · [RFC 9562 UUID v7 &amp; v4 Generator + Strong Password Tool](https://www.qyqr.site/en/tools/uuid-password-generator) |
 | [在线文本、JSON 与配置文件 Diff 差异对比工具](https://www.qyqr.site/tools/diff-text-checker) · [Offline Text, JSON &amp; .env Config Diff Checker](https://www.qyqr.site/en/tools/diff-text-checker) |
+| [大模型 Token 计数器与上下文窗口测算器](https://www.qyqr.site/tools/llm-token-counter) · [LLM Token Counter — GPT-4o, Claude, Gemini &amp; DeepSeek Estimator](https://www.qyqr.site/en/tools/llm-token-counter) |
+| [Cron 定时任务表达式生成器与执行时间预览](https://www.qyqr.site/tools/cron-expression-builder) · [Cron Expression Builder &amp; GitHub Actions UTC Converter](https://www.qyqr.site/en/tools/cron-expression-builder) |
 | [JSON 在线格式化、压缩、校验与路径查询台](https://www.qyqr.site/tools/json-formatter-validator) · [JSON Formatter, Validator, Minifier &amp; Key Path Inspector](https://www.qyqr.site/en/tools/json-formatter-validator) |
 | [正则表达式在线测试器、捕获组解析与模板库](https://www.qyqr.site/tools/regex-tester-playground) · [Regex Tester, Capture Group Inspector &amp; Cheat Sheet](https://www.qyqr.site/en/tools/regex-tester-playground) |
 | [复利投资与定投收益计算器（含通胀购买力折算）](https://www.qyqr.site/tools/compound-interest-calculator) · [Compound Interest &amp; DCA Investment Calculator (Inflation-Adjusted)](https://www.qyqr.site/en/tools/compound-interest-calculator) |
-| [大模型 Token 计数器与上下文窗口测算器](https://www.qyqr.site/tools/llm-token-counter) · [LLM Token Counter — GPT-4o, Claude, Gemini &amp; DeepSeek Estimator](https://www.qyqr.site/en/tools/llm-token-counter) |
-| [Cron 定时任务表达式生成器与执行时间预览](https://www.qyqr.site/tools/cron-expression-builder) · [Cron Expression Builder &amp; GitHub Actions UTC Converter](https://www.qyqr.site/en/tools/cron-expression-builder) |
 | [JWT 令牌本地解码、声明解析与过期状态检查器](https://www.qyqr.site/tools/jwt-decoder-inspector) · [Offline JWT Decoder &amp; alg:none Security Claims Inspector](https://www.qyqr.site/en/tools/jwt-decoder-inspector) |
-| [德国工资税（Lohnsteuer）月净收入对比](https://www.qyqr.site/tools/lohnsteuer) · [German Payroll Tax (Lohnsteuer) Monthly Net Income Comparison](https://www.qyqr.site/en/tools/lohnsteuer) |
-| [Won Currency：韩元与朝鲜元换算与区分](https://www.qyqr.site/tools/won-currency) · [Won Currency: Converting and Distinguishing Korean Won and North Korean Won](https://www.qyqr.site/en/tools/won-currency) |
+| [趋势词建站与域名机会评分器](https://www.qyqr.site/tools/seo-domain-opportunity-scorer) · [Trend Keyword Site &amp; Domain Opportunity Scorer](https://www.qyqr.site/en/tools/seo-domain-opportunity-scorer) |
+| [独立开发 SaaS 订阅回本与 MRR 预测器](https://www.qyqr.site/tools/saas-mrr-breakeven-planner) · [Indie Developer SaaS Subscription Payback &amp; MRR Forecaster](https://www.qyqr.site/en/tools/saas-mrr-breakeven-planner) |
 
-[Browse all 21 live tools (EN)](https://www.qyqr.site/en/tools) · [中文全部工具](https://www.qyqr.site/tools)
+[Browse all 14 live tools (EN)](https://www.qyqr.site/en/tools) · [中文全部工具](https://www.qyqr.site/tools)
 
 ### Latest Bilingual Research Guides
 
