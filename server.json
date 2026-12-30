@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.zzpeezz/breakout-radar",
   "title": "Breakout Global Trends Radar",
-  "description": "Free zero-key Google Trends Breakout API & Remote MCP across 16 global markets, plus 14 offline dev tools.",
+  "description": "Free zero-key Google Trends Breakout API & Remote MCP across 16 markets + 14 offline dev tools.",
   "version": "2.0.0",
   "websiteUrl": "https://www.qyqr.site/en/developers",
   "repository": {
