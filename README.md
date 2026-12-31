@@ -102,16 +102,16 @@ Every flagship tool runs inside a `connect-src 'none'` network-isolated browser 
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
+| [大晦日](https://www.qyqr.site/trend/%E5%A4%A7%E6%99%A6%E6%97%A5) | 1 | 1000%+ |
 | [goleiro do santos](https://www.qyqr.site/trend/goleiro%20do%20santos) | 1 | 1000%+ |
 | [レコード大賞](https://www.qyqr.site/trend/%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%A7%E8%B3%9E) | 1 | 1000%+ |
 | [harry potter tv series](https://www.qyqr.site/trend/harry%20potter%20tv%20series) | 1 | 1000%+ |
-| [new year's eve](https://www.qyqr.site/trend/new%20year%27s%20eve) | 15 | 1000%+ |
+| [new year's eve](https://www.qyqr.site/trend/new%20year%27s%20eve) | 16 | 1000%+ |
 | [年末ジャンボ 当選番号](https://www.qyqr.site/trend/%E5%B9%B4%E6%9C%AB%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%9C%20%E5%BD%93%E9%81%B8%E7%95%AA%E5%8F%B7) | 1 | 1000%+ |
-| [大晦日](https://www.qyqr.site/trend/%E5%A4%A7%E6%99%A6%E6%97%A5) | 1 | 1000%+ |
 | [power grid emergency](https://www.qyqr.site/trend/power%20grid%20emergency) | 1 | 1000%+ |
 | [eve brenner](https://www.qyqr.site/trend/eve%20brenner) | 1 | 1000%+ |
 | [jarman impey](https://www.qyqr.site/trend/jarman%20impey) | 1 | 1000%+ |
-| [leverkusen](https://www.qyqr.site/trend/leverkusen) | 1 | 1000%+ |
+| [leverkusen haus eingestürzt](https://www.qyqr.site/trend/leverkusen%20haus%20eingest%C3%BCrzt) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
