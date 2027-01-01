@@ -104,22 +104,22 @@ Every flagship tool runs inside a `connect-src 'none'` network-isolated browser 
 
 <!-- DAILY_SNAPSHOT_START -->
 
-## Daily Snapshot — 2027-01-01
+## Daily Snapshot — 2027-01-02
 
 ### Global Breakout Trends
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
-| [resultado da mega da virada 2026](https://www.qyqr.site/trend/resultado%20da%20mega%20da%20virada%202026) | 1 | 1000%+ |
-| [happy new year 2027](https://www.qyqr.site/trend/happy%20new%20year%202027) | 5 | 1000%+ |
-| [new year's eve](https://www.qyqr.site/trend/new%20year%27s%20eve) | 8 | 1000%+ |
-| [紅白 タイムテーブル](https://www.qyqr.site/trend/%E7%B4%85%E7%99%BD%20%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB) | 1 | 1000%+ |
-| [새해 첫날](https://www.qyqr.site/trend/%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0) | 1 | 1000%+ |
+| [imposto](https://www.qyqr.site/trend/imposto) | 1 | 1000%+ |
+| [rose bowl](https://www.qyqr.site/trend/rose%20bowl) | 2 | 1000%+ |
+| [happy new year 2027](https://www.qyqr.site/trend/happy%20new%20year%202027) | 9 | 1000%+ |
 | [年末ジャンボ 当選番号](https://www.qyqr.site/trend/%E5%B9%B4%E6%9C%AB%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%9C%20%E5%BD%93%E9%81%B8%E7%95%AA%E5%8F%B7) | 1 | 1000%+ |
+| [大晦日](https://www.qyqr.site/trend/%E5%A4%A7%E6%99%A6%E6%97%A5) | 1 | 1000%+ |
+| [is walmart open on new year's day](https://www.qyqr.site/trend/is%20walmart%20open%20on%20new%20year%27s%20day) | 1 | 1000%+ |
 | [goleiro do santos](https://www.qyqr.site/trend/goleiro%20do%20santos) | 1 | 1000%+ |
-| [紅白 歌 合戦 ピンク レディー](https://www.qyqr.site/trend/%E7%B4%85%E7%99%BD%20%E6%AD%8C%20%E5%90%88%E6%88%A6%20%E3%83%94%E3%83%B3%E3%82%AF%20%E3%83%AC%E3%83%87%E3%82%A3%E3%83%BC) | 1 | 1000%+ |
-| [dick clark](https://www.qyqr.site/trend/dick%20clark) | 1 | 1000%+ |
-| [fin de año](https://www.qyqr.site/trend/fin%20de%20a%C3%B1o) | 1 | 1000%+ |
+| [capodanno](https://www.qyqr.site/trend/capodanno) | 1 | 1000%+ |
+| [ピンク レディー 紅白](https://www.qyqr.site/trend/%E3%83%94%E3%83%B3%E3%82%AF%20%E3%83%AC%E3%83%87%E3%82%A3%E3%83%BC%20%E7%B4%85%E7%99%BD) | 1 | 1000%+ |
+| [hari tahun baru](https://www.qyqr.site/trend/hari%20tahun%20baru) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
@@ -154,11 +154,11 @@ Every flagship tool runs inside a `connect-src 'none'` network-isolated browser 
 
 | Target query | Resources |
 | --- | --- |
-| unix timestamp converter y2038 | [Live Tool / Radar](https://www.qyqr.site/tools/unix-timestamp-converter) · [Deep Dive](https://seo.qyqr.site/en/guides/unix-timestamp-y2038-timezone-guide) · [YouTube](https://youtu.be/7wJVZVVLzmE) |
+| unix timestamp converter y2038 | [Live Tool / Radar](https://www.qyqr.site/tools/unix-timestamp-converter) · [Deep Dive](https://seo.qyqr.site/en/guides/unix-timestamp-y2038-timezone-guide) · [YouTube](https://youtu.be/mbRg8gSc6s8) |
 | base64 vs base64url utf8 encoder | [Live Tool / Radar](https://www.qyqr.site/tools/base64-url-encoder-decoder) · [Deep Dive](https://seo.qyqr.site/en/guides/base64-base64url-utf8-encoding-guide) · [YouTube](https://youtu.be/EzbelmhWSpA) |
 | rfc 9562 uuid v7 vs v4 generator | [Live Tool / Radar](https://www.qyqr.site/tools/uuid-password-generator) · [Deep Dive](https://seo.qyqr.site/en/guides/uuid-v7-vs-v4-rfc-9562-guide) · [YouTube](https://youtu.be/YmHEDhtP0RI) |
 
-Explore: [Daily Digest (2027-01-01)](https://seo.qyqr.site/en/digest/2027-01-01) · [中文日报](https://seo.qyqr.site/digest/2027-01-01) · [Free API & MCP](https://www.qyqr.site/en/developers) · [All Tools (EN)](https://www.qyqr.site/en/tools) · [Trend Studio](https://www.qyqr.site/en/studio)
+Explore: [Daily Digest (2027-01-02)](https://seo.qyqr.site/en/digest/2027-01-02) · [中文日报](https://seo.qyqr.site/digest/2027-01-02) · [Free API & MCP](https://www.qyqr.site/en/developers) · [All Tools (EN)](https://www.qyqr.site/en/tools) · [Trend Studio](https://www.qyqr.site/en/studio)
 
 <!-- DAILY_SNAPSHOT_END -->
 
