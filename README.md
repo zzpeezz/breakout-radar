@@ -111,15 +111,15 @@ Every flagship tool runs inside a `connect-src 'none'` network-isolated browser 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
 | [resultado da mega da virada 2026](https://www.qyqr.site/trend/resultado%20da%20mega%20da%20virada%202026) | 1 | 1000%+ |
-| [new year's eve](https://www.qyqr.site/trend/new%20year%27s%20eve) | 12 | 1000%+ |
+| [happy new year 2027](https://www.qyqr.site/trend/happy%20new%20year%202027) | 5 | 1000%+ |
+| [new year's eve](https://www.qyqr.site/trend/new%20year%27s%20eve) | 8 | 1000%+ |
 | [紅白 タイムテーブル](https://www.qyqr.site/trend/%E7%B4%85%E7%99%BD%20%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB) | 1 | 1000%+ |
-| [happy new year 2027](https://www.qyqr.site/trend/happy%20new%20year%202027) | 6 | 1000%+ |
+| [새해 첫날](https://www.qyqr.site/trend/%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0) | 1 | 1000%+ |
 | [年末ジャンボ 当選番号](https://www.qyqr.site/trend/%E5%B9%B4%E6%9C%AB%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%9C%20%E5%BD%93%E9%81%B8%E7%95%AA%E5%8F%B7) | 1 | 1000%+ |
 | [goleiro do santos](https://www.qyqr.site/trend/goleiro%20do%20santos) | 1 | 1000%+ |
+| [紅白 歌 合戦 ピンク レディー](https://www.qyqr.site/trend/%E7%B4%85%E7%99%BD%20%E6%AD%8C%20%E5%90%88%E6%88%A6%20%E3%83%94%E3%83%B3%E3%82%AF%20%E3%83%AC%E3%83%87%E3%82%A3%E3%83%BC) | 1 | 1000%+ |
 | [dick clark](https://www.qyqr.site/trend/dick%20clark) | 1 | 1000%+ |
 | [fin de año](https://www.qyqr.site/trend/fin%20de%20a%C3%B1o) | 1 | 1000%+ |
-| [réveillon du nouvel an](https://www.qyqr.site/trend/r%C3%A9veillon%20du%20nouvel%20an) | 1 | 1000%+ |
-| [vigilia di capodanno](https://www.qyqr.site/trend/vigilia%20di%20capodanno) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
