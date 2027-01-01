@@ -102,16 +102,16 @@ Every flagship tool runs inside a `connect-src 'none'` network-isolated browser 
 
 | Search term | Markets | Growth band |
 | --- | --- | --- |
-| [new year's eve](https://www.qyqr.site/trend/new%20year%27s%20eve) | 16 | 1000%+ |
-| [紅白歌合戦 2026](https://www.qyqr.site/trend/%E7%B4%85%E7%99%BD%E6%AD%8C%E5%90%88%E6%88%A6%202026) | 1 | 1000%+ |
-| [새해 첫날](https://www.qyqr.site/trend/%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0) | 1 | 1000%+ |
-| [年末ジャンボ 当選番号](https://www.qyqr.site/trend/%E5%B9%B4%E6%9C%AB%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%9C%20%E5%BD%93%E9%81%B8%E7%95%AA%E5%8F%B7) | 1 | 1000%+ |
-| [大晦日](https://www.qyqr.site/trend/%E5%A4%A7%E6%99%A6%E6%97%A5) | 1 | 1000%+ |
-| [レコード大賞 2026](https://www.qyqr.site/trend/%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%A7%E8%B3%9E%202026) | 1 | 1000%+ |
-| [goleiro do santos](https://www.qyqr.site/trend/goleiro%20do%20santos) | 1 | 1000%+ |
+| [resultado da mega da virada 2026](https://www.qyqr.site/trend/resultado%20da%20mega%20da%20virada%202026) | 1 | 1000%+ |
+| [new year's eve](https://www.qyqr.site/trend/new%20year%27s%20eve) | 12 | 1000%+ |
+| [紅白 タイムテーブル](https://www.qyqr.site/trend/%E7%B4%85%E7%99%BD%20%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB) | 1 | 1000%+ |
 | [happy new year 2027](https://www.qyqr.site/trend/happy%20new%20year%202027) | 6 | 1000%+ |
-| [happy new year 2027 wishes](https://www.qyqr.site/trend/happy%20new%20year%202027%20wishes) | 1 | 1000%+ |
+| [年末ジャンボ 当選番号](https://www.qyqr.site/trend/%E5%B9%B4%E6%9C%AB%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%9C%20%E5%BD%93%E9%81%B8%E7%95%AA%E5%8F%B7) | 1 | 1000%+ |
+| [goleiro do santos](https://www.qyqr.site/trend/goleiro%20do%20santos) | 1 | 1000%+ |
+| [dick clark](https://www.qyqr.site/trend/dick%20clark) | 1 | 1000%+ |
+| [fin de año](https://www.qyqr.site/trend/fin%20de%20a%C3%B1o) | 1 | 1000%+ |
 | [réveillon du nouvel an](https://www.qyqr.site/trend/r%C3%A9veillon%20du%20nouvel%20an) | 1 | 1000%+ |
+| [vigilia di capodanno](https://www.qyqr.site/trend/vigilia%20di%20capodanno) | 1 | 1000%+ |
 
 ### Free Interactive Tools
 
@@ -136,11 +136,11 @@ Every flagship tool runs inside a `connect-src 'none'` network-isolated browser 
 
 | English guide | 中文标题 |
 | --- | --- |
-| [Google Gemini hack: Japan searches spike 1000% to 10,000](https://seo.qyqr.site/en/guides/google-gemini-code-hack-japan-8d0336a9713c) | 「グーグル gemini」搜索飙1000%：谷歌承认Gemini代码被盗 |
-| [Alexandr Wang Searches Surge 1000% as Meta's First AI Chief](https://seo.qyqr.site/en/guides/alexandr-wang-meta-ai-chief-surge-7c57cc852b91) | Alexandr Wang 搜索量暴涨1000%，Meta AI 新掌门为何成焦点 |
-| [Mistral AI Cyberattack Searches Surge 1000% in France](https://seo.qyqr.site/en/guides/mistral-ai-cyberattack-france-surge-fbb086aeb943) | Mistral AI遭网络攻击？法国搜索量暴涨1000% |
 | [Base64 vs Base64URL &amp; UTF-8 Encoding: Fixing btoa() Errors and JWT Padding](https://seo.qyqr.site/en/guides/base64-base64url-utf8-encoding-guide) | Base64、Base64URL 与 URL 编码实战：解决中文 btoa 报错与 JWT 填充坑 |
 | [Offline Text, JSON &amp; .env Diff Checker Guide: Compare Configs Without Leaks](https://seo.qyqr.site/en/guides/online-text-json-env-diff-guide) | 离线对比 .env 配置、JSON 与文案差异：为什么别把生产配置粘给云端 Diff 站？ |
+| [Unix Timestamp 10-Digit vs 13-Digit Guide: ISO 8601, Timezones &amp; Y2038](https://seo.qyqr.site/en/guides/unix-timestamp-y2038-timezone-guide) | Unix 时间戳 10 位与 13 位换算避坑：ISO 8601、多时区与 2038 年溢出指南 |
+| [RFC 9562 UUID v7 vs UUID v4: Why Database Primary Keys Are Moving to v7](https://seo.qyqr.site/en/guides/uuid-v7-vs-v4-rfc-9562-guide) | RFC 9562 UUID v7 对比 UUID v4：为什么数据库主键正在全面迁移到 v7？ |
+| [Regex Tester Playground: 3 Steps, 10 Minutes, Zero Guesswork](https://seo.qyqr.site/en/guides/regex-tester-playground-guide-e6b64faadd6e) | 正则测试器3大场景：零基础10分钟上手在线工具 |
 
 ### Rising Search Opportunities & Multi-Surface Matrix
 
