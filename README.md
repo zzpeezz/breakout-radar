@@ -54,6 +54,14 @@ curl -s -X POST "https://www.qyqr.site/mcp" \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_breakout_trends","arguments":{"region":"US","growth":1000,"limit":5}}}'
 ```
 
+### Runnable Open-Source Examples (`examples/`)
+
+| Example | Stack | What it does |
+| --- | --- | --- |
+| [Python Breakout Tracker](examples/python-breakout-tracker/) | Python 3 stdlib (zero deps) | Pulls live 16-market +500% / +1,000% breakouts into Markdown, CSV, or JSON |
+| [Claude / Cursor MCP Opportunity Hunter](examples/mcp-opportunity-hunter/) | MCP + Node 20+ (zero deps) | Ready-to-paste MCP config, indie product-hunting prompt & runnable JSON-RPC demo |
+| [n8n Daily Overseas Opportunity Report](examples/n8n-daily-opportunity-report/) | n8n Workflow JSON | Importable daily 09:00 workflow filtering non-news product demand for Slack/Email/Telegram |
+
 ---
 
 ## What It Does

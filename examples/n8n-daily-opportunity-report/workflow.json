@@ -1,0 +1,56 @@
+{
+  "name": "Breakout Daily Overseas Market Opportunity Report",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 9 * * *"
+            }
+          ]
+        }
+      },
+      "id": "schedule-trigger",
+      "name": "Every Day 09:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "url": "https://www.qyqr.site/api/geo/feed.json",
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "fetch-breakout-feed",
+      "name": "Fetch Breakout 16-Market Feed",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const feed = $input.first().json;\nconst trends = Array.isArray(feed.topTrends) ? feed.topTrends : [];\nconst toolRe = /calculator|converter|generator|checker|api|mcp|tool|cost|pricing|tax|ai|llm|template/i;\nconst noiseRe = /vs\\.?|score|standings|movie|film|christmas|santa|lottery|weather/i;\n\nconst picks = trends\n  .filter(t => t.term && !noiseRe.test(t.term))\n  .map(t => ({\n    term: t.term,\n    growth: t.growth,\n    markets: t.markets || (t.regions ? t.regions.length : 1),\n    regions: (t.regions || []).join(', '),\n    volume: t.volume || 0,\n    isToolIntent: toolRe.test(t.term),\n    url: t.url || `https://www.qyqr.site/en/trend/${encodeURIComponent(t.term)}`\n  }))\n  .sort((a, b) => Number(b.isToolIntent) - Number(a.isToolIntent) || b.markets - a.markets || b.volume - a.volume)\n  .slice(0, 8);\n\nconst lines = picks.map((p, i) =>\n  `${i + 1}. **${p.term}** (+${p.growth}% · ${p.markets} markets: ${p.regions}) — ${p.isToolIntent ? 'Tool/Product Signal' : 'Cross-Market Surge'} | ${p.url}`\n);\n\nreturn [{\n  json: {\n    day: feed.day,\n    regionsCount: feed.regionsCount,\n    pickCount: picks.length,\n    markdownReport: `# Daily Overseas Opportunity Radar (${feed.day})\\n\\n${lines.join('\\n')}\\n\\nSource: https://www.qyqr.site/en/developers`,\n    picks\n  }\n}];"
+      },
+      "id": "format-opportunity-digest",
+      "name": "Filter & Format Opportunity Digest",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [720, 300]
+    }
+  ],
+  "connections": {
+    "Every Day 09:00": {
+      "main": [[{ "node": "Fetch Breakout 16-Market Feed", "type": "main", "index": 0 }]]
+    },
+    "Fetch Breakout 16-Market Feed": {
+      "main": [[{ "node": "Filter & Format Opportunity Digest", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "breakout": {
+      "url": "https://www.qyqr.site/mcp",
+      "transport": "streamable-http"
+    }
+  }
+}
