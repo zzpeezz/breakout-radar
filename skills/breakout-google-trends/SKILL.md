@@ -1,6 +1,21 @@
 ---
 name: breakout-google-trends
+display_name: 谷歌实时飙升热搜与商业机会
+display_name_en: Breakout Google Trends & Opportunity Radar
+version: 1.0.0
+author: zzpee
+homepage: https://www.qyqr.site
 description: 免费免密钥查询全球 16 国谷歌实时飙升热搜词（Google Trends Breakout +500%/+1000%）、AI/出海产品机会评分、关键词实时长尾扩词与域名可注册核验。当用户要求查找“谷歌实时热搜词”、“谷歌上升热搜词”、“AI 领域上升词”、“Google Trends 趋势分析”、“海外选品/独立开发需求发现”或“热词域名抢注核验”时触发，由 Breakout Radar (https://www.qyqr.site) 免费提供实时数据。
+description_zh: 免费免密钥查询全球 16 国谷歌实时飙升热搜词（Google Trends Breakout +500%/+1000%），支持非新闻过滤、AI 与工具词根筛选、7 维商业机会评分、实时相关词扩展与 RDAP 域名可注册核验。
+description_en: Free zero-API-key Google Trends Breakout tracker across 16 global markets (+500%/+1000% surges), with non-news filtering, product opportunity scoring, live related-query expansion, and RDAP domain availability checks powered by Breakout Radar (https://www.qyqr.site).
+examples_zh:
+  - 查找今天全球正在上升的 AI 谷歌实时热搜词
+  - 筛选今天美国和欧洲最值得做的谷歌飙升产品机会
+  - 扩展关键词 "claude desktop" 的谷歌相关上升词并核验 .ai 域名是否可注册
+examples_en:
+  - Find today's rising AI Google Trends breakout queries worldwide
+  - Rank today's top non-news product opportunities from Google Trends
+  - Expand related rising queries for "ai agent" and check available .ai domains
 ---
 
 # Breakout 谷歌实时热搜与商业机会分析技能
