@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "breakout": {
+      "url": "https://www.qyqr.site/mcp",
+      "transport": "streamable-http",
+      "description": "Free zero-API-key Google Trends Breakout Radar across 16 global markets, trend details & 14 offline browser tools."
+    }
+  }
+}

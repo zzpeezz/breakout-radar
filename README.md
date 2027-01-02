@@ -54,10 +54,11 @@ curl -s -X POST "https://www.qyqr.site/mcp" \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_breakout_trends","arguments":{"region":"US","growth":1000,"limit":5}}}'
 ```
 
-### Runnable Open-Source Examples (`examples/`)
+### Runnable Open-Source Examples & Agent Skills (`skills/` & `examples/`)
 
-| Example | Stack | What it does |
+| Package / Example | Stack | What it does |
 | --- | --- | --- |
+| [**WorkBuddy / Agent Skill (`breakout-google-trends`)**](skills/breakout-google-trends/) | `SKILL.md` + Python 3 & Node 18+ (zero deps) | Drop-in free Google Trends Breakout skill (`rising`, `opportunities`, `lookup`, `domains`) for WorkBuddy, SkillHub, Claude Code, Cursor & Antigravity — `$0`, no API key |
 | [Python Breakout Tracker](examples/python-breakout-tracker/) | Python 3 stdlib (zero deps) | Pulls live 16-market +500% / +1,000% breakouts into Markdown, CSV, or JSON |
 | [Claude / Cursor MCP Opportunity Hunter](examples/mcp-opportunity-hunter/) | MCP + Node 20+ (zero deps) | Ready-to-paste MCP config, indie product-hunting prompt & runnable JSON-RPC demo |
 | [n8n Daily Overseas Opportunity Report](examples/n8n-daily-opportunity-report/) | n8n Workflow JSON | Importable daily 09:00 workflow filtering non-news product demand for Slack/Email/Telegram |
